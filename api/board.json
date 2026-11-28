@@ -1,72 +1,72 @@
 {
   "sports": {
     "source": "espn",
-    "day": "2026-11-27",
-    "lockedAt": 1795788140754,
+    "day": "2026-11-28",
+    "lockedAt": 1795874629577,
     "publicationState": "published",
     "aiDesk": true,
     "reason": null,
     "picks": [
       {
-        "id": "sp-2026-11-27-ncaaf-401862840",
+        "id": "sp-2026-11-28-ncaaf-401860929",
         "kind": "sports",
         "source": "sportsbook",
         "live": true,
         "method": "ai",
         "sport": "NCAAF",
-        "gameId": "401862840",
-        "event": "Tulsa Golden Hurricane @ UTSA Roadrunners",
-        "home": "UTSA Roadrunners",
-        "away": "Tulsa Golden Hurricane",
-        "homeAbbr": "UTSA",
-        "awayAbbr": "TLSA",
-        "commence": "2026-11-27T17:00Z",
+        "gameId": "401860929",
+        "event": "San Diego State Aztecs @ Washington State Cougars",
+        "home": "Washington State Cougars",
+        "away": "San Diego State Aztecs",
+        "homeAbbr": "WSU",
+        "awayAbbr": "SDSU",
+        "commence": "2026-11-28T23:30Z",
         "market": "Moneyline",
-        "team": "UTSA Roadrunners",
-        "pick": "UTSA Roadrunners ML",
-        "odds": "+102",
-        "lockedOdds": 102,
-        "confidence": 49,
+        "team": "San Diego State Aztecs",
+        "pick": "San Diego State Aztecs ML",
+        "odds": "+128",
+        "lockedOdds": 128,
+        "confidence": 42,
         "risk": "Value",
         "expertId": "ai-desk",
-        "why": "UTSA is 9-2 at home in the Alamodome against a 7-4 Tulsa team whose wins have come mostly against sub-.500 opponents (Charlotte 1-10, Rice 1-6, Tulane 4-5). UTSA's 3-2 mark against winning teams, including wins over North Texas (7-3) and UAB (6-5), is far stronger than Tulsa's 1-2 in the same category.",
-        "caution": "Tulsa comes in on a three-game win streak and hung 60 points on Tulane, so their offense is capable of keeping things close.",
-        "research": "ESPN injury report, team records, recent results and schedule",
-        "kalshiTicker": "KXNCAAFGAME-26NOV27TLSAUTSA-UTSA",
-        "kalshiEventTicker": "KXNCAAFGAME-26NOV27TLSAUTSA",
-        "kalshiUrl": "https://kalshi.com/markets/kxncaafgame/market/kxncaafgame-26nov27tlsautsa",
-        "kalshiAsk": 49,
+        "why": "San Diego State has won three straight, including a 22-20 road upset of 9-2 Boise State, while Washington State is 2-9 and 0-7 against opponents with winning records. The Aztecs already beat these Cougars 26-20 earlier this season.",
+        "caution": "Washington State is at home and coming off a 73-7 blowout of Colorado State in its last home game.",
+        "research": "ESPN injury report, team records, recent results and schedule; National Weather Service game-time forecast",
+        "kalshiTicker": "KXNCAAFGAME-26NOV28SDSUWSU-SDSU",
+        "kalshiEventTicker": "KXNCAAFGAME-26NOV28SDSUWSU",
+        "kalshiUrl": "https://kalshi.com/markets/kxncaafgame/market/kxncaafgame-26nov28sdsuwsu",
+        "kalshiAsk": 42,
         "reasoning": [
-          "Our AI models' reason: UTSA is 9-2 at home in the Alamodome against a 7-4 Tulsa team whose wins have come mostly against sub-.500 opponents (Charlotte 1-10, Rice 1-6, Tulane 4-5). UTSA's 3-2 mark against winning teams, including wins over North Texas (7-3) and UAB (6-5), is far stronger than Tulsa's 1-2 in the same category.",
-          "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results.",
-          "UTSA Roadrunners: 9-2; Tulsa Golden Hurricane: 7-4.",
-          "UTSA Roadrunners, last 5: W 19-17 at UAB Blazers (6-5 after that game); W 35-16 vs North Texas Mean Green (7-3 after that game); L 29-60 at Florida Atlantic Owls (6-3 after that game); W 42-19 at Tulane Green Wave (3-4 after that game); W 38-34 vs Navy Midshipmen (2-4 after that game). Streak: won 2 in a row. Against teams with winning records this season (by their records after each game): 3-2.",
-          "Tulsa Golden Hurricane, last 5: W 42-14 vs Charlotte 49ers (1-10 after that game); W 38-21 vs Florida Atlantic Owls (6-4 after that game); W 60-10 at Tulane Green Wave (4-5 after that game); L 35-38 vs Army Black Knights (5-2 after that game); W 38-17 at Rice Owls (1-6 after that game). Streak: won 3 in a row. Against teams with winning records this season (by their records after each game): 1-2.",
-          "What could go wrong: Tulsa comes in on a three-game win streak and hung 60 points on Tulane, so their offense is capable of keeping things close.",
-          "Removing the bookmaker's cut, the 4-book consensus puts UTSA Roadrunners's chance near 49%. That is the market's price.",
-          "On Kalshi, UTSA Roadrunners's contract cost 49¢ at the lock."
+          "Our AI models' reason: San Diego State has won three straight, including a 22-20 road upset of 9-2 Boise State, while Washington State is 2-9 and 0-7 against opponents with winning records. The Aztecs already beat these Cougars 26-20 earlier this season.",
+          "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results, and the National Weather Service forecast for the stadium.",
+          "San Diego State Aztecs: 6-5; Washington State Cougars: 2-9.",
+          "San Diego State Aztecs, last 5: W 22-20 at Boise State Broncos (9-2 after that game); W 30-13 vs Utah State Aggies (4-6 after that game); W 26-20 vs Washington State Cougars (1-8 after that game); L 49-56 at Colorado State Rams (3-4 after that game); W 26-23 vs Fresno State Bulldogs (4-3 after that game). Streak: won 3 in a row. Against teams with winning records this season (by their records after each game): 2-4.",
+          "Washington State Cougars, last 5: L 14-42 at Texas State Bobcats (7-4 after that game); W 73-7 vs Colorado State Rams (3-7 after that game); L 20-26 at San Diego State Aztecs (4-5 after that game); L 10-31 vs Boise State Broncos (6-1 after that game); L 30-48 at Oregon State Beavers (5-2 after that game). Against teams with winning records this season (by their records after each game): 0-7.",
+          "What could go wrong: Washington State is at home and coming off a 73-7 blowout of Colorado State in its last home game.",
+          "Removing the bookmaker's cut, the 4-book consensus puts San Diego State Aztecs's chance near 42%. That is the market's price.",
+          "On Kalshi, San Diego State Aztecs's contract cost 42¢ at the lock."
         ],
         "stats": [
           [
             "Odds at lock",
-            "+102 · DraftKings"
+            "+128 · FanDuel"
           ],
           [
             "Market-implied at lock",
-            "49%"
+            "42%"
           ],
           [
             "Kalshi price at lock",
-            "49¢"
+            "42¢"
           ],
           [
             "Books compared",
             "4"
           ]
         ],
-        "generatedAt": 1795788139114,
-        "quoteAsOf": 1795788140741,
-        "publishedAt": 1795788140754,
+        "generatedAt": 1795874628382,
+        "quoteAsOf": 1795874629571,
+        "publishedAt": 1795874629577,
         "started": false,
         "outcome": null,
         "marketStatus": "pending",
@@ -76,72 +76,72 @@
         "units": 0,
         "pending": false,
         "times": {
-          "generatedAt": "2026-11-27T14:02:19.114Z",
-          "lockedAt": "2026-11-27T14:02:20.754Z",
-          "quoteAsOf": "2026-11-27T14:02:20.741Z",
-          "sitePublishedAt": "2026-11-27T14:30:06.144Z"
+          "generatedAt": "2026-11-28T14:03:48.382Z",
+          "lockedAt": "2026-11-28T14:03:49.577Z",
+          "quoteAsOf": "2026-11-28T14:03:49.571Z",
+          "sitePublishedAt": "2026-11-28T14:30:06.521Z"
         }
       },
       {
-        "id": "sp-2026-11-27-nba-401909328",
+        "id": "sp-2026-11-28-ncaaf-401856764",
         "kind": "sports",
         "source": "sportsbook",
         "live": true,
         "method": "ai",
-        "sport": "NBA",
-        "gameId": "401909328",
-        "event": "Philadelphia 76ers @ Indiana Pacers",
-        "home": "Indiana Pacers",
-        "away": "Philadelphia 76ers",
-        "homeAbbr": "IND",
-        "awayAbbr": "PHI",
-        "commence": "2026-11-28T00:30Z",
+        "sport": "NCAAF",
+        "gameId": "401856764",
+        "event": "South Carolina Gamecocks @ Clemson Tigers",
+        "home": "Clemson Tigers",
+        "away": "South Carolina Gamecocks",
+        "homeAbbr": "CLEM",
+        "awayAbbr": "SC",
+        "commence": "2026-11-28T20:00Z",
         "market": "Moneyline",
-        "team": "Philadelphia 76ers",
-        "pick": "Philadelphia 76ers ML",
-        "odds": "-159",
-        "lockedOdds": -159,
-        "confidence": 60,
-        "risk": "Value",
+        "team": "Clemson Tigers",
+        "pick": "Clemson Tigers ML",
+        "odds": "+205",
+        "lockedOdds": 205,
+        "confidence": 32,
+        "risk": "Risky",
         "expertId": "ai-desk",
-        "why": "The Pacers are without their starting point guard Tyrese Haliburton and guard Ben Sheppard (out for months), with three more players day-to-day, while the 76ers sit at 15-4 and 7-1 on the road. Indiana's 3-9 record against winning teams shows they have struggled against quality opponents all season.",
-        "caution": "Philadelphia has Jaylen Brown out and Joel Embiid questionable with an illness, so their own absences could narrow the gap if Embiid sits.",
-        "research": "ESPN injury report, team records, recent results and schedule",
-        "kalshiTicker": "KXNBAGAME-26NOV27PHIIND-PHI",
-        "kalshiEventTicker": "KXNBAGAME-26NOV27PHIIND",
-        "kalshiUrl": "https://kalshi.com/markets/kxnbagame/market/kxnbagame-26nov27phiind",
-        "kalshiAsk": 61,
+        "why": "South Carolina has scored just 6 points in each of its last two games, losing 34-6 to Georgia and 34-6 at Arkansas, while Clemson just won 20-10 at a 7-4 Duke team. Clemson has the better overall record at 7-4 and is playing at home.",
+        "caution": "Clemson is just 2-3 against teams with winning records and lost at home to 3-7 Georgia Tech 20-6 earlier this season.",
+        "research": "ESPN injury report, team records, recent results and schedule; National Weather Service game-time forecast",
+        "kalshiTicker": "KXNCAAFGAME-26NOV28SCARCLEM-CLEM",
+        "kalshiEventTicker": "KXNCAAFGAME-26NOV28SCARCLEM",
+        "kalshiUrl": "https://kalshi.com/markets/kxncaafgame/market/kxncaafgame-26nov28scarclem",
+        "kalshiAsk": 32,
         "reasoning": [
-          "Our AI models' reason: The Pacers are without their starting point guard Tyrese Haliburton and guard Ben Sheppard (out for months), with three more players day-to-day, while the 76ers sit at 15-4 and 7-1 on the road. Indiana's 3-9 record against winning teams shows they have struggled against quality opponents all season.",
-          "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results.",
-          "Philadelphia 76ers: 15-4; Indiana Pacers: 6-12.",
-          "Philadelphia 76ers, last 5: W 111-104 vs Miami Heat (now 10-7); L 111-128 vs Portland Trail Blazers (now 12-6); W 132-129 vs Milwaukee Bucks (now 2-17); W 121-116 at Orlando Magic (now 7-10); W 135-123 at Brooklyn Nets (now 4-13). Against teams with winning records this season (by their current records): 4-3.",
-          "Indiana Pacers, last 5: W 125-120 vs Oklahoma City Thunder (now 10-9); L 106-113 at New York Knicks (now 12-6); L 119-128 at Cleveland Cavaliers (now 9-10); L 104-119 vs Houston Rockets (now 14-5); L 124-131 at Philadelphia 76ers (now 15-4). Against teams with winning records this season (by their current records): 3-9.",
-          "What could go wrong: Philadelphia has Jaylen Brown out and Joel Embiid questionable with an illness, so their own absences could narrow the gap if Embiid sits.",
-          "Removing the bookmaker's cut, the 4-book consensus puts Philadelphia 76ers's chance near 60%. That is the market's price.",
-          "On Kalshi, Philadelphia 76ers's contract cost 61¢ at the lock."
+          "Our AI models' reason: South Carolina has scored just 6 points in each of its last two games, losing 34-6 to Georgia and 34-6 at Arkansas, while Clemson just won 20-10 at a 7-4 Duke team. Clemson has the better overall record at 7-4 and is playing at home.",
+          "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results, and the National Weather Service forecast for the stadium.",
+          "Clemson Tigers: 7-4; South Carolina Gamecocks: 6-5.",
+          "Clemson Tigers, last 5: W 20-10 at Duke Blue Devils (7-4 after that game); L 6-20 vs Georgia Tech Yellow Jackets (3-7 after that game); W 18-13 at Syracuse Orange (4-5 after that game); W 36-24 at Florida State Seminoles (3-5 after that game); L 16-20 vs Virginia Tech Hokies (6-2 after that game). Against teams with winning records this season (by their records after each game): 2-3.",
+          "South Carolina Gamecocks, last 5: L 6-34 vs Georgia Bulldogs (10-1 after that game); L 6-34 at Arkansas Razorbacks (4-6 after that game); W 17-9 vs Texas A&M Aggies (4-5 after that game); W 42-25 at Oklahoma Sooners (4-4 after that game); W 27-24 vs Tennessee Volunteers (6-2 after that game). Streak: lost 2 in a row. Against teams with winning records this season (by their records after each game): 2-4.",
+          "What could go wrong: Clemson is just 2-3 against teams with winning records and lost at home to 3-7 Georgia Tech 20-6 earlier this season.",
+          "Removing the bookmaker's cut, the 4-book consensus puts Clemson Tigers's chance near 32%. That is the market's price.",
+          "On Kalshi, Clemson Tigers's contract cost 32¢ at the lock."
         ],
         "stats": [
           [
             "Odds at lock",
-            "-159 · BetRivers"
+            "+205 · DraftKings"
           ],
           [
             "Market-implied at lock",
-            "60%"
+            "32%"
           ],
           [
             "Kalshi price at lock",
-            "61¢"
+            "32¢"
           ],
           [
             "Books compared",
             "4"
           ]
         ],
-        "generatedAt": 1795788139114,
-        "quoteAsOf": 1795788140741,
-        "publishedAt": 1795788140754,
+        "generatedAt": 1795874628382,
+        "quoteAsOf": 1795874629571,
+        "publishedAt": 1795874629577,
         "started": false,
         "outcome": null,
         "marketStatus": "pending",
@@ -151,32 +151,257 @@
         "units": 0,
         "pending": false,
         "times": {
-          "generatedAt": "2026-11-27T14:02:19.114Z",
-          "lockedAt": "2026-11-27T14:02:20.754Z",
-          "quoteAsOf": "2026-11-27T14:02:20.741Z",
-          "sitePublishedAt": "2026-11-27T14:30:06.144Z"
+          "generatedAt": "2026-11-28T14:03:48.382Z",
+          "lockedAt": "2026-11-28T14:03:49.577Z",
+          "quoteAsOf": "2026-11-28T14:03:49.571Z",
+          "sitePublishedAt": "2026-11-28T14:30:06.521Z"
+        }
+      },
+      {
+        "id": "sp-2026-11-28-ncaaf-401856761",
+        "kind": "sports",
+        "source": "sportsbook",
+        "live": true,
+        "method": "ai",
+        "sport": "NCAAF",
+        "gameId": "401856761",
+        "event": "Louisville Cardinals @ Kentucky Wildcats",
+        "home": "Kentucky Wildcats",
+        "away": "Louisville Cardinals",
+        "homeAbbr": "UK",
+        "awayAbbr": "LOU",
+        "commence": "2026-11-28T17:00Z",
+        "market": "Moneyline",
+        "team": "Louisville Cardinals",
+        "pick": "Louisville Cardinals ML",
+        "odds": "-140",
+        "lockedOdds": -140,
+        "confidence": 56,
+        "risk": "Value",
+        "expertId": "ai-desk",
+        "why": "Louisville has won six straight, including a 42-10 rout of 6-5 Pittsburgh, while Kentucky has dropped three in a row and was blown out 34-6 at 7-2 Tennessee. Louisville is 8-3 overall against Kentucky's 7-4 mark.",
+        "caution": "Kentucky is 7-4, playing at home, and earlier this season beat Oklahoma 21-13 on the road.",
+        "research": "ESPN injury report, team records, recent results and schedule; National Weather Service game-time forecast",
+        "kalshiTicker": "KXNCAAFGAME-26NOV28LOUUK-LOU",
+        "kalshiEventTicker": "KXNCAAFGAME-26NOV28LOUUK",
+        "kalshiUrl": "https://kalshi.com/markets/kxncaafgame/market/kxncaafgame-26nov28louuk",
+        "kalshiAsk": 57,
+        "reasoning": [
+          "Our AI models' reason: Louisville has won six straight, including a 42-10 rout of 6-5 Pittsburgh, while Kentucky has dropped three in a row and was blown out 34-6 at 7-2 Tennessee. Louisville is 8-3 overall against Kentucky's 7-4 mark.",
+          "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results, and the National Weather Service forecast for the stadium.",
+          "Louisville Cardinals: 8-3; Kentucky Wildcats: 7-4.",
+          "Louisville Cardinals, last 5: W 42-10 vs Pittsburgh Panthers (6-5 after that game); W 16-14 at North Carolina Tar Heels (5-5 after that game); W 44-17 at Georgia Tech Yellow Jackets (2-7 after that game); W 52-24 vs Stanford Cardinal (4-5 after that game); W 34-26 at Syracuse Orange (2-4 after that game). Streak: won 6 in a row. Against teams with winning records this season (by their records after each game): 2-3.",
+          "Kentucky Wildcats, last 5: L 14-28 at Missouri Tigers (7-4 after that game); L 14-21 vs Florida Gators (6-4 after that game); L 6-34 at Tennessee Volunteers (7-2 after that game); W 34-17 vs Vanderbilt Commodores (3-5 after that game); W 21-13 at Oklahoma Sooners (3-3 after that game). Streak: lost 3 in a row. Against teams with winning records this season (by their records after each game): 2-4.",
+          "What could go wrong: Kentucky is 7-4, playing at home, and earlier this season beat Oklahoma 21-13 on the road.",
+          "Removing the bookmaker's cut, the 4-book consensus puts Louisville Cardinals's chance near 56%. That is the market's price.",
+          "On Kalshi, Louisville Cardinals's contract cost 57¢ at the lock."
+        ],
+        "stats": [
+          [
+            "Odds at lock",
+            "-140 · BetMGM"
+          ],
+          [
+            "Market-implied at lock",
+            "56%"
+          ],
+          [
+            "Kalshi price at lock",
+            "57¢"
+          ],
+          [
+            "Books compared",
+            "4"
+          ]
+        ],
+        "generatedAt": 1795874628382,
+        "quoteAsOf": 1795874629571,
+        "publishedAt": 1795874629577,
+        "started": false,
+        "outcome": null,
+        "marketStatus": "pending",
+        "settlementCents": null,
+        "rulesUrl": null,
+        "settlementNote": null,
+        "units": 0,
+        "pending": false,
+        "times": {
+          "generatedAt": "2026-11-28T14:03:48.382Z",
+          "lockedAt": "2026-11-28T14:03:49.577Z",
+          "quoteAsOf": "2026-11-28T14:03:49.571Z",
+          "sitePublishedAt": "2026-11-28T14:30:06.521Z"
+        }
+      },
+      {
+        "id": "sp-2026-11-28-ncaaf-401858543",
+        "kind": "sports",
+        "source": "sportsbook",
+        "live": true,
+        "method": "ai",
+        "sport": "NCAAF",
+        "gameId": "401858543",
+        "event": "USC Trojans @ UCLA Bruins",
+        "home": "UCLA Bruins",
+        "away": "USC Trojans",
+        "homeAbbr": "UCLA",
+        "awayAbbr": "USC",
+        "commence": "2026-11-28T20:30Z",
+        "market": "Moneyline",
+        "team": "UCLA Bruins",
+        "pick": "UCLA Bruins ML",
+        "odds": "+165",
+        "lockedOdds": 165,
+        "confidence": 36,
+        "risk": "Risky",
+        "expertId": "ai-desk",
+        "why": "UCLA is 10-1 with its only loss coming by a single score, 16-18 at Michigan, and the Bruins are 4-1 against teams with winning records this season. USC is 8-3 and has losses to both Indiana and Wisconsin in recent weeks.",
+        "caution": "USC is 5-3 against winning teams with wins at Penn State and at home over Ohio State.",
+        "research": "ESPN injury report, team records, recent results and schedule; National Weather Service game-time forecast",
+        "kalshiTicker": "KXNCAAFGAME-26NOV28USCUCLA-UCLA",
+        "kalshiEventTicker": "KXNCAAFGAME-26NOV28USCUCLA",
+        "kalshiUrl": "https://kalshi.com/markets/kxncaafgame/market/kxncaafgame-26nov28uscucla",
+        "kalshiAsk": 37,
+        "reasoning": [
+          "Our AI models' reason: UCLA is 10-1 with its only loss coming by a single score, 16-18 at Michigan, and the Bruins are 4-1 against teams with winning records this season. USC is 8-3 and has losses to both Indiana and Wisconsin in recent weeks.",
+          "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results, and the National Weather Service forecast for the stadium.",
+          "UCLA Bruins: 10-1; USC Trojans: 8-3.",
+          "UCLA Bruins, last 5: L 16-18 at Michigan Wolverines (now 6-5); W 22-14 vs Illinois Fighting Illini (now 6-5); W 34-20 at Minnesota Golden Gophers (now 6-6); W 27-0 vs Nevada Wolf Pack (now 5-6); W 28-10 vs Michigan State Spartans (now 3-8). Against teams with winning records this season (by their current records): 4-1.",
+          "USC Trojans, last 5: W 35-21 vs Maryland Terrapins (now 4-7); L 13-27 at Indiana Hoosiers (now 9-2); W 30-18 vs Ohio State Buckeyes (now 7-4); L 7-24 at Wisconsin Badgers (now 8-4); W 31-23 at Penn State Nittany Lions (now 6-5). Against teams with winning records this season (by their current records): 5-3.",
+          "What could go wrong: USC is 5-3 against winning teams with wins at Penn State and at home over Ohio State.",
+          "Removing the bookmaker's cut, the 4-book consensus puts UCLA Bruins's chance near 36%. That is the market's price.",
+          "On Kalshi, UCLA Bruins's contract cost 37¢ at the lock."
+        ],
+        "stats": [
+          [
+            "Odds at lock",
+            "+165 · BetMGM"
+          ],
+          [
+            "Market-implied at lock",
+            "36%"
+          ],
+          [
+            "Kalshi price at lock",
+            "37¢"
+          ],
+          [
+            "Books compared",
+            "4"
+          ]
+        ],
+        "generatedAt": 1795874628382,
+        "quoteAsOf": 1795874629571,
+        "publishedAt": 1795874629577,
+        "started": false,
+        "outcome": null,
+        "marketStatus": "pending",
+        "settlementCents": null,
+        "rulesUrl": null,
+        "settlementNote": null,
+        "units": 0,
+        "pending": false,
+        "times": {
+          "generatedAt": "2026-11-28T14:03:48.382Z",
+          "lockedAt": "2026-11-28T14:03:49.577Z",
+          "quoteAsOf": "2026-11-28T14:03:49.571Z",
+          "sitePublishedAt": "2026-11-28T14:30:06.521Z"
+        }
+      },
+      {
+        "id": "sp-2026-11-28-ncaaf-401856875",
+        "kind": "sports",
+        "source": "sportsbook",
+        "live": true,
+        "method": "ai",
+        "sport": "NCAAF",
+        "gameId": "401856875",
+        "event": "UCF Knights @ Colorado Buffaloes",
+        "home": "Colorado Buffaloes",
+        "away": "UCF Knights",
+        "homeAbbr": "COLO",
+        "awayAbbr": "UCF",
+        "commence": "2026-11-28T19:00Z",
+        "market": "Moneyline",
+        "team": "UCF Knights",
+        "pick": "UCF Knights ML",
+        "odds": "+112",
+        "lockedOdds": 112,
+        "confidence": 45,
+        "risk": "Value",
+        "expertId": "ai-desk",
+        "why": "UCF just dominated Iowa State 48-17 and faces a Colorado team that is 4-7 and just 1-7 against opponents with winning records. Game-time winds up to 20 mph with rain and snow in the forecast should lower scoring and favor the underdog.",
+        "caution": "Colorado is at home and recently beat a 7-3 Houston team 42-32.",
+        "research": "ESPN injury report, team records, recent results and schedule; National Weather Service game-time forecast",
+        "kalshiTicker": "KXNCAAFGAME-26NOV28UCFCOLO-UCF",
+        "kalshiEventTicker": "KXNCAAFGAME-26NOV28UCFCOLO",
+        "kalshiUrl": "https://kalshi.com/markets/kxncaafgame/market/kxncaafgame-26nov28ucfcolo",
+        "kalshiAsk": 47,
+        "reasoning": [
+          "Our AI models' reason: UCF just dominated Iowa State 48-17 and faces a Colorado team that is 4-7 and just 1-7 against opponents with winning records. Game-time winds up to 20 mph with rain and snow in the forecast should lower scoring and favor the underdog.",
+          "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results, and the National Weather Service forecast for the stadium.",
+          "UCF Knights: 6-5; Colorado Buffaloes: 4-7.",
+          "UCF Knights, last 5: W 48-17 vs Iowa State Cyclones (5-6 after that game); L 13-26 vs Arizona State Sun Devils (6-4 after that game); W 33-32 at Kansas Jayhawks (3-6 after that game); L 9-41 vs Baylor Bears (5-3 after that game); W 39-31 vs BYU Cougars (6-1 after that game). Against teams with winning records this season (by their records after each game): 2-5.",
+          "Colorado Buffaloes, last 5: L 28-35 at Cincinnati Bearcats (6-5 after that game); W 42-32 vs Houston Cougars (7-3 after that game); L 10-20 at Arizona State Sun Devils (5-4 after that game); W 27-24 vs Kansas State Wildcats (4-4 after that game); L 24-57 at Oklahoma State Cowboys (5-2 after that game). Against teams with winning records this season (by their records after each game): 1-7.",
+          "What could go wrong: Colorado is at home and recently beat a 7-3 Houston team 42-32.",
+          "Removing the bookmaker's cut, the 4-book consensus puts UCF Knights's chance near 45%. That is the market's price.",
+          "On Kalshi, UCF Knights's contract cost 47¢ at the lock."
+        ],
+        "stats": [
+          [
+            "Odds at lock",
+            "+112 · FanDuel"
+          ],
+          [
+            "Market-implied at lock",
+            "45%"
+          ],
+          [
+            "Kalshi price at lock",
+            "47¢"
+          ],
+          [
+            "Books compared",
+            "4"
+          ]
+        ],
+        "generatedAt": 1795874628382,
+        "quoteAsOf": 1795874629571,
+        "publishedAt": 1795874629577,
+        "started": false,
+        "outcome": null,
+        "marketStatus": "pending",
+        "settlementCents": null,
+        "rulesUrl": null,
+        "settlementNote": null,
+        "units": 0,
+        "pending": false,
+        "times": {
+          "generatedAt": "2026-11-28T14:03:48.382Z",
+          "lockedAt": "2026-11-28T14:03:49.577Z",
+          "quoteAsOf": "2026-11-28T14:03:49.571Z",
+          "sitePublishedAt": "2026-11-28T14:30:06.521Z"
         }
       }
     ]
   },
   "kalshi": {
     "source": "kalshi",
-    "day": "2026-11-27",
-    "lockedAt": 1795788059769,
+    "day": "2026-11-28",
+    "lockedAt": 1795874506908,
     "publicationState": "published",
-    "reason": "Our screen found no researched question with a clear call today.",
+    "reason": "Our AI models found no researched pick worth making today. Texas low temperatures get their own check at 9:30 AM.",
     "picks": [],
     "lowsCheck": {
       "time": "9:30 AM",
-      "state": "published",
-      "lockedAt": 1795793449182,
+      "state": "pending",
+      "lockedAt": null,
       "picks": 0,
-      "reason": "Our screen found no researched question with a clear call today."
+      "reason": null
     }
   },
   "snapshot": {
-    "id": "snapshot-2026-11-27-0930",
-    "slot": "09:30",
-    "sitePublishedAt": "2026-11-27T15:30:56.838Z"
+    "id": "snapshot-2026-11-28-0830",
+    "slot": "08:30",
+    "sitePublishedAt": "2026-11-28T14:30:06.521Z"
   }
 }

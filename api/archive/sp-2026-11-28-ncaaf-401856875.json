@@ -1,0 +1,75 @@
+{
+  "id": "sp-2026-11-28-ncaaf-401856875",
+  "kind": "sports",
+  "source": "sportsbook",
+  "live": true,
+  "method": "ai",
+  "sport": "NCAAF",
+  "gameId": "401856875",
+  "event": "UCF Knights @ Colorado Buffaloes",
+  "home": "Colorado Buffaloes",
+  "away": "UCF Knights",
+  "homeAbbr": "COLO",
+  "awayAbbr": "UCF",
+  "commence": "2026-11-28T19:00Z",
+  "market": "Moneyline",
+  "team": "UCF Knights",
+  "pick": "UCF Knights ML",
+  "odds": "+112",
+  "lockedOdds": 112,
+  "confidence": 45,
+  "risk": "Value",
+  "expertId": "ai-desk",
+  "why": "UCF just dominated Iowa State 48-17 and faces a Colorado team that is 4-7 and just 1-7 against opponents with winning records. Game-time winds up to 20 mph with rain and snow in the forecast should lower scoring and favor the underdog.",
+  "caution": "Colorado is at home and recently beat a 7-3 Houston team 42-32.",
+  "research": "ESPN injury report, team records, recent results and schedule; National Weather Service game-time forecast",
+  "kalshiTicker": "KXNCAAFGAME-26NOV28UCFCOLO-UCF",
+  "kalshiEventTicker": "KXNCAAFGAME-26NOV28UCFCOLO",
+  "kalshiUrl": "https://kalshi.com/markets/kxncaafgame/market/kxncaafgame-26nov28ucfcolo",
+  "kalshiAsk": 47,
+  "reasoning": [
+    "Our AI models' reason: UCF just dominated Iowa State 48-17 and faces a Colorado team that is 4-7 and just 1-7 against opponents with winning records. Game-time winds up to 20 mph with rain and snow in the forecast should lower scoring and favor the underdog.",
+    "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results, and the National Weather Service forecast for the stadium.",
+    "UCF Knights: 6-5; Colorado Buffaloes: 4-7.",
+    "UCF Knights, last 5: W 48-17 vs Iowa State Cyclones (5-6 after that game); L 13-26 vs Arizona State Sun Devils (6-4 after that game); W 33-32 at Kansas Jayhawks (3-6 after that game); L 9-41 vs Baylor Bears (5-3 after that game); W 39-31 vs BYU Cougars (6-1 after that game). Against teams with winning records this season (by their records after each game): 2-5.",
+    "Colorado Buffaloes, last 5: L 28-35 at Cincinnati Bearcats (6-5 after that game); W 42-32 vs Houston Cougars (7-3 after that game); L 10-20 at Arizona State Sun Devils (5-4 after that game); W 27-24 vs Kansas State Wildcats (4-4 after that game); L 24-57 at Oklahoma State Cowboys (5-2 after that game). Against teams with winning records this season (by their records after each game): 1-7.",
+    "What could go wrong: Colorado is at home and recently beat a 7-3 Houston team 42-32.",
+    "Removing the bookmaker's cut, the 4-book consensus puts UCF Knights's chance near 45%. That is the market's price.",
+    "On Kalshi, UCF Knights's contract cost 47¢ at the lock."
+  ],
+  "stats": [
+    [
+      "Odds at lock",
+      "+112 · FanDuel"
+    ],
+    [
+      "Market-implied at lock",
+      "45%"
+    ],
+    [
+      "Kalshi price at lock",
+      "47¢"
+    ],
+    [
+      "Books compared",
+      "4"
+    ]
+  ],
+  "generatedAt": 1795874628382,
+  "quoteAsOf": 1795874629571,
+  "publishedAt": 1795874629577,
+  "archived": true,
+  "outcome": null,
+  "marketStatus": "pending",
+  "settlementCents": null,
+  "rulesUrl": null,
+  "settlementNote": null,
+  "units": 0,
+  "pending": false,
+  "times": {
+    "generatedAt": "2026-11-28T14:03:48.382Z",
+    "lockedAt": "2026-11-28T14:03:49.577Z",
+    "quoteAsOf": "2026-11-28T14:03:49.571Z",
+    "sitePublishedAt": "2026-11-28T14:30:06.521Z"
+  }
+}

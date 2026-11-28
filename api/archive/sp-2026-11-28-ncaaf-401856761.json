@@ -1,0 +1,75 @@
+{
+  "id": "sp-2026-11-28-ncaaf-401856761",
+  "kind": "sports",
+  "source": "sportsbook",
+  "live": true,
+  "method": "ai",
+  "sport": "NCAAF",
+  "gameId": "401856761",
+  "event": "Louisville Cardinals @ Kentucky Wildcats",
+  "home": "Kentucky Wildcats",
+  "away": "Louisville Cardinals",
+  "homeAbbr": "UK",
+  "awayAbbr": "LOU",
+  "commence": "2026-11-28T17:00Z",
+  "market": "Moneyline",
+  "team": "Louisville Cardinals",
+  "pick": "Louisville Cardinals ML",
+  "odds": "-140",
+  "lockedOdds": -140,
+  "confidence": 56,
+  "risk": "Value",
+  "expertId": "ai-desk",
+  "why": "Louisville has won six straight, including a 42-10 rout of 6-5 Pittsburgh, while Kentucky has dropped three in a row and was blown out 34-6 at 7-2 Tennessee. Louisville is 8-3 overall against Kentucky's 7-4 mark.",
+  "caution": "Kentucky is 7-4, playing at home, and earlier this season beat Oklahoma 21-13 on the road.",
+  "research": "ESPN injury report, team records, recent results and schedule; National Weather Service game-time forecast",
+  "kalshiTicker": "KXNCAAFGAME-26NOV28LOUUK-LOU",
+  "kalshiEventTicker": "KXNCAAFGAME-26NOV28LOUUK",
+  "kalshiUrl": "https://kalshi.com/markets/kxncaafgame/market/kxncaafgame-26nov28louuk",
+  "kalshiAsk": 57,
+  "reasoning": [
+    "Our AI models' reason: Louisville has won six straight, including a 42-10 rout of 6-5 Pittsburgh, while Kentucky has dropped three in a row and was blown out 34-6 at 7-2 Tennessee. Louisville is 8-3 overall against Kentucky's 7-4 mark.",
+    "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results, and the National Weather Service forecast for the stadium.",
+    "Louisville Cardinals: 8-3; Kentucky Wildcats: 7-4.",
+    "Louisville Cardinals, last 5: W 42-10 vs Pittsburgh Panthers (6-5 after that game); W 16-14 at North Carolina Tar Heels (5-5 after that game); W 44-17 at Georgia Tech Yellow Jackets (2-7 after that game); W 52-24 vs Stanford Cardinal (4-5 after that game); W 34-26 at Syracuse Orange (2-4 after that game). Streak: won 6 in a row. Against teams with winning records this season (by their records after each game): 2-3.",
+    "Kentucky Wildcats, last 5: L 14-28 at Missouri Tigers (7-4 after that game); L 14-21 vs Florida Gators (6-4 after that game); L 6-34 at Tennessee Volunteers (7-2 after that game); W 34-17 vs Vanderbilt Commodores (3-5 after that game); W 21-13 at Oklahoma Sooners (3-3 after that game). Streak: lost 3 in a row. Against teams with winning records this season (by their records after each game): 2-4.",
+    "What could go wrong: Kentucky is 7-4, playing at home, and earlier this season beat Oklahoma 21-13 on the road.",
+    "Removing the bookmaker's cut, the 4-book consensus puts Louisville Cardinals's chance near 56%. That is the market's price.",
+    "On Kalshi, Louisville Cardinals's contract cost 57¢ at the lock."
+  ],
+  "stats": [
+    [
+      "Odds at lock",
+      "-140 · BetMGM"
+    ],
+    [
+      "Market-implied at lock",
+      "56%"
+    ],
+    [
+      "Kalshi price at lock",
+      "57¢"
+    ],
+    [
+      "Books compared",
+      "4"
+    ]
+  ],
+  "generatedAt": 1795874628382,
+  "quoteAsOf": 1795874629571,
+  "publishedAt": 1795874629577,
+  "archived": true,
+  "outcome": null,
+  "marketStatus": "pending",
+  "settlementCents": null,
+  "rulesUrl": null,
+  "settlementNote": null,
+  "units": 0,
+  "pending": false,
+  "times": {
+    "generatedAt": "2026-11-28T14:03:48.382Z",
+    "lockedAt": "2026-11-28T14:03:49.577Z",
+    "quoteAsOf": "2026-11-28T14:03:49.571Z",
+    "sitePublishedAt": "2026-11-28T14:30:06.521Z"
+  }
+}

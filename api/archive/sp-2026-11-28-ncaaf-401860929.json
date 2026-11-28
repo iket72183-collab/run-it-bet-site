@@ -1,0 +1,75 @@
+{
+  "id": "sp-2026-11-28-ncaaf-401860929",
+  "kind": "sports",
+  "source": "sportsbook",
+  "live": true,
+  "method": "ai",
+  "sport": "NCAAF",
+  "gameId": "401860929",
+  "event": "San Diego State Aztecs @ Washington State Cougars",
+  "home": "Washington State Cougars",
+  "away": "San Diego State Aztecs",
+  "homeAbbr": "WSU",
+  "awayAbbr": "SDSU",
+  "commence": "2026-11-28T23:30Z",
+  "market": "Moneyline",
+  "team": "San Diego State Aztecs",
+  "pick": "San Diego State Aztecs ML",
+  "odds": "+128",
+  "lockedOdds": 128,
+  "confidence": 42,
+  "risk": "Value",
+  "expertId": "ai-desk",
+  "why": "San Diego State has won three straight, including a 22-20 road upset of 9-2 Boise State, while Washington State is 2-9 and 0-7 against opponents with winning records. The Aztecs already beat these Cougars 26-20 earlier this season.",
+  "caution": "Washington State is at home and coming off a 73-7 blowout of Colorado State in its last home game.",
+  "research": "ESPN injury report, team records, recent results and schedule; National Weather Service game-time forecast",
+  "kalshiTicker": "KXNCAAFGAME-26NOV28SDSUWSU-SDSU",
+  "kalshiEventTicker": "KXNCAAFGAME-26NOV28SDSUWSU",
+  "kalshiUrl": "https://kalshi.com/markets/kxncaafgame/market/kxncaafgame-26nov28sdsuwsu",
+  "kalshiAsk": 42,
+  "reasoning": [
+    "Our AI models' reason: San Diego State has won three straight, including a 22-20 road upset of 9-2 Boise State, while Washington State is 2-9 and 0-7 against opponents with winning records. The Aztecs already beat these Cougars 26-20 earlier this season.",
+    "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results, and the National Weather Service forecast for the stadium.",
+    "San Diego State Aztecs: 6-5; Washington State Cougars: 2-9.",
+    "San Diego State Aztecs, last 5: W 22-20 at Boise State Broncos (9-2 after that game); W 30-13 vs Utah State Aggies (4-6 after that game); W 26-20 vs Washington State Cougars (1-8 after that game); L 49-56 at Colorado State Rams (3-4 after that game); W 26-23 vs Fresno State Bulldogs (4-3 after that game). Streak: won 3 in a row. Against teams with winning records this season (by their records after each game): 2-4.",
+    "Washington State Cougars, last 5: L 14-42 at Texas State Bobcats (7-4 after that game); W 73-7 vs Colorado State Rams (3-7 after that game); L 20-26 at San Diego State Aztecs (4-5 after that game); L 10-31 vs Boise State Broncos (6-1 after that game); L 30-48 at Oregon State Beavers (5-2 after that game). Against teams with winning records this season (by their records after each game): 0-7.",
+    "What could go wrong: Washington State is at home and coming off a 73-7 blowout of Colorado State in its last home game.",
+    "Removing the bookmaker's cut, the 4-book consensus puts San Diego State Aztecs's chance near 42%. That is the market's price.",
+    "On Kalshi, San Diego State Aztecs's contract cost 42¢ at the lock."
+  ],
+  "stats": [
+    [
+      "Odds at lock",
+      "+128 · FanDuel"
+    ],
+    [
+      "Market-implied at lock",
+      "42%"
+    ],
+    [
+      "Kalshi price at lock",
+      "42¢"
+    ],
+    [
+      "Books compared",
+      "4"
+    ]
+  ],
+  "generatedAt": 1795874628382,
+  "quoteAsOf": 1795874629571,
+  "publishedAt": 1795874629577,
+  "archived": true,
+  "outcome": null,
+  "marketStatus": "pending",
+  "settlementCents": null,
+  "rulesUrl": null,
+  "settlementNote": null,
+  "units": 0,
+  "pending": false,
+  "times": {
+    "generatedAt": "2026-11-28T14:03:48.382Z",
+    "lockedAt": "2026-11-28T14:03:49.577Z",
+    "quoteAsOf": "2026-11-28T14:03:49.571Z",
+    "sitePublishedAt": "2026-11-28T14:30:06.521Z"
+  }
+}
