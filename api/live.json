@@ -1,6 +1,6 @@
 {
   "day": "2026-11-28",
-  "checkedAt": "2026-11-28T22:04:22.853Z",
+  "checkedAt": "2026-11-28T22:44:26.336Z",
   "picks": {
     "sp-2026-11-28-ncaaf-401856761": {
       "ticker": "KXNCAAFGAME-26NOV28LOUUK-LOU",
@@ -12,16 +12,16 @@
     "sp-2026-11-28-ncaaf-401858543": {
       "ticker": "KXNCAAFGAME-26NOV28USCUCLA-UCLA",
       "side": "Yes",
-      "cents": 3,
+      "cents": 2,
       "decided": "losing",
       "settled": false
     },
     "sp-2026-11-28-ncaaf-401856875": {
       "ticker": "KXNCAAFGAME-26NOV28UCFCOLO-UCF",
       "side": "Yes",
-      "cents": 1,
+      "cents": 0,
       "decided": "losing",
-      "settled": false
+      "settled": true
     }
   }
 }
