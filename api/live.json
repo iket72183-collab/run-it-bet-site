@@ -1,7 +1,14 @@
 {
   "day": "2026-11-28",
-  "checkedAt": "2026-11-29T02:24:43.093Z",
+  "checkedAt": "2026-11-29T03:04:47.053Z",
   "picks": {
+    "sp-2026-11-28-ncaaf-401860929": {
+      "ticker": "KXNCAAFGAME-26NOV28SDSUWSU-SDSU",
+      "side": "Yes",
+      "cents": 1,
+      "decided": "losing",
+      "settled": false
+    },
     "sp-2026-11-28-ncaaf-401856764": {
       "ticker": "KXNCAAFGAME-26NOV28SCARCLEM-CLEM",
       "side": "Yes",
