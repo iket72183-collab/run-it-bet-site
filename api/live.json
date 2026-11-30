@@ -1,41 +1,13 @@
 {
-  "day": "2026-11-28",
-  "checkedAt": "2026-11-29T13:25:27.382Z",
+  "day": "2026-11-29",
+  "checkedAt": "2026-11-30T00:25:55.452Z",
   "picks": {
-    "sp-2026-11-28-ncaaf-401860929": {
-      "ticker": "KXNCAAFGAME-26NOV28SDSUWSU-SDSU",
-      "side": "Yes",
-      "cents": 0,
-      "decided": "losing",
-      "settled": true
-    },
-    "sp-2026-11-28-ncaaf-401856764": {
-      "ticker": "KXNCAAFGAME-26NOV28SCARCLEM-CLEM",
+    "pub-2026-11-29-KXTXERCOTPEAKD-26NOV30-T51500-Yes": {
+      "ticker": "KXTXERCOTPEAKD-26NOV30-T51500",
       "side": "Yes",
       "cents": 100,
       "decided": "winning",
-      "settled": true
-    },
-    "sp-2026-11-28-ncaaf-401856761": {
-      "ticker": "KXNCAAFGAME-26NOV28LOUUK-LOU",
-      "side": "Yes",
-      "cents": 0,
-      "decided": "losing",
-      "settled": true
-    },
-    "sp-2026-11-28-ncaaf-401858543": {
-      "ticker": "KXNCAAFGAME-26NOV28USCUCLA-UCLA",
-      "side": "Yes",
-      "cents": 0,
-      "decided": "losing",
-      "settled": true
-    },
-    "sp-2026-11-28-ncaaf-401856875": {
-      "ticker": "KXNCAAFGAME-26NOV28UCFCOLO-UCF",
-      "side": "Yes",
-      "cents": 0,
-      "decided": "losing",
-      "settled": true
+      "settled": false
     }
   }
 }
