@@ -1,7 +1,14 @@
 {
   "day": "2026-11-29",
-  "checkedAt": "2026-11-30T12:06:38.467Z",
+  "checkedAt": "2026-11-30T14:06:45.510Z",
   "picks": {
+    "pub-2026-11-29-KXTXERCOTPEAKD-26NOV30-T51500-Yes": {
+      "ticker": "KXTXERCOTPEAKD-26NOV30-T51500",
+      "side": "Yes",
+      "cents": 100,
+      "decided": "winning",
+      "settled": true
+    },
     "sp-2026-11-29-nfl-401873091": {
       "ticker": "KXNFLGAME-26NOV29SEASF-SF",
       "side": "Yes",
