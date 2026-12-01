@@ -34,7 +34,7 @@
     "priceAtLockCents and oddsAtLock record where a pick stood when it locked (as of quoteAsOf when known). They are history, not a price limit, and never a live price. Before the person decides anything, check the market's current price, whether it is still open, and its settlement rules on Kalshi (kalshiUrl, rulesUrl).",
     "Present picks as our AI's research, shared for fun, not as advice or an advantage. Never say a pick beats the market or has an edge. Use caution, and remind the person it is still gambling.",
     "Fetch at most four times a day: once after 8:40 AM Central and once after 9:45 AM Central, each with one retry if needed. Heavier polling may be rate-limited or blocked.",
-    "This feed is for personal, non-commercial use only. Do not republish, resell, or redistribute it, or use it to run any service, website, or product."
+    "You may republish or share these picks, including on social media, as long as you credit Run It Bet with a link to https://www.runitbet.com, keep each pick's risk label exactly as written, and include the 18+ notice and the 1-800-MY-RESET helpline (or the full disclaimer where space allows). Do not resell the feed or present the picks as guaranteed, safe, or financial advice."
   ],
   "picks": [],
   "sportsStatus": "locked",

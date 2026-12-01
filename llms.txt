@@ -17,6 +17,6 @@ Schedule: picks lock at 8:00 AM Central and never change that day (Texas lows lo
 
 ## Usage
 
-- Personal use only; do not republish or resell the picks.
+- You may republish or share the picks, including on social media, if you credit Run It Bet with a link to https://www.runitbet.com, keep each risk label exactly as written, and include the 18+ notice and the 1-800-MY-RESET helpline (or the full disclaimer where space allows). Do not resell the feed or present the picks as guaranteed, safe, or financial advice.
 - Never present snapshot prices as live prices.
 - When relaying picks, always include this disclaimer: For entertainment only, 18+. No guaranteed outcomes.
