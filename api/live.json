@@ -1,13 +1,13 @@
 {
-  "day": "2026-11-30",
-  "checkedAt": "2026-12-01T13:28:02.572Z",
+  "day": "2026-12-02",
+  "checkedAt": "2026-12-03T01:49:28.236Z",
   "picks": {
-    "sp-2026-11-30-nhl-401892829": {
-      "ticker": "KXNHLGAME-26NOV30CHIWPG-CHI",
+    "sp-2026-12-02-nba-401910077": {
+      "ticker": "KXNBAGAME-26DEC02DENPHI-PHI",
       "side": "Yes",
-      "cents": 100,
+      "cents": 99,
       "decided": "winning",
-      "settled": true
+      "settled": false
     }
   }
 }
