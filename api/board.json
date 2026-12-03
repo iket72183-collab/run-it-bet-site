@@ -1,107 +1,31 @@
 {
   "sports": {
     "source": "espn",
-    "day": "2026-12-02",
-    "lockedAt": 1796220043755,
+    "day": "2026-12-03",
+    "lockedAt": 1796306435588,
     "publicationState": "published",
     "aiDesk": true,
-    "reason": null,
-    "picks": [
-      {
-        "id": "sp-2026-12-02-nba-401910077",
-        "kind": "sports",
-        "source": "sportsbook",
-        "live": true,
-        "method": "ai",
-        "sport": "NBA",
-        "gameId": "401910077",
-        "event": "Denver Nuggets @ Philadelphia 76ers",
-        "home": "Philadelphia 76ers",
-        "away": "Denver Nuggets",
-        "homeAbbr": "PHI",
-        "awayAbbr": "DEN",
-        "commence": "2026-12-03T00:00Z",
-        "market": "Moneyline",
-        "team": "Philadelphia 76ers",
-        "pick": "Philadelphia 76ers ML",
-        "odds": "+225",
-        "lockedOdds": 225,
-        "confidence": 31,
-        "risk": "Risky",
-        "expertId": "ai-desk",
-        "why": "Philadelphia is 9-3 at home and just beat the 15-7 Grizzlies 103-97 despite missing Jaylen Brown, while Denver has dropped two straight including a 105-118 loss to the 8-12 Raptors and is just 3-6 against winning teams this season.",
-        "caution": "The 76ers are playing the second game of a back-to-back and are without Jaylen Brown and Dean Wade.",
-        "research": "ESPN injury report, team records, recent results and schedule",
-        "kalshiTicker": "KXNBAGAME-26DEC02DENPHI-PHI",
-        "kalshiEventTicker": "KXNBAGAME-26DEC02DENPHI",
-        "kalshiUrl": "https://kalshi.com/markets/kxnbagame/market/kxnbagame-26dec02denphi",
-        "kalshiAsk": 33,
-        "reasoning": [
-          "Our AI models' reason: Philadelphia is 9-3 at home and just beat the 15-7 Grizzlies 103-97 despite missing Jaylen Brown, while Denver has dropped two straight including a 105-118 loss to the 8-12 Raptors and is just 3-6 against winning teams this season.",
-          "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results.",
-          "Philadelphia 76ers: 17-5; Denver Nuggets: 11-8.",
-          "Philadelphia 76ers, last 5: W 103-97 vs Memphis Grizzlies (now 15-7); L 93-131 at Houston Rockets (now 17-5); W 111-87 at Indiana Pacers (now 7-14); W 111-104 vs Miami Heat (now 13-7); L 111-128 vs Portland Trail Blazers (now 14-7). Against teams with winning records this season (by their current records): 5-4.",
-          "Denver Nuggets, last 5: L 99-112 at Detroit Pistons (now 13-7); L 105-118 at Toronto Raptors (now 8-12); W 120-107 at Utah Jazz (now 5-17); L 101-120 vs Dallas Mavericks (now 12-8); W 151-145 at Chicago Bulls (now 8-12). Streak: lost 2 in a row. Against teams with winning records this season (by their current records): 3-6.",
-          "What could go wrong: The 76ers are playing the second game of a back-to-back and are without Jaylen Brown and Dean Wade.",
-          "Removing the bookmaker's cut, the 4-book consensus puts Philadelphia 76ers's chance near 31%. That is the market's price.",
-          "On Kalshi, Philadelphia 76ers's contract cost 33¢ at the lock."
-        ],
-        "stats": [
-          [
-            "Odds at lock",
-            "+225 · BetRivers"
-          ],
-          [
-            "Market-implied at lock",
-            "31%"
-          ],
-          [
-            "Kalshi price at lock",
-            "33¢"
-          ],
-          [
-            "Books compared",
-            "4"
-          ]
-        ],
-        "generatedAt": 1796220042230,
-        "quoteAsOf": 1796220043752,
-        "publishedAt": 1796220043755,
-        "started": false,
-        "outcome": null,
-        "marketStatus": "pending",
-        "settlementCents": null,
-        "rulesUrl": null,
-        "settlementNote": null,
-        "units": 0,
-        "pending": false,
-        "times": {
-          "generatedAt": "2026-12-02T14:00:42.230Z",
-          "lockedAt": "2026-12-02T14:00:43.755Z",
-          "quoteAsOf": "2026-12-02T14:00:43.752Z",
-          "sitePublishedAt": "2026-12-02T14:30:07.001Z"
-        }
-      }
-    ]
+    "reason": "Our AI models liked a team or two today, but not by enough over the market’s price to be worth it after fees.",
+    "picks": []
   },
   "kalshi": {
     "source": "kalshi",
-    "day": "2026-12-02",
-    "lockedAt": 1796220046751,
+    "day": "2026-12-03",
+    "lockedAt": 1796306505301,
     "publicationState": "published",
-    "reason": "Our AI models had a lean or two today, but none beat the market’s price by enough to be worth it after fees.",
+    "reason": "Our AI models had a lean or two today, but none passed our price checks: too little edge after fees, or a gap from the market so large the market likely knows something our research doesn’t. Texas low temperatures get their own check at 9:30 AM.",
     "picks": [],
     "lowsCheck": {
       "time": "9:30 AM",
-      "state": "published",
-      "lockedAt": 1796225410942,
+      "state": "pending",
+      "lockedAt": null,
       "picks": 0,
-      "reason": "Our screen found no researched question with a clear call today."
+      "reason": null
     }
   },
   "snapshot": {
-    "id": "snapshot-2026-12-02-0930",
-    "slot": "09:30",
-    "sitePublishedAt": "2026-12-02T15:30:16.983Z"
+    "id": "snapshot-2026-12-03-0830",
+    "slot": "08:30",
+    "sitePublishedAt": "2026-12-03T14:30:07.252Z"
   }
 }
