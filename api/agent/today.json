@@ -3,19 +3,19 @@
   "version": 1,
   "site": "Run It Bet",
   "about": "Daily AI picks: Kalshi prediction markets (Texas weather first) and AI sports picks (who wins), shared for fun. It is still gambling.",
-  "day": "2026-12-03",
+  "day": "2026-12-04",
   "status": "locked",
-  "lockedAt": "2026-12-03T14:01:45.301Z",
-  "nextLockAt": "2026-12-04T14:00:00.000Z",
+  "lockedAt": "2026-12-04T14:01:21.908Z",
+  "nextLockAt": "2026-12-05T14:00:00.000Z",
   "schedule": "Picks lock once a day at 8:00 AM Central Time and never change that day; Texas low-temperature picks lock separately, starting at 9:30 AM and finishing a few minutes later. The public website publishes at most two snapshots a day, at 8:30 AM and at 9:30 AM Central (up to 9:35 if the lows finish late); a missed or paused snapshot leaves the feed as it was, so always check \"day\". Check at 8:40 AM Central, and check \"lowsCheck\" at 9:45 AM Central.",
   "timesNote": "All times are ISO 8601 UTC. Per pick: generatedAt = when our desk chose it (null = not recorded; picks before Oct 24, 2026), lockedAt = when it was saved for good, quoteAsOf = when its price was read (null = not recorded), sitePublishedAt = when it first appeared on the public website (public site only; null = before that was recorded). Prices are snapshots, never live.",
-  "hasPicks": false,
-  "briefing": "Run It Bet found no pick worth making today (Thursday, Dec 3). Passing is part of the plan.",
+  "hasPicks": true,
+  "briefing": "Run It Bet picks for Friday, Dec 4, locked 8:01 AM Central. Kalshi picks (1):\n1) Highest temperature in Denver on Dec 4, 2026: No: 52° or above (Bold call, 70¢)\nBold call: our AI rates this pick more than 10 points higher than the market price. When the two disagree that much, the market is often right, so this pick carries extra risk. Run It Bet is entertainment; only use money you can afford to lose.\nOur AI’s read of the research, shared for fun. The market’s price is usually close to the real chance, so don’t expect them to beat it. It’s still gambling, and every pick can lose. Full details: https://www.runitbet.com/\n\nAI sports picks (1):\n1) NHL: Seattle Kraken to win, Seattle Kraken @ Anaheim Ducks at 9:00 PM Central (Long shot, +165)\nOur AI’s research, shared for fun. Use caution: do your own research or just enjoy the games. It’s still gambling, and every pick can lose. Full details: https://www.runitbet.com/?tab=sports",
   "lowsCheck": {
     "time": "9:30 AM",
     "checkAt": "9:45 AM Central",
-    "status": "locked",
-    "lockedAt": "2026-12-03T15:30:16.149Z",
+    "status": "pending",
+    "lockedAt": null,
     "hasPicks": false,
     "briefing": null
   },
@@ -36,10 +36,61 @@
     "Fetch at most four times a day: once after 8:40 AM Central and once after 9:45 AM Central, each with one retry if needed. Heavier polling may be rate-limited or blocked.",
     "This feed is for personal, non-commercial use only. Do not republish, resell, or redistribute it, or use it to run any service, website, or product."
   ],
-  "picks": [],
+  "picks": [
+    {
+      "pickId": "pub-2026-12-04-KXHIGHDEN-26DEC04-T51-No",
+      "ticker": "KXHIGHDEN-26DEC04-T51",
+      "question": "Highest temperature in Denver on Dec 4, 2026?",
+      "pick": "No: 52° or above",
+      "side": "No",
+      "category": "WEATHER",
+      "region": null,
+      "check": "morning",
+      "risk": "Bold call",
+      "riskNote": "Bold call: our AI rates this pick more than 10 points higher than the market price. When the two disagree that much, the market is often right, so this pick carries extra risk. Run It Bet is entertainment; only use money you can afford to lose.",
+      "madeBy": "our AI models",
+      "generatedAt": "2026-12-04T14:01:21.748Z",
+      "lockedAt": "2026-12-04T14:01:21.908Z",
+      "quoteAsOf": "2026-12-04T14:01:21.906Z",
+      "priceAtLockCents": 70,
+      "marketStatus": "active",
+      "result": null,
+      "closesAt": "2026-12-05T08:00:00Z",
+      "why": "The National Weather Service forecasts Denver's high at 48° today, four degrees below the 52° threshold, with temperatures actually falling through the afternoon.",
+      "kalshiUrl": "https://kalshi.com/markets/kxhighden/market/kxhighden-26dec04",
+      "detailsUrl": "https://www.runitbet.com/pick/pub-2026-12-04-KXHIGHDEN-26DEC04-T51-No/",
+      "sitePublishedAt": "2026-12-04T14:30:06.761Z"
+    }
+  ],
   "sportsStatus": "locked",
-  "sportsNote": "Our AI models liked a team or two today, but not by enough over the market’s price to be worth it after fees.",
-  "sportsPicks": [],
+  "sportsNote": null,
+  "sportsPicks": [
+    {
+      "pickId": "sp-2026-12-04-nhl-401892858",
+      "ticker": "KXNHLGAME-26DEC04SEAANA-SEA",
+      "side": "Yes",
+      "sport": "NHL",
+      "game": "Seattle Kraken @ Anaheim Ducks",
+      "startsAt": "2026-12-05T03:00Z",
+      "pick": "Seattle Kraken to win",
+      "risk": "Long shot",
+      "riskNote": null,
+      "madeBy": "our AI models",
+      "generatedAt": "2026-12-04T14:01:05.105Z",
+      "lockedAt": "2026-12-04T14:01:06.895Z",
+      "quoteAsOf": "2026-12-04T14:01:06.892Z",
+      "oddsAtLock": "+165",
+      "marketChanceAtLockPercent": 36,
+      "why": "Seattle carries a winning overall record at 13-11-2 while Anaheim has dropped three straight and is just 5-13 against opponents with winning records. Anaheim is also below .500 at home at 5-7-2, which is a tough look for a team favored this heavily.",
+      "caution": "Seattle played yesterday, so this is the second game of a back-to-back on the road, which can drain legs and energy.",
+      "kalshiUrl": "https://kalshi.com/markets/kxnhlgame/market/kxnhlgame-26dec04seaana",
+      "result": null,
+      "settlementNote": null,
+      "rulesUrl": null,
+      "detailsUrl": "https://www.runitbet.com/pick/sp-2026-12-04-nhl-401892858/",
+      "sitePublishedAt": "2026-12-04T14:30:06.761Z"
+    }
+  ],
   "links": {
     "board": "https://www.runitbet.com/",
     "sportsPicks": "https://www.runitbet.com/?tab=sports",
@@ -48,8 +99,8 @@
     "terms": "https://www.runitbet.com/legal/#terms"
   },
   "snapshot": {
-    "id": "snapshot-2026-12-03-0930",
-    "slot": "09:30",
-    "sitePublishedAt": "2026-12-03T15:30:16.715Z"
+    "id": "snapshot-2026-12-04-0830",
+    "slot": "08:30",
+    "sitePublishedAt": "2026-12-04T14:30:06.761Z"
   }
 }

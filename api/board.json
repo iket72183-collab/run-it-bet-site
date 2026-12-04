@@ -1,31 +1,176 @@
 {
   "sports": {
     "source": "espn",
-    "day": "2026-12-03",
-    "lockedAt": 1796306435588,
+    "day": "2026-12-04",
+    "lockedAt": 1796392866895,
     "publicationState": "published",
     "aiDesk": true,
-    "reason": "Our AI models liked a team or two today, but not by enough over the market’s price to be worth it after fees.",
-    "picks": []
+    "reason": null,
+    "picks": [
+      {
+        "id": "sp-2026-12-04-nhl-401892858",
+        "kind": "sports",
+        "source": "sportsbook",
+        "live": true,
+        "method": "ai",
+        "sport": "NHL",
+        "gameId": "401892858",
+        "event": "Seattle Kraken @ Anaheim Ducks",
+        "home": "Anaheim Ducks",
+        "away": "Seattle Kraken",
+        "homeAbbr": "ANA",
+        "awayAbbr": "SEA",
+        "commence": "2026-12-05T03:00Z",
+        "market": "Moneyline",
+        "team": "Seattle Kraken",
+        "pick": "Seattle Kraken ML",
+        "odds": "+165",
+        "lockedOdds": 165,
+        "confidence": 36,
+        "risk": "Risky",
+        "expertId": "ai-desk",
+        "why": "Seattle carries a winning overall record at 13-11-2 while Anaheim has dropped three straight and is just 5-13 against opponents with winning records. Anaheim is also below .500 at home at 5-7-2, which is a tough look for a team favored this heavily.",
+        "caution": "Seattle played yesterday, so this is the second game of a back-to-back on the road, which can drain legs and energy.",
+        "research": "ESPN injury report, team records, recent results and schedule",
+        "kalshiTicker": "KXNHLGAME-26DEC04SEAANA-SEA",
+        "kalshiEventTicker": "KXNHLGAME-26DEC04SEAANA",
+        "kalshiUrl": "https://kalshi.com/markets/kxnhlgame/market/kxnhlgame-26dec04seaana",
+        "kalshiAsk": 36,
+        "reasoning": [
+          "Our AI models' reason: Seattle carries a winning overall record at 13-11-2 while Anaheim has dropped three straight and is just 5-13 against opponents with winning records. Anaheim is also below .500 at home at 5-7-2, which is a tough look for a team favored this heavily.",
+          "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results.",
+          "Seattle Kraken: 13-11-2; Anaheim Ducks: 12-15-2.",
+          "Seattle Kraken, last 5: W 4-3 vs Dallas Stars (now 17-9-2); L 2-4 vs Dallas Stars (now 17-9-2); L 2-3 vs Edmonton Oilers (now 20-7-4); W 4-2 at Edmonton Oilers (now 20-7-4); L 1-3 vs Chicago Blackhawks (now 12-15-2). Against teams with winning records this season (by their current records): 3-10.",
+          "Anaheim Ducks, last 5: L 4-5 vs Minnesota Wild (now 20-5-6); L 4-5 at Los Angeles Kings (now 11-13-2); L 3-5 vs Los Angeles Kings (now 11-13-2); W 7-0 vs San Jose Sharks (now 12-17-2); L 2-3 at Seattle Kraken (now 13-11-2). Streak: lost 3 in a row. Against teams with winning records this season (by their current records): 5-13.",
+          "What could go wrong: Seattle played yesterday, so this is the second game of a back-to-back on the road, which can drain legs and energy.",
+          "Removing the bookmaker's cut, the 4-book consensus puts Seattle Kraken's chance near 36%. That is the market's price.",
+          "On Kalshi, Seattle Kraken's contract cost 36¢ at the lock."
+        ],
+        "stats": [
+          [
+            "Odds at lock",
+            "+165 · BetMGM"
+          ],
+          [
+            "Market-implied at lock",
+            "36%"
+          ],
+          [
+            "Kalshi price at lock",
+            "36¢"
+          ],
+          [
+            "Books compared",
+            "4"
+          ]
+        ],
+        "generatedAt": 1796392865105,
+        "quoteAsOf": 1796392866892,
+        "publishedAt": 1796392866895,
+        "started": false,
+        "outcome": null,
+        "marketStatus": "pending",
+        "settlementCents": null,
+        "rulesUrl": null,
+        "settlementNote": null,
+        "units": 0,
+        "pending": false,
+        "times": {
+          "generatedAt": "2026-12-04T14:01:05.105Z",
+          "lockedAt": "2026-12-04T14:01:06.895Z",
+          "quoteAsOf": "2026-12-04T14:01:06.892Z",
+          "sitePublishedAt": "2026-12-04T14:30:06.761Z"
+        }
+      }
+    ]
   },
   "kalshi": {
     "source": "kalshi",
-    "day": "2026-12-03",
-    "lockedAt": 1796306505301,
+    "day": "2026-12-04",
+    "lockedAt": 1796392881908,
     "publicationState": "published",
-    "reason": "Our AI models had a lean or two today, but none passed our price checks: too little edge after fees, or a gap from the market so large the market likely knows something our research doesn’t.",
-    "picks": [],
+    "reason": null,
+    "picks": [
+      {
+        "id": "pub-2026-12-04-KXHIGHDEN-26DEC04-T51-No",
+        "ticker": "KXHIGHDEN-26DEC04-T51",
+        "side": "No",
+        "region": null,
+        "kind": "kalshi",
+        "source": "kalshi",
+        "live": true,
+        "method": "ai",
+        "research": "National Weather Service forecast",
+        "dataSource": "kalshi",
+        "category": "WEATHER",
+        "title": "Highest temperature in Denver on Dec 4, 2026?",
+        "closesAt": "2026-12-05T08:00:00Z",
+        "closes": "2026-12-05T08:00:00.000Z",
+        "pick": "No: 52° or above",
+        "confidence": 70,
+        "risk": "Safe",
+        "expertId": "ai-desk",
+        "url": "https://kalshi.com/markets/kxhighden/market/kxhighden-26dec04",
+        "why": "The National Weather Service forecasts Denver's high at 48° today, four degrees below the 52° threshold, with temperatures actually falling through the afternoon.",
+        "researchSources": [
+          "NWS point forecast near Denver International: high 48°F. Source: https://api.weather.gov/gridpoints/BOU/75,66/forecast."
+        ],
+        "reasoning": [
+          "Chosen by our AI models at the 8 AM lock, from Kalshi's live prices and the National Weather Service forecast.",
+          "NWS point forecast near Denver International: high 48°F. Source: https://api.weather.gov/gridpoints/BOU/75,66/forecast.",
+          "A Kalshi contract pays $1 if right. We recorded a 70¢ entry quote at publication, a market-implied reference of about 70%. That is the market's price.",
+          "Forecast-aligned: this agrees with the National Weather Service point forecast. Kalshi traders see the same forecast, so this is not a separately measured edge, and a daily high can miss a two-degree bucket by a single degree."
+        ],
+        "stats": [
+          [
+            "Entry quote at lock",
+            "No 70¢"
+          ],
+          [
+            "Market-implied at lock",
+            "70%"
+          ],
+          [
+            "24h volume",
+            "2,966"
+          ],
+          [
+            "Outcomes",
+            "2"
+          ]
+        ],
+        "judge": {
+          "grounded": 0.67
+        },
+        "entryQuoteFetchedAt": 1796392881906,
+        "generatedAt": 1796392881748,
+        "publishedAt": 1796392881908,
+        "lockedPrice": 70,
+        "priceBasis": "ask",
+        "referenceProbability": 70,
+        "marketOnly": false,
+        "marketStatus": "active",
+        "outcome": null,
+        "times": {
+          "generatedAt": "2026-12-04T14:01:21.748Z",
+          "lockedAt": "2026-12-04T14:01:21.908Z",
+          "quoteAsOf": "2026-12-04T14:01:21.906Z",
+          "sitePublishedAt": "2026-12-04T14:30:06.761Z"
+        },
+        "bold": true
+      }
+    ],
     "lowsCheck": {
       "time": "9:30 AM",
-      "state": "published",
-      "lockedAt": 1796311816149,
+      "state": "pending",
+      "lockedAt": null,
       "picks": 0,
-      "reason": "Our screen found no researched question with a clear call today."
+      "reason": null
     }
   },
   "snapshot": {
-    "id": "snapshot-2026-12-03-0930",
-    "slot": "09:30",
-    "sitePublishedAt": "2026-12-03T15:30:16.715Z"
+    "id": "snapshot-2026-12-04-0830",
+    "slot": "08:30",
+    "sitePublishedAt": "2026-12-04T14:30:06.761Z"
   }
 }
