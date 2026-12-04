@@ -162,15 +162,15 @@
     ],
     "lowsCheck": {
       "time": "9:30 AM",
-      "state": "pending",
-      "lockedAt": null,
+      "state": "published",
+      "lockedAt": 1796398224905,
       "picks": 0,
-      "reason": null
+      "reason": "Our AI models found no researched pick worth making today."
     }
   },
   "snapshot": {
-    "id": "snapshot-2026-12-04-0830",
-    "slot": "08:30",
-    "sitePublishedAt": "2026-12-04T14:30:06.761Z"
+    "id": "snapshot-2026-12-04-0930",
+    "slot": "09:30",
+    "sitePublishedAt": "2026-12-04T15:30:27.517Z"
   }
 }
