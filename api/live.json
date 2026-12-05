@@ -1,12 +1,19 @@
 {
   "day": "2026-12-04",
-  "checkedAt": "2026-12-05T04:31:53.528Z",
+  "checkedAt": "2026-12-05T05:31:59.017Z",
   "picks": {
     "pub-2026-12-04-KXHIGHDEN-26DEC04-T51-No": {
       "ticker": "KXHIGHDEN-26DEC04-T51",
       "side": "No",
       "cents": 99,
       "decided": "winning",
+      "settled": false
+    },
+    "sp-2026-12-04-nhl-401892858": {
+      "ticker": "KXNHLGAME-26DEC04SEAANA-SEA",
+      "side": "Yes",
+      "cents": 1,
+      "decided": "losing",
       "settled": false
     }
   }
