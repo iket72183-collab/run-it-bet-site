@@ -9,6 +9,10 @@
 
 Schedule: picks lock at 8:00 AM Central and never change that day (Texas lows lock starting at 9:30 AM, usually finishing a few minutes later). The site publishes at most two snapshots a day: at 8:30 AM Central, and at 9:30 AM Central (up to 9:35 if the lows finish late). If a snapshot is missed or publishing is paused, the feed stays as it was, so it may be old. Prices in the feed are snapshots from when each pick locked, never live, and there are no live scores. All times are ISO 8601 UTC.
 
+Save the existing pickIds on the first successful check without alerting. On later checks, if one or more new eligible pickIds appear, send one ping containing only notification.message and notification.url. Record the IDs after delivery.
+
+The Run It Bet picks list has been updated. https://www.runitbet.com/
+
 ## Site
 
 - [How It Works](https://www.runitbet.com/how-we-pick/)

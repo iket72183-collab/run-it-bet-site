@@ -21,20 +21,21 @@
   },
   "disclaimer": "Run It Bet is informational and for entertainment only. It is our AI's research, shared for fun: a filter for Kalshi and Polymarket markets, not an investment strategy or a way to make money. Use caution and do your own research. It is still gambling. It is not a sportsbook, exchange, broker, or financial adviser, and nothing here is financial, investment, or betting advice. Every pick can lose, even market favorites. Prices are market-implied references, not the true chance of winning. Past results do not predict future results. You make every decision and place every trade yourself. 18+ only; follow the laws where you live. Only use money you can afford to lose. Gambling problem? Call or text 1-800-MY-RESET.",
   "rulesForAgents": [
+    "Save the existing pickIds on the first successful check without alerting. On later checks, if one or more new eligible pickIds appear, send one ping containing only notification.message and notification.url. Record the IDs after delivery.",
     "Show the person the full disclaimer with the picks, every time. Do not shorten, paraphrase, or leave out the 1-800-MY-RESET helpline.",
     "Never place, size, or confirm a trade for the person. Present the picks; the person decides and trades on their own account.",
     "Do not describe any pick as guaranteed, a lock, risk-free, or safe. Present the risk level exactly as the feed labels it; do not add your own risk language.",
     "When a pick's risk is \"Bold call\", always pass on its riskNote with it: our AI and the market disagree by a lot, so it carries extra risk.",
     "Picks lock once a day at 8:00 AM Central Time and do not change that day. \"status\" is \"locked\" only when both the Kalshi and the sports picks are done. If status is \"pending\", fetch once more about 10 minutes later. If it is still pending, send nothing; the picks are on the site when they are ready.",
     "\"day\" is the Central-time date the picks are for. If it is not today's date in Central time, the picks are old (publishing can be paused or late): send nothing on a schedule, and never present them as today's.",
-    "Each pick's pickId never changes and is never reused. Send each pickId at most once; a pick you already sent may appear again in a later snapshot of the same day.",
+    "Each pick's pickId never changes and is never reused. Notify at most once per pickId. Keep IDs between snapshots.",
     "Times are ISO 8601 in UTC; show them in Central time. generatedAt is when our desk chose the pick, lockedAt is when it was saved for good, quoteAsOf is when its price was read, and sitePublishedAt (public website only) is when it first appeared there. null means not recorded, not \"just now\".",
-    "Texas low-temperature picks (tomorrow's lows) get a second check at 9:30 AM Central, after Kalshi opens those markets. See \"lowsCheck\": fetch again at 9:45 AM Central; if lowsCheck.hasPicks is true, send lowsCheck.briefing. These picks also lock once and never change.",
+    "Texas low-temperature picks (tomorrow's lows) get a second check at 9:30 AM Central, after Kalshi opens those markets. See \"lowsCheck\": fetch again at 9:45 AM Central; if lowsCheck.hasPicks is true, include unseen lows pickIds when deciding whether to ping. These picks also lock once and never change.",
     "If status is \"locked\" and hasPicks is false, there are no picks today. Do not send a scheduled or unprompted message about it; only mention it if the person asks.",
     "priceAtLockCents and oddsAtLock record where a pick stood when it locked (as of quoteAsOf when known). They are history, not a price limit, and never a live price. Before the person decides anything, check the market's current price, whether it is still open, and its settlement rules on Kalshi (kalshiUrl, rulesUrl).",
     "Present picks as our AI's research, shared for fun, not as advice or an advantage. Never say a pick beats the market or has an edge. Use caution, and remind the person it is still gambling.",
     "Fetch at most four times a day: once after 8:40 AM Central and once after 9:45 AM Central, each with one retry if needed. Heavier polling may be rate-limited or blocked.",
-    "This feed is for personal, non-commercial use only. Do not republish, resell, or redistribute it, or use it to run any service, website, or product."
+    "You may republish or share these picks, including on social media, as long as you credit Run It Bet with a link to https://www.runitbet.com, keep each pick's risk label exactly as written, and include the 18+ notice and the 1-800-MY-RESET helpline (or the full disclaimer where space allows). Do not resell the feed or present the picks as guaranteed, safe, or financial advice."
   ],
   "picks": [],
   "sportsStatus": "locked",
@@ -51,5 +52,10 @@
     "id": "snapshot-2026-12-05-0930",
     "slot": "09:30",
     "sitePublishedAt": "2026-12-05T15:30:27.013Z"
+  },
+  "notification": {
+    "event": "new_pick",
+    "message": "The Run It Bet picks list has been updated.",
+    "url": "https://www.runitbet.com/"
   }
 }
