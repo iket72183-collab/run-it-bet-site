@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T14:30:10.205Z",
+  "updatedAt": "2026-12-06T14:30:10.910Z",
   "files": {
     "sp-2026-11-27-ncaaf-401862840": {
       "src": "/audio/sp-2026-11-27-ncaaf-401862840.mp3",
@@ -52,6 +52,14 @@
     "pub-2026-12-04-KXHIGHDEN-26DEC04-T51-No": {
       "src": "/audio/pub-2026-12-04-KXHIGHDEN-26DEC04-T51-No.mp3",
       "seconds": 21
+    },
+    "sp-2026-12-06-nba-401937101": {
+      "src": "/audio/sp-2026-12-06-nba-401937101.mp3",
+      "seconds": 38
+    },
+    "sp-2026-12-06-nba-401937097": {
+      "src": "/audio/sp-2026-12-06-nba-401937097.mp3",
+      "seconds": 33
     }
   }
 }
