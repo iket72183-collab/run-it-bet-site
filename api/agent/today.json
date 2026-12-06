@@ -3,23 +3,28 @@
   "version": 1,
   "site": "Run It Bet",
   "about": "Daily AI picks: Kalshi prediction markets (Texas weather first) and AI sports picks (who wins), shared for fun. It is still gambling.",
-  "day": "2026-12-05",
+  "day": "2026-12-06",
   "status": "locked",
-  "lockedAt": "2026-12-05T14:00:37.629Z",
-  "nextLockAt": "2026-12-06T14:00:00.000Z",
+  "lockedAt": "2026-12-06T14:00:49.145Z",
+  "nextLockAt": "2026-12-07T14:00:00.000Z",
   "schedule": "Picks lock once a day at 8:00 AM Central Time and never change that day; Texas low-temperature picks lock separately, starting at 9:30 AM and finishing a few minutes later. The public website publishes at most two snapshots a day, at 8:30 AM and at 9:30 AM Central (up to 9:35 if the lows finish late); a missed or paused snapshot leaves the feed as it was, so always check \"day\". Check at 8:40 AM Central, and check \"lowsCheck\" at 9:45 AM Central.",
   "timesNote": "All times are ISO 8601 UTC. Per pick: generatedAt = when our desk chose it (null = not recorded; picks before Oct 24, 2026), lockedAt = when it was saved for good, quoteAsOf = when its price was read (null = not recorded), sitePublishedAt = when it first appeared on the public website (public site only; null = before that was recorded). Prices are snapshots, never live.",
-  "hasPicks": false,
-  "briefing": "Run It Bet found no pick worth making today (Saturday, Dec 5). Passing is part of the plan.",
+  "hasPicks": true,
+  "briefing": "AI sports picks (2):\n1) NBA: Los Angeles Lakers to win, Los Angeles Lakers @ Oklahoma City Thunder at 6:00 PM Central (Close call, -118)\n2) NBA: Milwaukee Bucks to win, Milwaukee Bucks @ Utah Jazz at 4:00 PM Central (Close call, +132)\nOur AI’s research, shared for fun. Use caution: do your own research or just enjoy the games. It’s still gambling, and every pick can lose. Full details: https://www.runitbet.com/?tab=sports",
   "lowsCheck": {
     "time": "9:30 AM",
     "checkAt": "9:45 AM Central",
-    "status": "locked",
-    "lockedAt": "2026-12-05T15:30:19.736Z",
+    "status": "pending",
+    "lockedAt": null,
     "hasPicks": false,
     "briefing": null
   },
   "disclaimer": "Run It Bet is informational and for entertainment only. It is our AI's research, shared for fun: a filter for Kalshi and Polymarket markets, not an investment strategy or a way to make money. Use caution and do your own research. It is still gambling. It is not a sportsbook, exchange, broker, or financial adviser, and nothing here is financial, investment, or betting advice. Every pick can lose, even market favorites. Prices are market-implied references, not the true chance of winning. Past results do not predict future results. You make every decision and place every trade yourself. 18+ only; follow the laws where you live. Only use money you can afford to lose. Gambling problem? Call or text 1-800-MY-RESET.",
+  "notification": {
+    "event": "new_pick",
+    "message": "The Run It Bet picks list has been updated.",
+    "url": "https://www.runitbet.com/"
+  },
   "rulesForAgents": [
     "Save the existing pickIds on the first successful check without alerting. On later checks, if one or more new eligible pickIds appear, send one ping containing only notification.message and notification.url. Record the IDs after delivery.",
     "Show the person the full disclaimer with the picks, every time. Do not shorten, paraphrase, or leave out the 1-800-MY-RESET helpline.",
@@ -39,8 +44,59 @@
   ],
   "picks": [],
   "sportsStatus": "locked",
-  "sportsNote": "Our AI models liked a team or two today, but not by enough over the market’s price to be worth it after fees.",
-  "sportsPicks": [],
+  "sportsNote": null,
+  "sportsPicks": [
+    {
+      "pickId": "sp-2026-12-06-nba-401937101",
+      "ticker": "KXNBAGAME-26DEC06LALOKC-LAL",
+      "side": "Yes",
+      "sport": "NBA",
+      "game": "Los Angeles Lakers @ Oklahoma City Thunder",
+      "startsAt": "2026-12-07T00:00Z",
+      "pick": "Los Angeles Lakers to win",
+      "risk": "Close call",
+      "riskNote": null,
+      "madeBy": "our AI models",
+      "generatedAt": "2026-12-06T14:01:01.154Z",
+      "lockedAt": "2026-12-06T14:01:02.506Z",
+      "quoteAsOf": "2026-12-06T14:01:02.504Z",
+      "oddsAtLock": "-118",
+      "marketChanceAtLockPercent": 54,
+      "why": "The Lakers are 17-5 and 9-3 on the road with no injuries, while the Thunder are missing five players including Chet Holmgren, Jalen Williams, and Cason Wallace. Oklahoma City just lost 111-119 at home to a 6-15 Brooklyn team and is 3-7 against winning opponents.",
+      "caution": "The Thunder are still 6-3 at home and the Lakers did drop two of their last five road games, including a 96-99 loss at San Antonio.",
+      "kalshiUrl": "https://kalshi.com/markets/kxnbagame/market/kxnbagame-26dec06lalokc",
+      "result": null,
+      "settlementNote": null,
+      "rulesUrl": null,
+      "detailsUrl": "https://www.runitbet.com/pick/sp-2026-12-06-nba-401937101/",
+      "sitePublishedAt": "2026-12-06T14:30:06.663Z"
+    },
+    {
+      "pickId": "sp-2026-12-06-nba-401937097",
+      "ticker": "KXNBAGAME-26DEC06MILUTA-MIL",
+      "side": "Yes",
+      "sport": "NBA",
+      "game": "Milwaukee Bucks @ Utah Jazz",
+      "startsAt": "2026-12-06T22:00Z",
+      "pick": "Milwaukee Bucks to win",
+      "risk": "Close call",
+      "riskNote": null,
+      "madeBy": "our AI models",
+      "generatedAt": "2026-12-06T14:01:01.154Z",
+      "lockedAt": "2026-12-06T14:01:02.506Z",
+      "quoteAsOf": "2026-12-06T14:01:02.504Z",
+      "oddsAtLock": "+132",
+      "marketChanceAtLockPercent": 43,
+      "why": "Milwaukee has won three straight, beating the Knicks, Spurs, and Thunder, while Utah is without Lauri Markkanen (fractured hand) and Jaren Jackson Jr. (torn MCL) for extended periods. The Jazz are just 2-10 at home and 2-15 against winning teams.",
+      "caution": "The Bucks are 1-9 on the road and are without center Myles Turner, who is out with a sprained knee.",
+      "kalshiUrl": "https://kalshi.com/markets/kxnbagame/market/kxnbagame-26dec06miluta",
+      "result": null,
+      "settlementNote": null,
+      "rulesUrl": null,
+      "detailsUrl": "https://www.runitbet.com/pick/sp-2026-12-06-nba-401937097/",
+      "sitePublishedAt": "2026-12-06T14:30:06.663Z"
+    }
+  ],
   "links": {
     "board": "https://www.runitbet.com/",
     "sportsPicks": "https://www.runitbet.com/?tab=sports",
@@ -49,13 +105,8 @@
     "terms": "https://www.runitbet.com/legal/#terms"
   },
   "snapshot": {
-    "id": "snapshot-2026-12-05-0930",
-    "slot": "09:30",
-    "sitePublishedAt": "2026-12-05T15:30:27.013Z"
-  },
-  "notification": {
-    "event": "new_pick",
-    "message": "The Run It Bet picks list has been updated.",
-    "url": "https://www.runitbet.com/"
+    "id": "snapshot-2026-12-06-0830",
+    "slot": "08:30",
+    "sitePublishedAt": "2026-12-06T14:30:06.663Z"
   }
 }

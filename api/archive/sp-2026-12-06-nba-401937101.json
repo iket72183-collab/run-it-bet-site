@@ -1,0 +1,75 @@
+{
+  "id": "sp-2026-12-06-nba-401937101",
+  "kind": "sports",
+  "source": "sportsbook",
+  "live": true,
+  "method": "ai",
+  "sport": "NBA",
+  "gameId": "401937101",
+  "event": "Los Angeles Lakers @ Oklahoma City Thunder",
+  "home": "Oklahoma City Thunder",
+  "away": "Los Angeles Lakers",
+  "homeAbbr": "OKC",
+  "awayAbbr": "LAL",
+  "commence": "2026-12-07T00:00Z",
+  "market": "Moneyline",
+  "team": "Los Angeles Lakers",
+  "pick": "Los Angeles Lakers ML",
+  "odds": "-118",
+  "lockedOdds": -118,
+  "confidence": 54,
+  "risk": "Value",
+  "expertId": "ai-desk",
+  "why": "The Lakers are 17-5 and 9-3 on the road with no injuries, while the Thunder are missing five players including Chet Holmgren, Jalen Williams, and Cason Wallace. Oklahoma City just lost 111-119 at home to a 6-15 Brooklyn team and is 3-7 against winning opponents.",
+  "caution": "The Thunder are still 6-3 at home and the Lakers did drop two of their last five road games, including a 96-99 loss at San Antonio.",
+  "research": "ESPN injury report, team records, recent results and schedule",
+  "kalshiTicker": "KXNBAGAME-26DEC06LALOKC-LAL",
+  "kalshiEventTicker": "KXNBAGAME-26DEC06LALOKC",
+  "kalshiUrl": "https://kalshi.com/markets/kxnbagame/market/kxnbagame-26dec06lalokc",
+  "kalshiAsk": 54,
+  "reasoning": [
+    "Our AI models' reason: The Lakers are 17-5 and 9-3 on the road with no injuries, while the Thunder are missing five players including Chet Holmgren, Jalen Williams, and Cason Wallace. Oklahoma City just lost 111-119 at home to a 6-15 Brooklyn team and is 3-7 against winning opponents.",
+    "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results.",
+    "Los Angeles Lakers: 17-5; Oklahoma City Thunder: 11-11.",
+    "Los Angeles Lakers, last 5: W 129-123 at New Orleans Pelicans (now 7-16); L 105-110 at Houston Rockets (now 17-5); W 103-95 at Memphis Grizzlies (now 16-8); L 96-99 at San Antonio Spurs (now 19-5); W 109-94 vs Utah Jazz (now 5-18). Against teams with winning records this season (by their current records): 6-4.",
+    "Oklahoma City Thunder, last 5: L 111-119 vs Brooklyn Nets (now 6-15); W 109-101 at Brooklyn Nets (now 6-15); L 111-119 at Milwaukee Bucks (now 5-18); L 106-113 vs Minnesota Timberwolves (now 17-6); L 120-125 at Indiana Pacers (now 8-14). Against teams with winning records this season (by their current records): 3-7.",
+    "What could go wrong: The Thunder are still 6-3 at home and the Lakers did drop two of their last five road games, including a 96-99 loss at San Antonio.",
+    "Removing the bookmaker's cut, the 4-book consensus puts Los Angeles Lakers's chance near 54%. That is the market's price.",
+    "On Kalshi, Los Angeles Lakers's contract cost 54¢ at the lock."
+  ],
+  "stats": [
+    [
+      "Odds at lock",
+      "-118 · FanDuel"
+    ],
+    [
+      "Market-implied at lock",
+      "54%"
+    ],
+    [
+      "Kalshi price at lock",
+      "54¢"
+    ],
+    [
+      "Books compared",
+      "4"
+    ]
+  ],
+  "generatedAt": 1796565661154,
+  "quoteAsOf": 1796565662504,
+  "publishedAt": 1796565662506,
+  "archived": true,
+  "outcome": null,
+  "marketStatus": "pending",
+  "settlementCents": null,
+  "rulesUrl": null,
+  "settlementNote": null,
+  "units": 0,
+  "pending": false,
+  "times": {
+    "generatedAt": "2026-12-06T14:01:01.154Z",
+    "lockedAt": "2026-12-06T14:01:02.506Z",
+    "quoteAsOf": "2026-12-06T14:01:02.504Z",
+    "sitePublishedAt": "2026-12-06T14:30:06.663Z"
+  }
+}
