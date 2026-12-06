@@ -164,19 +164,19 @@
     "day": "2026-12-06",
     "lockedAt": 1796565649145,
     "publicationState": "published",
-    "reason": "Our screen found no researched question with a clear call today. Texas low temperatures get their own check at 9:30 AM.",
+    "reason": "Our screen found no researched question with a clear call today.",
     "picks": [],
     "lowsCheck": {
       "time": "9:30 AM",
-      "state": "pending",
-      "lockedAt": null,
+      "state": "published",
+      "lockedAt": 1796571038334,
       "picks": 0,
-      "reason": null
+      "reason": "Our screen found no researched question with a clear call today."
     }
   },
   "snapshot": {
-    "id": "snapshot-2026-12-06-0830",
-    "slot": "08:30",
-    "sitePublishedAt": "2026-12-06T14:30:06.663Z"
+    "id": "snapshot-2026-12-06-0930",
+    "slot": "09:30",
+    "sitePublishedAt": "2026-12-06T15:30:46.462Z"
   }
 }
