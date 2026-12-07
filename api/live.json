@@ -1,7 +1,14 @@
 {
   "day": "2026-12-06",
-  "checkedAt": "2026-12-07T00:41:48.904Z",
+  "checkedAt": "2026-12-07T02:41:56.080Z",
   "picks": {
+    "sp-2026-12-06-nba-401937101": {
+      "ticker": "KXNBAGAME-26DEC06LALOKC-LAL",
+      "side": "Yes",
+      "cents": 100,
+      "decided": "winning",
+      "settled": true
+    },
     "sp-2026-12-06-nba-401937097": {
       "ticker": "KXNBAGAME-26DEC06MILUTA-MIL",
       "side": "Yes",
