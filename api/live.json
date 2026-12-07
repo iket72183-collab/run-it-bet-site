@@ -1,20 +1,13 @@
 {
-  "day": "2026-12-04",
-  "checkedAt": "2026-12-05T14:12:35.553Z",
+  "day": "2026-12-06",
+  "checkedAt": "2026-12-07T00:01:44.036Z",
   "picks": {
-    "pub-2026-12-04-KXHIGHDEN-26DEC04-T51-No": {
-      "ticker": "KXHIGHDEN-26DEC04-T51",
-      "side": "No",
-      "cents": 100,
-      "decided": "winning",
-      "settled": true
-    },
-    "sp-2026-12-04-nhl-401892858": {
-      "ticker": "KXNHLGAME-26DEC04SEAANA-SEA",
+    "sp-2026-12-06-nba-401937097": {
+      "ticker": "KXNBAGAME-26DEC06MILUTA-MIL",
       "side": "Yes",
-      "cents": 0,
+      "cents": 3,
       "decided": "losing",
-      "settled": true
+      "settled": false
     }
   }
 }
