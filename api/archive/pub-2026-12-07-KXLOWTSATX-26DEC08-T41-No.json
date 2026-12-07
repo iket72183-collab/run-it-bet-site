@@ -1,0 +1,68 @@
+{
+  "id": "pub-2026-12-07-KXLOWTSATX-26DEC08-T41-No",
+  "ticker": "KXLOWTSATX-26DEC08-T41",
+  "side": "No",
+  "region": "TX",
+  "kind": "kalshi",
+  "source": "kalshi",
+  "live": true,
+  "method": "ai",
+  "research": "National Weather Service forecast",
+  "dataSource": "kalshi",
+  "category": "WEATHER",
+  "title": "Lowest temperature in San Antonio on Dec 8, 2026?",
+  "closesAt": "2026-12-09T07:00:00Z",
+  "closes": "2026-12-09T07:00:00.000Z",
+  "pick": "No: 42° or above",
+  "confidence": 70,
+  "risk": "Safe",
+  "expertId": "ai-desk",
+  "url": "https://kalshi.com/markets/kxlowtsatx/market/kxlowtsatx-26dec08",
+  "why": "The National Weather Service forecasts a low of 39°F for San Antonio tomorrow morning, three degrees below the 42° threshold, so we side with the temperature staying under 42 degrees.",
+  "researchSources": [
+    "NWS point forecast near San Antonio International: overnight low 39°F. Source: https://api.weather.gov/gridpoints/EWX/127,59/forecast."
+  ],
+  "reasoning": [
+    "Chosen by our AI models at the 9:30 AM Texas lows check, from Kalshi's live prices and the National Weather Service forecast.",
+    "NWS point forecast near San Antonio International: overnight low 39°F. Source: https://api.weather.gov/gridpoints/EWX/127,59/forecast.",
+    "A Kalshi contract pays $1 if right. We recorded a 70¢ entry quote at publication, a market-implied reference of about 70%. That is the market's price.",
+    "Forecast-aligned: this agrees with the National Weather Service point forecast. Kalshi traders see the same forecast, so this is not a separately measured edge, and a daily low can miss a two-degree bucket by a single degree."
+  ],
+  "stats": [
+    [
+      "Entry quote at lock",
+      "No 70¢"
+    ],
+    [
+      "Market-implied at lock",
+      "70%"
+    ],
+    [
+      "24h volume",
+      "0"
+    ],
+    [
+      "Outcomes",
+      "2"
+    ]
+  ],
+  "judge": {
+    "grounded": 0.83
+  },
+  "entryQuoteFetchedAt": 1796657455526,
+  "generatedAt": 1796657455373,
+  "publishedAt": 1796657455527,
+  "lockedPrice": 70,
+  "priceBasis": "ask",
+  "referenceProbability": 70,
+  "marketOnly": false,
+  "archived": true,
+  "outcome": null,
+  "times": {
+    "generatedAt": "2026-12-07T15:30:55.373Z",
+    "lockedAt": "2026-12-07T15:30:55.527Z",
+    "quoteAsOf": "2026-12-07T15:30:55.526Z",
+    "sitePublishedAt": "2026-12-07T15:30:56.924Z"
+  },
+  "bold": true
+}
