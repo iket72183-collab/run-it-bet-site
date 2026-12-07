@@ -1,13 +1,13 @@
 {
   "day": "2026-12-06",
-  "checkedAt": "2026-12-07T00:01:44.036Z",
+  "checkedAt": "2026-12-07T00:41:48.904Z",
   "picks": {
     "sp-2026-12-06-nba-401937097": {
       "ticker": "KXNBAGAME-26DEC06MILUTA-MIL",
       "side": "Yes",
-      "cents": 3,
+      "cents": 0,
       "decided": "losing",
-      "settled": false
+      "settled": true
     }
   }
 }
