@@ -1,20 +1,13 @@
 {
-  "day": "2026-12-06",
-  "checkedAt": "2026-12-07T12:42:34.873Z",
+  "day": "2026-12-07",
+  "checkedAt": "2026-12-08T02:23:17.552Z",
   "picks": {
-    "sp-2026-12-06-nba-401937101": {
-      "ticker": "KXNBAGAME-26DEC06LALOKC-LAL",
+    "sp-2026-12-07-nba-401937103": {
+      "ticker": "KXNBAGAME-26DEC07MIAIND-MIA",
       "side": "Yes",
-      "cents": 100,
-      "decided": "winning",
-      "settled": true
-    },
-    "sp-2026-12-06-nba-401937097": {
-      "ticker": "KXNBAGAME-26DEC06MILUTA-MIL",
-      "side": "Yes",
-      "cents": 0,
+      "cents": 1,
       "decided": "losing",
-      "settled": true
+      "settled": false
     }
   }
 }
