@@ -1,7 +1,14 @@
 {
   "day": "2026-12-07",
-  "checkedAt": "2026-12-08T08:43:43.580Z",
+  "checkedAt": "2026-12-08T09:03:46.692Z",
   "picks": {
+    "pub-2026-12-07-KXLOWTSATX-26DEC08-T41-No": {
+      "ticker": "KXLOWTSATX-26DEC08-T41",
+      "side": "No",
+      "cents": 99,
+      "decided": "winning",
+      "settled": false
+    },
     "sp-2026-12-07-nba-401937103": {
       "ticker": "KXNBAGAME-26DEC07MIAIND-MIA",
       "side": "Yes",
