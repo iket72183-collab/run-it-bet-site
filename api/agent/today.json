@@ -14,8 +14,8 @@
   "lowsCheck": {
     "time": "9:30 AM",
     "checkAt": "9:45 AM Central",
-    "status": "pending",
-    "lockedAt": null,
+    "status": "locked",
+    "lockedAt": "2026-12-09T15:30:46.909Z",
     "hasPicks": false,
     "briefing": null
   },
@@ -54,8 +54,8 @@
     "terms": "https://www.runitbet.com/legal/#terms"
   },
   "snapshot": {
-    "id": "snapshot-2026-12-09-0830",
-    "slot": "08:30",
-    "sitePublishedAt": "2026-12-09T14:30:06.252Z"
+    "id": "snapshot-2026-12-09-0930",
+    "slot": "09:30",
+    "sitePublishedAt": "2026-12-09T15:30:47.513Z"
   }
 }
