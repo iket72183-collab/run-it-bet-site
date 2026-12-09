@@ -1,100 +1,31 @@
 {
   "sports": {
     "source": "espn",
-    "day": "2026-12-08",
-    "lockedAt": 1796738469162,
+    "day": "2026-12-09",
+    "lockedAt": 1796824847455,
     "publicationState": "published",
     "aiDesk": true,
-    "reason": "Our AI models looked at today’s games and found none worth picking.",
+    "reason": "Our screen found no game where the facts disagree with the price today.",
     "picks": []
   },
   "kalshi": {
     "source": "kalshi",
-    "day": "2026-12-08",
-    "lockedAt": 1796738477872,
+    "day": "2026-12-09",
+    "lockedAt": 1796824858201,
     "publicationState": "published",
-    "reason": null,
-    "picks": [
-      {
-        "id": "pub-2026-12-08-KXHIGHTHOU-26DEC08-T58-No",
-        "ticker": "KXHIGHTHOU-26DEC08-T58",
-        "side": "No",
-        "region": "TX",
-        "kind": "kalshi",
-        "source": "kalshi",
-        "live": true,
-        "method": "ai",
-        "research": "National Weather Service forecast",
-        "dataSource": "kalshi",
-        "category": "WEATHER",
-        "title": "Highest temperature in Houston on Dec 8, 2026?",
-        "closesAt": "2026-12-09T07:00:00Z",
-        "closes": "2026-12-09T07:00:00.000Z",
-        "pick": "No: 57° or below",
-        "confidence": 70,
-        "risk": "Safe",
-        "expertId": "ai-desk",
-        "url": "https://kalshi.com/markets/kxhighthou/market/kxhighthou-26dec08",
-        "why": "The National Weather Service forecast high for Houston is 61°F, well above the 57° threshold this question asks about.",
-        "researchSources": [
-          "NWS point forecast near Houston Hobby: high 61°F. Source: https://api.weather.gov/gridpoints/HGX/66,89/forecast."
-        ],
-        "reasoning": [
-          "Chosen by our AI models at the 8 AM lock, from Kalshi's live prices and the National Weather Service forecast.",
-          "NWS point forecast near Houston Hobby: high 61°F. Source: https://api.weather.gov/gridpoints/HGX/66,89/forecast.",
-          "A Kalshi contract pays $1 if right. We recorded a 70¢ entry quote at publication, a market-implied reference of about 70%. That is the market's price.",
-          "Forecast-aligned: this agrees with the National Weather Service point forecast. Kalshi traders see the same forecast, so this is not a separately measured edge, and a daily high can miss a two-degree bucket by a single degree."
-        ],
-        "stats": [
-          [
-            "Entry quote at lock",
-            "No 70¢"
-          ],
-          [
-            "Market-implied at lock",
-            "70%"
-          ],
-          [
-            "24h volume",
-            "1,807"
-          ],
-          [
-            "Outcomes",
-            "2"
-          ]
-        ],
-        "judge": {
-          "grounded": 0.94
-        },
-        "entryQuoteFetchedAt": 1796738477871,
-        "generatedAt": 1796738477579,
-        "publishedAt": 1796738477872,
-        "lockedPrice": 70,
-        "priceBasis": "ask",
-        "referenceProbability": 70,
-        "marketOnly": false,
-        "marketStatus": "active",
-        "outcome": null,
-        "times": {
-          "generatedAt": "2026-12-08T14:01:17.579Z",
-          "lockedAt": "2026-12-08T14:01:17.872Z",
-          "quoteAsOf": "2026-12-08T14:01:17.871Z",
-          "sitePublishedAt": "2026-12-08T14:30:07.089Z"
-        },
-        "bold": true
-      }
-    ],
+    "reason": "Our screen found no researched question with a clear call today. Texas low temperatures get their own check at 9:30 AM.",
+    "picks": [],
     "lowsCheck": {
       "time": "9:30 AM",
-      "state": "published",
-      "lockedAt": 1796743843982,
+      "state": "pending",
+      "lockedAt": null,
       "picks": 0,
-      "reason": "Our screen found no researched question with a clear call today."
+      "reason": null
     }
   },
   "snapshot": {
-    "id": "snapshot-2026-12-08-0930",
-    "slot": "09:30",
-    "sitePublishedAt": "2026-12-08T15:30:47.144Z"
+    "id": "snapshot-2026-12-09-0830",
+    "slot": "08:30",
+    "sitePublishedAt": "2026-12-09T14:30:06.252Z"
   }
 }

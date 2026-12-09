@@ -57,7 +57,7 @@
   "referenceProbability": 70,
   "marketOnly": false,
   "archived": true,
-  "outcome": null,
+  "outcome": "won",
   "times": {
     "generatedAt": "2026-12-08T14:01:17.579Z",
     "lockedAt": "2026-12-08T14:01:17.872Z",
