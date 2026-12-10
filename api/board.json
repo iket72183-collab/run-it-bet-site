@@ -1,31 +1,107 @@
 {
   "sports": {
     "source": "espn",
-    "day": "2026-12-09",
-    "lockedAt": 1796824847455,
+    "day": "2026-12-10",
+    "lockedAt": 1796911275046,
     "publicationState": "published",
     "aiDesk": true,
-    "reason": "Our screen found no game where the facts disagree with the price today.",
-    "picks": []
+    "reason": null,
+    "picks": [
+      {
+        "id": "sp-2026-12-10-nba-401938765",
+        "kind": "sports",
+        "source": "sportsbook",
+        "live": true,
+        "method": "ai",
+        "sport": "NBA",
+        "gameId": "401938765",
+        "event": "Portland Trail Blazers @ Dallas Mavericks",
+        "home": "Dallas Mavericks",
+        "away": "Portland Trail Blazers",
+        "homeAbbr": "DAL",
+        "awayAbbr": "POR",
+        "commence": "2026-12-11T01:00Z",
+        "market": "Moneyline",
+        "team": "Portland Trail Blazers",
+        "pick": "Portland Trail Blazers ML",
+        "odds": "+101",
+        "lockedOdds": 101,
+        "confidence": 48,
+        "risk": "Value",
+        "expertId": "ai-desk",
+        "why": "Portland is 15-8 with an 8-4 road record despite missing several guards, while Dallas has dropped three straight including a 125-101 home loss to Boston. The Blazers recently beat Golden State 116-94, showing they can still win without their full backcourt.",
+        "caution": "Portland is without Damian Lillard, Jrue Holiday, and Shaedon Sharpe, leaving them severely shorthanded in the backcourt.",
+        "research": "ESPN injury report, team records, recent results and schedule",
+        "kalshiTicker": "KXNBAGAME-26DEC10PORDAL-POR",
+        "kalshiEventTicker": "KXNBAGAME-26DEC10PORDAL",
+        "kalshiUrl": "https://kalshi.com/markets/kxnbagame/market/kxnbagame-26dec10pordal",
+        "kalshiAsk": 48,
+        "reasoning": [
+          "Our AI models' reason: Portland is 15-8 with an 8-4 road record despite missing several guards, while Dallas has dropped three straight including a 125-101 home loss to Boston. The Blazers recently beat Golden State 116-94, showing they can still win without their full backcourt.",
+          "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results.",
+          "Portland Trail Blazers: 15-8; Dallas Mavericks: 12-10.",
+          "Portland Trail Blazers, last 5: L 88-102 vs Memphis Grizzlies (now 16-9); W 118-109 vs Utah Jazz (now 6-18); L 104-113 vs Minnesota Timberwolves (now 18-6); W 112-109 vs New Orleans Pelicans (now 7-17); W 116-94 vs Golden State Warriors (now 12-10). Against teams with winning records this season (by their current records): 5-8.",
+          "Dallas Mavericks, last 5: L 122-129 vs San Antonio Spurs (now 20-5); L 96-104 vs Orlando Magic (now 11-10); L 101-125 vs Boston Celtics (now 16-8); W 113-109 at Phoenix Suns (now 10-12); W 120-101 at Denver Nuggets (now 12-9). Streak: lost 3 in a row. Against teams with winning records this season (by their current records): 4-8.",
+          "What could go wrong: Portland is without Damian Lillard, Jrue Holiday, and Shaedon Sharpe, leaving them severely shorthanded in the backcourt.",
+          "Removing the bookmaker's cut, the 4-book consensus puts Portland Trail Blazers's chance near 48%. That is the market's price.",
+          "On Kalshi, Portland Trail Blazers's contract cost 48¢ at the lock."
+        ],
+        "stats": [
+          [
+            "Odds at lock",
+            "+101 · DraftKings"
+          ],
+          [
+            "Market-implied at lock",
+            "48%"
+          ],
+          [
+            "Kalshi price at lock",
+            "48¢"
+          ],
+          [
+            "Books compared",
+            "4"
+          ]
+        ],
+        "generatedAt": 1796911273698,
+        "quoteAsOf": 1796911275046,
+        "publishedAt": 1796911275046,
+        "started": false,
+        "outcome": null,
+        "marketStatus": "pending",
+        "settlementCents": null,
+        "rulesUrl": null,
+        "settlementNote": null,
+        "units": 0,
+        "pending": false,
+        "times": {
+          "generatedAt": "2026-12-10T14:01:13.698Z",
+          "lockedAt": "2026-12-10T14:01:15.046Z",
+          "quoteAsOf": "2026-12-10T14:01:15.046Z",
+          "sitePublishedAt": "2026-12-10T14:30:06.616Z"
+        }
+      }
+    ]
   },
   "kalshi": {
     "source": "kalshi",
-    "day": "2026-12-09",
-    "lockedAt": 1796824858201,
+    "day": "2026-12-10",
+    "lockedAt": 1796911263011,
     "publicationState": "published",
-    "reason": "Our screen found no researched question with a clear call today.",
+    "reason": "Our screen found no researched question with a clear call today. Texas low temperatures get their own check at 9:30 AM.",
     "picks": [],
     "lowsCheck": {
       "time": "9:30 AM",
-      "state": "published",
-      "lockedAt": 1796830246909,
+      "state": "pending",
+      "lockedAt": null,
       "picks": 0,
-      "reason": "Our screen found no researched question with a clear call today."
+      "reason": null
     }
   },
   "snapshot": {
-    "id": "snapshot-2026-12-09-0930",
-    "slot": "09:30",
-    "sitePublishedAt": "2026-12-09T15:30:47.513Z"
+    "id": "snapshot-2026-12-10-0830",
+    "slot": "08:30",
+    "sitePublishedAt": "2026-12-10T14:30:06.616Z"
   }
 }
