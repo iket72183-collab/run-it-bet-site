@@ -1,13 +1,13 @@
 {
-  "day": "2026-12-10",
-  "checkedAt": "2026-12-11T13:47:47.123Z",
+  "day": "2026-12-11",
+  "checkedAt": "2026-12-11T21:28:12.388Z",
   "picks": {
-    "sp-2026-12-10-nba-401938765": {
-      "ticker": "KXNBAGAME-26DEC10PORDAL-POR",
-      "side": "Yes",
-      "cents": 0,
-      "decided": "losing",
-      "settled": true
+    "pub-2026-12-11-KXHIGHDEN-26DEC11-T62-No": {
+      "ticker": "KXHIGHDEN-26DEC11-T62",
+      "side": "No",
+      "cents": 99,
+      "decided": "winning",
+      "settled": false
     }
   }
 }
