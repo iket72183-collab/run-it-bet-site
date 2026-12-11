@@ -1,0 +1,68 @@
+{
+  "id": "pub-2026-12-11-KXHIGHDEN-26DEC11-T62-No",
+  "ticker": "KXHIGHDEN-26DEC11-T62",
+  "side": "No",
+  "region": null,
+  "kind": "kalshi",
+  "source": "kalshi",
+  "live": true,
+  "method": "ai",
+  "research": "National Weather Service forecast",
+  "dataSource": "kalshi",
+  "category": "WEATHER",
+  "title": "Highest temperature in Denver on Dec 11, 2026?",
+  "closesAt": "2026-12-12T06:59:00Z",
+  "closes": "2026-12-12T06:59:00.000Z",
+  "pick": "No: 63° or above",
+  "confidence": 78,
+  "risk": "Safe",
+  "expertId": "ai-desk",
+  "url": "https://kalshi.com/markets/kxhighden/market/kxhighden-26dec11",
+  "why": "The National Weather Service forecasts a high near 59°F with sunny skies for Denver, four degrees below the 63° threshold this question asks about.",
+  "researchSources": [
+    "NWS point forecast near Denver International: high 59°F. Source: https://api.weather.gov/gridpoints/BOU/75,66/forecast."
+  ],
+  "reasoning": [
+    "Chosen by our AI models at the 8 AM lock, from Kalshi's live prices and the National Weather Service forecast.",
+    "NWS point forecast near Denver International: high 59°F. Source: https://api.weather.gov/gridpoints/BOU/75,66/forecast.",
+    "A Kalshi contract pays $1 if right. We recorded a 78¢ entry quote at publication, a market-implied reference of about 78%. That is the market's price.",
+    "Forecast-aligned: this agrees with the National Weather Service point forecast. Kalshi traders see the same forecast, so this is not a separately measured edge, and a daily high can miss a two-degree bucket by a single degree."
+  ],
+  "stats": [
+    [
+      "Entry quote at lock",
+      "No 78¢"
+    ],
+    [
+      "Market-implied at lock",
+      "78%"
+    ],
+    [
+      "24h volume",
+      "1,758"
+    ],
+    [
+      "Outcomes",
+      "2"
+    ]
+  ],
+  "judge": {
+    "grounded": 0.77
+  },
+  "entryQuoteFetchedAt": 1796997698567,
+  "generatedAt": 1796997698402,
+  "publishedAt": 1796997698568,
+  "lockedPrice": 78,
+  "priceBasis": "ask",
+  "referenceProbability": 78,
+  "marketOnly": false,
+  "archived": true,
+  "outcome": null,
+  "times": {
+    "generatedAt": "2026-12-11T14:01:38.402Z",
+    "lockedAt": "2026-12-11T14:01:38.568Z",
+    "quoteAsOf": "2026-12-11T14:01:38.567Z",
+    "sitePublishedAt": "2026-12-11T14:30:07.172Z"
+  },
+  "bold": true
+}
