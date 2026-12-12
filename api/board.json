@@ -1,176 +1,31 @@
 {
   "sports": {
     "source": "espn",
-    "day": "2026-12-11",
-    "lockedAt": 1796997672855,
+    "day": "2026-12-12",
+    "lockedAt": 1797084083397,
     "publicationState": "published",
     "aiDesk": true,
-    "reason": null,
-    "picks": [
-      {
-        "id": "sp-2026-12-11-nhl-401892906",
-        "kind": "sports",
-        "source": "sportsbook",
-        "live": true,
-        "method": "ai",
-        "sport": "NHL",
-        "gameId": "401892906",
-        "event": "Calgary Flames @ Philadelphia Flyers",
-        "home": "Philadelphia Flyers",
-        "away": "Calgary Flames",
-        "homeAbbr": "PHI",
-        "awayAbbr": "CGY",
-        "commence": "2026-12-12T00:00Z",
-        "market": "Moneyline",
-        "team": "Calgary Flames",
-        "pick": "Calgary Flames ML",
-        "odds": "+160",
-        "lockedOdds": 160,
-        "confidence": 37,
-        "risk": "Risky",
-        "expertId": "ai-desk",
-        "why": "Calgary has won two straight, including a 3-2 road win over the Islanders (14-11-6), while Philadelphia has lost five in a row, and Calgary carries the better overall record at 14-17-2 versus Philadelphia's 10-17-6.",
-        "caution": "Calgary is playing the second game of a back-to-back on the road after playing yesterday, which is a clear fatigue disadvantage.",
-        "research": "ESPN injury report, team records, recent results and schedule",
-        "kalshiTicker": "KXNHLGAME-26DEC11CGYPHI-CGY",
-        "kalshiEventTicker": "KXNHLGAME-26DEC11CGYPHI",
-        "kalshiUrl": "https://kalshi.com/markets/kxnhlgame/market/kxnhlgame-26dec11cgyphi",
-        "kalshiAsk": 36,
-        "reasoning": [
-          "Our AI models' reason: Calgary has won two straight, including a 3-2 road win over the Islanders (14-11-6), while Philadelphia has lost five in a row, and Calgary carries the better overall record at 14-17-2 versus Philadelphia's 10-17-6.",
-          "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results.",
-          "Calgary Flames: 14-17-2; Philadelphia Flyers: 10-17-6.",
-          "Calgary Flames, last 5: W 3-2 at New York Islanders (now 14-11-6); W 6-5 vs Nashville Predators (now 16-9-7); L 3-10 vs Washington Capitals (now 16-13-0); L 0-4 vs Buffalo Sabres (now 13-13-5); W 3-1 at Detroit Red Wings (now 10-17-3). Streak: won 2 in a row. Against teams with winning records this season (by their current records): 5-13.",
-          "Philadelphia Flyers, last 5: L 3-4 at Winnipeg Jets (now 16-13-5); L 1-2 at Minnesota Wild (now 21-7-6); L 2-3 vs New York Islanders (now 14-11-6); L 2-3 at Toronto Maple Leafs (now 11-16-5); L 1-2 vs New York Islanders (now 14-11-6). Streak: lost 5 in a row. Against teams with winning records this season (by their current records): 5-17.",
-          "What could go wrong: Calgary is playing the second game of a back-to-back on the road after playing yesterday, which is a clear fatigue disadvantage.",
-          "Removing the bookmaker's cut, the 4-book consensus puts Calgary Flames's chance near 37%. That is the market's price.",
-          "On Kalshi, Calgary Flames's contract cost 36¢ at the lock."
-        ],
-        "stats": [
-          [
-            "Odds at lock",
-            "+160 · DraftKings"
-          ],
-          [
-            "Market-implied at lock",
-            "37%"
-          ],
-          [
-            "Kalshi price at lock",
-            "36¢"
-          ],
-          [
-            "Books compared",
-            "4"
-          ]
-        ],
-        "generatedAt": 1796997671258,
-        "quoteAsOf": 1796997672854,
-        "publishedAt": 1796997672855,
-        "started": false,
-        "outcome": null,
-        "marketStatus": "pending",
-        "settlementCents": null,
-        "rulesUrl": null,
-        "settlementNote": null,
-        "units": 0,
-        "pending": false,
-        "times": {
-          "generatedAt": "2026-12-11T14:01:11.258Z",
-          "lockedAt": "2026-12-11T14:01:12.855Z",
-          "quoteAsOf": "2026-12-11T14:01:12.854Z",
-          "sitePublishedAt": "2026-12-11T14:30:07.172Z"
-        }
-      }
-    ]
+    "reason": "Our AI models looked at today’s games and found none worth picking.",
+    "picks": []
   },
   "kalshi": {
     "source": "kalshi",
-    "day": "2026-12-11",
-    "lockedAt": 1796997698568,
+    "day": "2026-12-12",
+    "lockedAt": 1797084066667,
     "publicationState": "published",
-    "reason": null,
-    "picks": [
-      {
-        "id": "pub-2026-12-11-KXHIGHDEN-26DEC11-T62-No",
-        "ticker": "KXHIGHDEN-26DEC11-T62",
-        "side": "No",
-        "region": null,
-        "kind": "kalshi",
-        "source": "kalshi",
-        "live": true,
-        "method": "ai",
-        "research": "National Weather Service forecast",
-        "dataSource": "kalshi",
-        "category": "WEATHER",
-        "title": "Highest temperature in Denver on Dec 11, 2026?",
-        "closesAt": "2026-12-12T06:59:00Z",
-        "closes": "2026-12-12T06:59:00.000Z",
-        "pick": "No: 63° or above",
-        "confidence": 78,
-        "risk": "Safe",
-        "expertId": "ai-desk",
-        "url": "https://kalshi.com/markets/kxhighden/market/kxhighden-26dec11",
-        "why": "The National Weather Service forecasts a high near 59°F with sunny skies for Denver, four degrees below the 63° threshold this question asks about.",
-        "researchSources": [
-          "NWS point forecast near Denver International: high 59°F. Source: https://api.weather.gov/gridpoints/BOU/75,66/forecast."
-        ],
-        "reasoning": [
-          "Chosen by our AI models at the 8 AM lock, from Kalshi's live prices and the National Weather Service forecast.",
-          "NWS point forecast near Denver International: high 59°F. Source: https://api.weather.gov/gridpoints/BOU/75,66/forecast.",
-          "A Kalshi contract pays $1 if right. We recorded a 78¢ entry quote at publication, a market-implied reference of about 78%. That is the market's price.",
-          "Forecast-aligned: this agrees with the National Weather Service point forecast. Kalshi traders see the same forecast, so this is not a separately measured edge, and a daily high can miss a two-degree bucket by a single degree."
-        ],
-        "stats": [
-          [
-            "Entry quote at lock",
-            "No 78¢"
-          ],
-          [
-            "Market-implied at lock",
-            "78%"
-          ],
-          [
-            "24h volume",
-            "1,758"
-          ],
-          [
-            "Outcomes",
-            "2"
-          ]
-        ],
-        "judge": {
-          "grounded": 0.77
-        },
-        "entryQuoteFetchedAt": 1796997698567,
-        "generatedAt": 1796997698402,
-        "publishedAt": 1796997698568,
-        "lockedPrice": 78,
-        "priceBasis": "ask",
-        "referenceProbability": 78,
-        "marketOnly": false,
-        "marketStatus": "active",
-        "outcome": null,
-        "times": {
-          "generatedAt": "2026-12-11T14:01:38.402Z",
-          "lockedAt": "2026-12-11T14:01:38.568Z",
-          "quoteAsOf": "2026-12-11T14:01:38.567Z",
-          "sitePublishedAt": "2026-12-11T14:30:07.172Z"
-        },
-        "bold": true
-      }
-    ],
+    "reason": "Our screen found no researched question with a clear call today. Texas low temperatures get their own check at 9:30 AM.",
+    "picks": [],
     "lowsCheck": {
       "time": "9:30 AM",
-      "state": "published",
-      "lockedAt": 1797003052252,
+      "state": "pending",
+      "lockedAt": null,
       "picks": 0,
-      "reason": "Our screen found no researched question with a clear call today."
+      "reason": null
     }
   },
   "snapshot": {
-    "id": "snapshot-2026-12-11-0930",
-    "slot": "09:30",
-    "sitePublishedAt": "2026-12-11T15:30:56.701Z"
+    "id": "snapshot-2026-12-12-0830",
+    "slot": "08:30",
+    "sitePublishedAt": "2026-12-12T14:30:06.983Z"
   }
 }
