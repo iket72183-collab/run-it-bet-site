@@ -34,7 +34,7 @@ const ALLOWED_PATHS = [
   new RegExp(`^(${STATIC_PAGES.join('|')})/index\\.html$`),
   /^assets\/[A-Za-z0-9._-]+\.(js|css|svg|png|jpe?g|webp|woff2?)$/,
   /^share\/[A-Za-z0-9._-]+\.(png|jpe?g|webp)$/,
-  /^pick\/[A-Za-z0-9._-]+\/index\.html$/,
+  /^(?:pick|clip)\/[A-Za-z0-9._-]+\/index\.html$/,
   /^api\/(board|snapshots|live|audio|feature)\.json$/,
   FEATURE_FILE,
   /^audio\/[A-Za-z0-9._-]+\.mp3$/, // "Listen" recordings (scripts/publish-audio.mjs)
@@ -312,13 +312,19 @@ function checkPublishedHtml(dir, ctx, errors) {
   for (const tag of ['<title>Page not found — Run It Bet</title>', '<meta property="og:title" content="Page not found — Run It Bet"', '<meta name="twitter:title" content="Page not found — Run It Bet"']) {
     if (!notFound.includes(tag)) errors.push('404.html: expected page-not-found title');
   }
+  const listed = new Set();
   for (const [, url] of read('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)) {
     if (!url.startsWith(`${ctx.origin}/`)) { errors.push(`sitemap.xml: unexpected origin ${url}`); continue; }
     const route = url.slice(ctx.origin.length);
-    if (/^\/(settings|404(?:\.html)?)(?:\/|$)/.test(route)) errors.push(`sitemap.xml: noindex URL ${url}`);
+    if (listed.has(route)) errors.push(`sitemap.xml: duplicate URL ${url}`);
+    listed.add(route);
+    if (!route.endsWith('/') || /[?#]/.test(route)) errors.push(`sitemap.xml: noncanonical URL ${url}`);
+    if (/^\/(settings|clip|404(?:\.html)?)(?:\/|$)/.test(route)) errors.push(`sitemap.xml: noindex URL ${url}`);
     const page = read(`${route.slice(1)}index.html`);
     if (!page.includes('<meta name="robots" content="index, follow"')) errors.push(`${url}: sitemap page must be index, follow`);
-    if (!page.includes(`<link rel="canonical" href="${url}"`)) errors.push(`${url}: sitemap page must have a self-canonical`);
+  }
+  for (const route of ['/', ...STATIC_PAGES.filter(page => page !== 'settings').map(page => `/${page}/`)]) {
+    if (!listed.has(route)) errors.push(`${route}: missing from sitemap`);
   }
   const escape = (v) => String(v ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
   let board, feed;
@@ -351,7 +357,7 @@ function checkPublishedHtml(dir, ctx, errors) {
       || (p.stats || []).some(([label]) => ['Our AI\'s estimate', 'Edge after Kalshi fee'].includes(label));
     if (hidden) errors.push(`${p.id || p.pickId}: public JSON still has the AI estimate or edge`);
   }
-  const safeId = (id) => typeof id === 'string' && id !== '.' && id !== '..' && /^[A-Za-z0-9._-]+$/.test(id);
+  const safeId = (id) => typeof id === 'string' && id.length <= 200 && id !== '.' && id !== '..' && /^[A-Za-z0-9._-]+$/.test(id);
   const expectedCurrent = current.map((p) => p.id).sort();
   const actualCurrent = [...body('index.html').matchAll(/data-pick-id="([^"]+)"/g)].map((m) => m[1]).sort();
   if (JSON.stringify(expectedCurrent) !== JSON.stringify(actualCurrent)) errors.push('index.html: published pick set differs from board');
@@ -372,15 +378,33 @@ function checkPublishedHtml(dir, ctx, errors) {
       Number.isFinite(pick.kind === 'kalshi' ? pick.lockedPrice : pick.kalshiAsk) ? `${pick.kind === 'kalshi' ? pick.lockedPrice : pick.kalshiAsk}¢` : null, pick.odds];
     for (const value of values) if (value != null && !html.includes(escape(value))) errors.push(`${rel}: publication price or probability differs from JSON`);
     for (const value of Object.values(pick.times || {})) if (value && !html.includes(`datetime="${escape(value)}"`)) errors.push(`${rel}: recorded timestamp differs from JSON`);
-    if (!read('sitemap.xml').includes(`<loc>${ctx.origin}${route}</loc>`)) errors.push(`${rel}: missing from sitemap`);
+    if (!listed.has(route)) errors.push(`${rel}: missing from sitemap`);
+    if (!ctx.files.has(`clip/${pick.id}/index.html`)) errors.push(`${rel}: missing legacy clip redirect`);
     const page = read(rel);
-    if (!page.includes(`<link rel="canonical" href="${ctx.origin}${route}"`)
-        || !page.includes(`<meta property="og:url" content="${ctx.origin}${route}"`)) errors.push(`${rel}: canonical or Open Graph URL mismatch`);
     const schemas = [...page.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].flatMap((m) => { try { return [JSON.parse(m[1])]; } catch { return []; } });
     if (!schemas.some((s) => s['@type'] === 'Article' && s.url === `${ctx.origin}${route}`
         && s.articleBody === [pick.why, ...(pick.reasoning || [])].filter(Boolean).join('\n'))) errors.push(`${rel}: article schema differs from published analysis`);
   }
   for (const rel of ctx.files) if (rel.endsWith('.html')) {
+    const html = read(rel);
+    const clipId = rel.match(/^clip\/([^/]+)\/index\.html$/)?.[1];
+    if (clipId) {
+      // A redirect is not an app shell. Verify it against the public pick
+      // and its page, independently of the generator and the local server.
+      const target = `/pick/${clipId}/`;
+      if (!safeId(clipId) || !picks.has(clipId) || !ctx.files.has(`pick/${clipId}/index.html`)
+          || !html.includes(`<meta http-equiv="refresh" content="0;url=${target}">`)
+          || (html.match(/http-equiv/gi) || []).length !== 1 || /<script\b/i.test(html)
+          || !html.includes('<meta name="robots" content="noindex, follow">')
+          || !html.includes(`<link rel="canonical" href="${ctx.origin}${target}">`)
+          || !html.includes(`<a href="${target}">`)) errors.push(`${rel}: invalid legacy clip redirect`);
+      continue;
+    }
+    if (rel.endsWith('index.html')) {
+      const url = ctx.origin + '/' + rel.slice(0, -'index.html'.length);
+      if ((html.match(/rel="canonical"/g) || []).length !== 1 || !html.includes(`<link rel="canonical" href="${url}"`)
+          || !html.includes(`<meta property="og:url" content="${url}"`)) errors.push(`${rel}: canonical or Open Graph URL mismatch`);
+    }
     const decode = value => value?.replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&gt;/g, '>').replace(/&lt;/g, '<').replace(/&amp;/g, '&');
     // Presentation data may omit unused fields, but cannot invent or alter a public value.
     const subset = (small, large) => {
@@ -388,7 +412,7 @@ function checkPublishedHtml(dir, ctx, errors) {
       if (small && typeof small === 'object') return large && typeof large === 'object' && Object.entries(small).every(([key, value]) => subset(value, large[key]));
       return small === large;
     };
-    const embedded = read(rel).match(/<template id="published-board">([\s\S]*?)<\/template>/)?.[1];
+    const embedded = html.match(/<template id="published-board">([\s\S]*?)<\/template>/)?.[1];
     try {
       const data = JSON.parse(decode(embedded));
       if (!subset(data, board) || JSON.stringify(data.snapshot) !== JSON.stringify(board.snapshot)
@@ -396,14 +420,20 @@ function checkPublishedHtml(dir, ctx, errors) {
       checkJsonValue(data, `${rel} embedded board`, ctx, errors);
       const id = rel.match(/^pick\/([^/]+)\/index\.html$/)?.[1];
       if (id && picks.has(id)) {
-        const pick = JSON.parse(decode(read(rel).match(/<template id="published-pick">([\s\S]*?)<\/template>/)?.[1]));
+        const pick = JSON.parse(decode(html.match(/<template id="published-pick">([\s\S]*?)<\/template>/)?.[1]));
         if (pick.id !== id || !subset(pick, picks.get(id))) errors.push(`${rel}: embedded pick differs from public receipt`);
         checkJsonValue(pick, `${rel} embedded pick`, ctx, errors);
       }
     } catch { errors.push(`${rel}: missing or invalid embedded publication`); }
-    for (const m of read(rel).matchAll(/href="(\/[^"#?]*)(?:[?#][^"]*)?"/g)) {
-      const target = m[1].slice(1);
-      if (!ctx.files.has(target) && !ctx.files.has(`${target}${target && !target.endsWith('/') ? '/' : ''}index.html`)) errors.push(`${rel}: missing internal link ${m[1]}`);
+    for (const [, href] of html.matchAll(/href="([^"]+)"/g)) {
+      const local = href.startsWith(ctx.origin + '/') ? href.slice(ctx.origin.length) : href;
+      if (!local.startsWith('/')) continue;
+      const route = local.split(/[?#]/, 1)[0];
+      if (/^\/clip(?:\/|$)|\/index\.html$/.test(route) || (!route.endsWith('/') && ctx.files.has(route.slice(1) + '/index.html'))) {
+        errors.push(`${rel}: noncanonical internal link ${href}`);
+      }
+      const target = route.slice(1) + (route.endsWith('/') ? 'index.html' : '');
+      if (!ctx.files.has(target)) errors.push(`${rel}: missing internal link ${href}`);
     }
   }
 }
