@@ -1,6 +1,6 @@
 {
   "day": "2026-12-11",
-  "checkedAt": "2026-12-12T01:48:32.265Z",
+  "checkedAt": "2026-12-12T02:48:36.642Z",
   "picks": {
     "pub-2026-12-11-KXHIGHDEN-26DEC11-T62-No": {
       "ticker": "KXHIGHDEN-26DEC11-T62",
@@ -12,9 +12,9 @@
     "sp-2026-12-11-nhl-401892906": {
       "ticker": "KXNHLGAME-26DEC11CGYPHI-CGY",
       "side": "Yes",
-      "cents": 2,
+      "cents": 0,
       "decided": "losing",
-      "settled": false
+      "settled": true
     }
   }
 }
