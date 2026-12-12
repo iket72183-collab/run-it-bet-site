@@ -231,10 +231,21 @@ function checkFeed(feed, ctx, errors) {
   }
 }
 
-// api/live.json: the intraday market check (scripts/market-check.mjs). Decided or settled picks only.
+// api/live.json: the intraday market check and optional final scores for published picks.
 function checkLive(live, errors) {
   const f = 'api/live.json';
   if (!isObject(live) || !DAY.test(String(live.day)) || Number.isNaN(Date.parse(live.checkedAt)) || !isObject(live.picks)) return errors.push(`${f}: expected { day, checkedAt, picks }`);
+  if (live.finalScores !== undefined) {
+    if (!isObject(live.finalScores)) return errors.push(`${f}: invalid finalScores`);
+    for (const [id, score] of Object.entries(live.finalScores)) {
+      if (!isObject(score) || !/^\d+$/.test(String(score.gameId))
+        || ![score.teamScore, score.oppScore].every(n => Number.isSafeInteger(n) && n >= 0)
+        || ![score.team, score.opp, score.detail].every(s => typeof s === 'string' && s.length > 0 && s.length <= 80)
+        || Object.keys(score).some(k => !['gameId', 'team', 'opp', 'teamScore', 'oppScore', 'detail'].includes(k))) {
+        errors.push(`${f}.finalScores.${id}: invalid final score`);
+      }
+    }
+  }
   for (const [id, p] of Object.entries(live.picks)) {
     const where = `${f}.picks.${id}`;
     if (!isObject(p)) { errors.push(`${where}: not an object`); continue; }

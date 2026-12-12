@@ -1,6 +1,6 @@
 {
   "day": "2026-12-11",
-  "checkedAt": "2026-12-12T06:48:52.353Z",
+  "checkedAt": "2026-12-12T08:26:42.044Z",
   "picks": {
     "pub-2026-12-11-KXHIGHDEN-26DEC11-T62-No": {
       "ticker": "KXHIGHDEN-26DEC11-T62",
@@ -15,6 +15,16 @@
       "cents": 0,
       "decided": "losing",
       "settled": true
+    }
+  },
+  "finalScores": {
+    "sp-2026-12-11-nhl-401892906": {
+      "gameId": "401892906",
+      "detail": "Final",
+      "team": "Flames",
+      "opp": "Flyers",
+      "teamScore": 0,
+      "oppScore": 4
     }
   }
 }
