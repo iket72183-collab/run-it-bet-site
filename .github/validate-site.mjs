@@ -16,6 +16,7 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 
 export const DEFAULT_ORIGIN = 'https://www.runitbet.com';
@@ -24,6 +25,7 @@ const STATIC_PAGES = ['agents', 'how-we-pick', 'legal', 'responsible-gaming', 's
 const REQUIRED = ['index.html', '404.html', 'robots.txt', 'sitemap.xml', 'llms.txt', 'favicon.svg', '.build-commit',
   'api/board.json', 'api/agent/today.json', ...STATIC_PAGES.map((p) => `${p}/index.html`)];
 
+const FEATURE_FILE = /^api\/feature\/(\d{4}-\d{2}-\d{2})-([0-9a-f]{16})\.webp$/;
 // Every path the publisher may produce. Anything else is rejected, whatever it contains.
 const ALLOWED_PATHS = [
   /^(index|404)\.html$/,
@@ -33,7 +35,8 @@ const ALLOWED_PATHS = [
   /^assets\/[A-Za-z0-9._-]+\.(js|css|svg|png|jpe?g|webp|woff2?)$/,
   /^share\/[A-Za-z0-9._-]+\.(png|jpe?g|webp)$/,
   /^pick\/[A-Za-z0-9._-]+\/index\.html$/,
-  /^api\/(board|snapshots|live|audio)\.json$/,
+  /^api\/(board|snapshots|live|audio|feature)\.json$/,
+  FEATURE_FILE,
   /^audio\/[A-Za-z0-9._-]+\.mp3$/, // "Listen" recordings (scripts/publish-audio.mjs)
   /^api\/agent\/today\.json$/,
   /^api\/archive\/[A-Za-z0-9._-]+\.json$/,
@@ -137,6 +140,60 @@ function checkAudio(manifest, dir, ctx, errors) {
     if (!Number.isInteger(entry.seconds) || entry.seconds < 1 || entry.seconds > 300) errors.push(`${where}.seconds: must be 1-300`);
     const extra = Object.keys(entry).filter((k) => !['src', 'seconds'].includes(k));
     if (extra.length) errors.push(`${where}: unexpected ${extra.join(', ')}`);
+  }
+}
+
+// The daily encoder produces a single opaque VP8 key frame. Disallow metadata,
+// animation, additional chunks and trailing bytes in the public image.
+function checkFeatureImage(dir, name, hash, errors) {
+  const file = path.join(dir, name);
+  const stat = fs.lstatSync(file);
+  if (!stat.isFile() || stat.size > 900_000) return errors.push(`${name}: expected a regular file up to 900000 bytes`);
+  const bytes = fs.readFileSync(file);
+  if (createHash('sha256').update(bytes).digest('hex').slice(0, 16) !== hash) {
+    errors.push(`${name}: SHA-256 prefix differs from file name`);
+  }
+  if (bytes.length < 32 || bytes.toString('latin1', 0, 4) !== 'RIFF' || bytes.readUInt32LE(4) !== bytes.length - 8 ||
+      bytes.toString('latin1', 8, 16) !== 'WEBPVP8 ') {
+    return errors.push(`${name}: expected a standalone VP8 WebP`);
+  }
+  const length = bytes.readUInt32LE(16);
+  // The VP8 frame tag packs frame type, version, visibility and first partition size.
+  // Require a visible key frame (bit 0 clear, bit 4 set) with version 0–3.
+  const tag = bytes.readUIntLE(20, 3);
+  const partition = tag >>> 5;
+  if (20 + length + (length & 1) !== bytes.length || ((length & 1) && bytes.at(-1) !== 0) ||
+      (tag & 0x19) !== 0x10 || !partition || partition >= length - 10 || bytes.readUIntBE(23, 3) !== 0x9d012a ||
+      bytes.readUInt16LE(26) !== 1664 || bytes.readUInt16LE(28) !== 640) {
+    errors.push(`${name}: expected one 1664x640 VP8 key frame`);
+  }
+}
+
+// Past editions remain valid while a newer board waits for its illustration.
+// Never open a manifest-provided path. Match against the site's inventory.
+function checkFeature(manifest, unlisted, errors) {
+  if (!isObject(manifest) || Object.keys(manifest).length !== 1 || !isObject(manifest.days)) {
+    return errors.push('api/feature.json: expected only { days }');
+  }
+  for (const [day, entry] of Object.entries(manifest.days)) {
+    const where = `api/feature.json.days.${day}`;
+    if (!DAY.test(day) || !Number.isFinite(Date.parse(day)) || new Date(day).toISOString().slice(0, 10) !== day) {
+      errors.push(`${where}: invalid calendar day`);
+      continue;
+    }
+    if (!isObject(entry) || Object.keys(entry).some((key) => !['id', 'src', 'accent'].includes(key))) {
+      errors.push(`${where}: expected only { id, src, accent }`);
+      continue;
+    }
+    if (typeof entry.id !== 'string' || !/^[A-Za-z0-9._-]{1,200}$/.test(entry.id) || entry.id === '.' || entry.id === '..') {
+      errors.push(`${where}: unsafe pick id`);
+    }
+    if (typeof entry.accent !== 'string' || !/^#[0-9a-f]{6}$/.test(entry.accent)) errors.push(`${where}: invalid accent`);
+    if (typeof entry.src !== 'string' || !entry.src.startsWith('/') || FEATURE_FILE.exec(entry.src.slice(1))?.[1] !== day) {
+      errors.push(`${where}: invalid feature source`);
+    } else if (!unlisted.delete(entry.src.slice(1))) {
+      errors.push(`${where}: ${entry.src} is missing`);
+    }
   }
 }
 
@@ -357,6 +414,7 @@ export function validateSite(dir, { origin = DEFAULT_ORIGIN, requirePublishedHtm
   const errors = [];
   const originHost = new URL(origin).hostname;
   const ctx = { origin, selfHosts: new Set([originHost]), files: new Set() };
+  const unlistedFeatures = new Set();
   const entries = walk(dir);
   for (const e of entries) ctx.files.add(e.name);
 
@@ -364,6 +422,11 @@ export function validateSite(dir, { origin = DEFAULT_ORIGIN, requirePublishedHtm
     if (symlink) { errors.push(`${name}: symbolic link`); continue; }
     if (FORBIDDEN_NAMES.test(name)) { errors.push(`${name}: internal or secret-bearing file must not be published`); continue; }
     if (!ALLOWED_PATHS.some((re) => re.test(name))) errors.push(`${name}: not part of the public site layout`);
+    const feature = FEATURE_FILE.exec(name);
+    if (feature) {
+      unlistedFeatures.add(name);
+      checkFeatureImage(dir, name, feature[2], errors);
+    }
   }
   for (const name of REQUIRED) if (!ctx.files.has(name)) errors.push(`${name}: missing`);
 
@@ -374,6 +437,11 @@ export function validateSite(dir, { origin = DEFAULT_ORIGIN, requirePublishedHtm
     if (name.endsWith('.json')) {
       let data;
       try { data = JSON.parse(text); } catch { errors.push(`${name}: not valid JSON`); continue; }
+      if (name === 'api/feature.json') {
+        const before = errors.length;
+        checkFeature(data, unlistedFeatures, errors);
+        if (errors.length !== before) continue;
+      }
       checkJsonValue(data, name, ctx, errors);
       if (name === 'api/board.json') checkBoard(data, errors);
       else if (name === 'api/agent/today.json') checkFeed(data, ctx, errors);
@@ -388,6 +456,7 @@ export function validateSite(dir, { origin = DEFAULT_ORIGIN, requirePublishedHtm
     }
   }
 
+  for (const name of unlistedFeatures) errors.push(`${name}: missing from api/feature.json`);
   if (ctx.files.has('.build-commit')) {
     const stamp = fs.readFileSync(path.join(dir, '.build-commit'), 'utf8').trim();
     // Informational only (which source commit built this, and for which address); never a credential.
