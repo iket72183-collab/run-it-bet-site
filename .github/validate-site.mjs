@@ -379,6 +379,8 @@ function checkPublishedHtml(dir, ctx, errors) {
     for (const point of [...(Array.isArray(q?.caseFor) ? q.caseFor : []), ...(Array.isArray(q?.caseAgainst) ? q.caseAgainst : [])]) {
       if (!html.includes(escape(String(point?.text))) || !html.includes(escape(String(point?.sourceLabel)))) errors.push(`${rel}: quick read differs from JSON`);
     }
+    // Trial 2026-12-13: the AI's % may appear inside the quick read only, as a whole 1-99, and on the page.
+    if (q && 'aiChance' in q && !(Number.isInteger(q.aiChance) && q.aiChance >= 1 && q.aiChance <= 99 && html.includes(`Our AI says ${q.aiChance}%`))) errors.push(`${rel}: quick read AI % invalid or missing from the page`);
     for (const c of Array.isArray(q?.checks) ? q.checks : []) {
       if (!html.includes(escape(String(c?.value)))) errors.push(`${rel}: quick read check differs from JSON`);
     }
