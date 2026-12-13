@@ -374,6 +374,14 @@ function checkPublishedHtml(dir, ctx, errors) {
     for (const text of [pick.pick, pick.why, ...reasoning, ...stats.flat()]) {
       if (text != null && !html.includes(escape(text))) errors.push(`${rel}: published explanation or statistic differs from JSON`);
     }
+    // The quick read (2026-12-13): every point and check in the JSON is on the page, with its source.
+    const q = pick.quickRead && typeof pick.quickRead === 'object' ? pick.quickRead : null;
+    for (const point of [...(Array.isArray(q?.caseFor) ? q.caseFor : []), ...(Array.isArray(q?.caseAgainst) ? q.caseAgainst : [])]) {
+      if (!html.includes(escape(String(point?.text))) || !html.includes(escape(String(point?.sourceLabel)))) errors.push(`${rel}: quick read differs from JSON`);
+    }
+    for (const c of Array.isArray(q?.checks) ? q.checks : []) {
+      if (!html.includes(escape(String(c?.value)))) errors.push(`${rel}: quick read check differs from JSON`);
+    }
     const values = [Number.isFinite(pick.confidence) ? `${pick.confidence}%` : null,
       Number.isFinite(pick.kind === 'kalshi' ? pick.lockedPrice : pick.kalshiAsk) ? `${pick.kind === 'kalshi' ? pick.lockedPrice : pick.kalshiAsk}¢` : null, pick.odds];
     for (const value of values) if (value != null && !html.includes(escape(value))) errors.push(`${rel}: publication price or probability differs from JSON`);
