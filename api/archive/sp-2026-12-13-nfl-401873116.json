@@ -1,0 +1,75 @@
+{
+  "id": "sp-2026-12-13-nfl-401873116",
+  "kind": "sports",
+  "source": "sportsbook",
+  "live": true,
+  "method": "ai",
+  "sport": "NFL",
+  "gameId": "401873116",
+  "event": "Tampa Bay Buccaneers @ Baltimore Ravens",
+  "home": "Baltimore Ravens",
+  "away": "Tampa Bay Buccaneers",
+  "homeAbbr": "BAL",
+  "awayAbbr": "TB",
+  "commence": "2026-12-13T18:00Z",
+  "market": "Moneyline",
+  "team": "Tampa Bay Buccaneers",
+  "pick": "Tampa Bay Buccaneers ML",
+  "odds": "+115",
+  "lockedOdds": 115,
+  "confidence": 45,
+  "risk": "Value",
+  "expertId": "ai-desk",
+  "why": "Baltimore has lost seven straight games and is starting backup Jacoby Brissett with Lamar Jackson on injured reserve, and the Ravens are just 1-4 at home.",
+  "caution": "Tampa is missing safety Antoine Winfield Jr. and may be without receiver Chris Godwin, who is questionable with a shoulder issue.",
+  "research": "ESPN injury report, team records, recent results and schedule; National Weather Service game-time forecast",
+  "kalshiTicker": "KXNFLGAME-26DEC13TBBAL-TB",
+  "kalshiEventTicker": "KXNFLGAME-26DEC13TBBAL",
+  "kalshiUrl": "https://kalshi.com/markets/kxnflgame/market/kxnflgame-26dec13tbbal",
+  "kalshiAsk": 45,
+  "reasoning": [
+    "Our AI models' reason: Baltimore has lost seven straight games and is starting backup Jacoby Brissett with Lamar Jackson on injured reserve, and the Ravens are just 1-4 at home.",
+    "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results, and the National Weather Service forecast for the stadium.",
+    "Tampa Bay Buccaneers: 4-8; Baltimore Ravens: 4-8.",
+    "Tampa Bay Buccaneers, last 5: W 20-12 vs Los Angeles Chargers (now 1-11); L 20-38 vs Carolina Panthers (now 6-6); L 21-31 at Detroit Lions (now 9-3); L 24-27 at Chicago Bears (now 10-2); W 16-0 vs Atlanta Falcons (now 3-9). Against teams with winning records this season (by their current records): 0-7.",
+    "Baltimore Ravens, last 5: L 23-26 at Houston Texans (now 5-7); L 33-35 at Carolina Panthers (now 6-6); L 20-23 vs Los Angeles Chargers (now 1-11); L 10-33 vs Jacksonville Jaguars (now 8-4); L 10-36 at Buffalo Bills (now 10-2). Streak: lost 7 in a row. Against teams with winning records this season (by their current records): 0-4.",
+    "What could go wrong: Tampa is missing safety Antoine Winfield Jr. and may be without receiver Chris Godwin, who is questionable with a shoulder issue.",
+    "Removing the bookmaker's cut, the 4-book consensus puts Tampa Bay Buccaneers's chance near 45%. That is the market's price.",
+    "On Kalshi, Tampa Bay Buccaneers's contract cost 45¢ at the lock."
+  ],
+  "stats": [
+    [
+      "Odds at lock",
+      "+115 · BetMGM"
+    ],
+    [
+      "Market-implied at lock",
+      "45%"
+    ],
+    [
+      "Kalshi price at lock",
+      "45¢"
+    ],
+    [
+      "Books compared",
+      "4"
+    ]
+  ],
+  "generatedAt": 1797170495194,
+  "quoteAsOf": 1797170496370,
+  "publishedAt": 1797170496381,
+  "archived": true,
+  "outcome": null,
+  "marketStatus": "pending",
+  "settlementCents": null,
+  "rulesUrl": null,
+  "settlementNote": null,
+  "units": 0,
+  "pending": false,
+  "times": {
+    "generatedAt": "2026-12-13T14:01:35.194Z",
+    "lockedAt": "2026-12-13T14:01:36.381Z",
+    "quoteAsOf": "2026-12-13T14:01:36.370Z",
+    "sitePublishedAt": "2026-12-13T14:30:06.621Z"
+  }
+}

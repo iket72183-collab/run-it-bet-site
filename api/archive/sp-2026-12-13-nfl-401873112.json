@@ -1,0 +1,75 @@
+{
+  "id": "sp-2026-12-13-nfl-401873112",
+  "kind": "sports",
+  "source": "sportsbook",
+  "live": true,
+  "method": "ai",
+  "sport": "NFL",
+  "gameId": "401873112",
+  "event": "Denver Broncos @ New York Jets",
+  "home": "New York Jets",
+  "away": "Denver Broncos",
+  "homeAbbr": "NYJ",
+  "awayAbbr": "DEN",
+  "commence": "2026-12-13T18:00Z",
+  "market": "Moneyline",
+  "team": "Denver Broncos",
+  "pick": "Denver Broncos ML",
+  "odds": "-157",
+  "lockedOdds": -157,
+  "confidence": 59,
+  "risk": "Value",
+  "expertId": "ai-desk",
+  "why": "Denver is 9-3 with Bo Nix coming off a 23-of-27, three-touchdown showing in a 41-10 blowout win, while the Jets are just 1-6 against winning teams this season.",
+  "caution": "Denver is only 3-3 on the road and was blown out 5-27 at Pittsburgh in their last away game.",
+  "research": "ESPN injury report, team records, recent results and schedule; National Weather Service game-time forecast",
+  "kalshiTicker": "KXNFLGAME-26DEC13DENNYJ-DEN",
+  "kalshiEventTicker": "KXNFLGAME-26DEC13DENNYJ",
+  "kalshiUrl": "https://kalshi.com/markets/kxnflgame/market/kxnflgame-26dec13dennyj",
+  "kalshiAsk": 61,
+  "reasoning": [
+    "Our AI models' reason: Denver is 9-3 with Bo Nix coming off a 23-of-27, three-touchdown showing in a 41-10 blowout win, while the Jets are just 1-6 against winning teams this season.",
+    "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results, and the National Weather Service forecast for the stadium.",
+    "Denver Broncos: 9-3; New York Jets: 4-8.",
+    "Denver Broncos, last 5: W 41-10 vs Miami Dolphins (now 1-11); L 5-27 at Pittsburgh Steelers (now 8-4); W 38-24 vs Las Vegas Raiders (now 5-7); W 26-21 at Carolina Panthers (now 6-6); W 28-24 vs Kansas City Chiefs (now 9-3). Against teams with winning records this season (by their current records): 4-3.",
+    "New York Jets, last 5: W 23-12 at Miami Dolphins (now 1-11); W 27-24 at Los Angeles Chargers (now 1-11); L 12-31 vs Buffalo Bills (now 10-2); L 12-35 at Kansas City Chiefs (now 9-3); L 33-38 vs Las Vegas Raiders (now 5-7). Streak: won 2 in a row. Against teams with winning records this season (by their current records): 1-6.",
+    "What could go wrong: Denver is only 3-3 on the road and was blown out 5-27 at Pittsburgh in their last away game.",
+    "Removing the bookmaker's cut, the 4-book consensus puts Denver Broncos's chance near 59%. That is the market's price.",
+    "On Kalshi, Denver Broncos's contract cost 61¢ at the lock."
+  ],
+  "stats": [
+    [
+      "Odds at lock",
+      "-157 · BetRivers"
+    ],
+    [
+      "Market-implied at lock",
+      "59%"
+    ],
+    [
+      "Kalshi price at lock",
+      "61¢"
+    ],
+    [
+      "Books compared",
+      "4"
+    ]
+  ],
+  "generatedAt": 1797170495194,
+  "quoteAsOf": 1797170496370,
+  "publishedAt": 1797170496381,
+  "archived": true,
+  "outcome": null,
+  "marketStatus": "pending",
+  "settlementCents": null,
+  "rulesUrl": null,
+  "settlementNote": null,
+  "units": 0,
+  "pending": false,
+  "times": {
+    "generatedAt": "2026-12-13T14:01:35.194Z",
+    "lockedAt": "2026-12-13T14:01:36.381Z",
+    "quoteAsOf": "2026-12-13T14:01:36.370Z",
+    "sitePublishedAt": "2026-12-13T14:30:06.621Z"
+  }
+}
