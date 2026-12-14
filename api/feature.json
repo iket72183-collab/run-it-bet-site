@@ -9,6 +9,11 @@
       "id": "sp-2026-12-13-nfl-401873116",
       "src": "/api/feature/2026-12-13-b7125a96d30bc61f.webp",
       "accent": "#ff7365"
+    },
+    "2026-12-14": {
+      "id": "sp-2026-12-14-nhl-401892928",
+      "src": "/api/feature/2026-12-14-6f03146324eebb43.webp",
+      "accent": "#ffa15e"
     }
   }
 }
