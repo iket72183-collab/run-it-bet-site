@@ -1,72 +1,85 @@
 {
   "sports": {
     "source": "espn",
-    "day": "2026-12-13",
-    "lockedAt": 1797170496381,
+    "day": "2026-12-14",
+    "lockedAt": 1797256970082,
     "publicationState": "published",
     "aiDesk": true,
     "reason": null,
     "picks": [
       {
-        "id": "sp-2026-12-13-nfl-401873116",
+        "id": "sp-2026-12-14-nhl-401892928",
         "kind": "sports",
         "source": "sportsbook",
         "live": true,
         "method": "ai",
-        "sport": "NFL",
-        "gameId": "401873116",
-        "event": "Tampa Bay Buccaneers @ Baltimore Ravens",
-        "home": "Baltimore Ravens",
-        "away": "Tampa Bay Buccaneers",
-        "homeAbbr": "BAL",
-        "awayAbbr": "TB",
-        "commence": "2026-12-13T18:00Z",
+        "sport": "NHL",
+        "gameId": "401892928",
+        "event": "Edmonton Oilers @ Montreal Canadiens",
+        "home": "Montreal Canadiens",
+        "away": "Edmonton Oilers",
+        "homeAbbr": "MTL",
+        "awayAbbr": "EDM",
+        "commence": "2026-12-15T00:30Z",
         "market": "Moneyline",
-        "team": "Tampa Bay Buccaneers",
-        "pick": "Tampa Bay Buccaneers ML",
-        "odds": "+115",
-        "lockedOdds": 115,
-        "confidence": 45,
+        "team": "Edmonton Oilers",
+        "pick": "Edmonton Oilers ML",
+        "odds": "-102",
+        "lockedOdds": -102,
+        "confidence": 49,
         "risk": "Value",
         "expertId": "ai-desk",
-        "why": "Baltimore has lost seven straight games and is starting backup Jacoby Brissett with Lamar Jackson on injured reserve, and the Ravens are just 1-4 at home.",
-        "caution": "Tampa is missing safety Antoine Winfield Jr. and may be without receiver Chris Godwin, who is questionable with a shoulder issue.",
-        "research": "ESPN injury report, team records, recent results and schedule; National Weather Service game-time forecast",
-        "kalshiTicker": "KXNFLGAME-26DEC13TBBAL-TB",
-        "kalshiEventTicker": "KXNFLGAME-26DEC13TBBAL",
-        "kalshiUrl": "https://kalshi.com/markets/kxnflgame/market/kxnflgame-26dec13tbbal",
-        "kalshiAsk": 45,
+        "why": "Edmonton brings a seven-game winning streak and a 15-2-2 road record into Montreal, where the Canadiens are just 6-8-4 on home ice. The Oilers have no short-term injuries, while Montreal has Ivan Demidov listed as day-to-day.",
+        "caution": "Montreal is playing at home and recently beat the Florida Panthers 4-2, a team with a 20-10-3 record.",
+        "quickRead": {
+          "aiChance": 56,
+          "checks": [
+            {
+              "label": "Rest",
+              "value": "Normal rest for both teams"
+            },
+            {
+              "label": "Game-time decisions",
+              "value": "Ivan Demidov (MTL, RW, undisclosed, day-to-day)"
+            }
+          ]
+        },
+        "research": "ESPN injury report, team records, recent results and schedule",
+        "kalshiTicker": "KXNHLGAME-26DEC14EDMMTL-EDM",
+        "kalshiEventTicker": "KXNHLGAME-26DEC14EDMMTL",
+        "kalshiUrl": "https://kalshi.com/markets/kxnhlgame/market/kxnhlgame-26dec14edmmtl",
+        "kalshiAsk": 49,
         "reasoning": [
-          "Our AI models' reason: Baltimore has lost seven straight games and is starting backup Jacoby Brissett with Lamar Jackson on injured reserve, and the Ravens are just 1-4 at home.",
-          "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results, and the National Weather Service forecast for the stadium.",
-          "Tampa Bay Buccaneers: 4-8; Baltimore Ravens: 4-8.",
-          "Tampa Bay Buccaneers, last 5: W 20-12 vs Los Angeles Chargers (now 1-11); L 20-38 vs Carolina Panthers (now 6-6); L 21-31 at Detroit Lions (now 9-3); L 24-27 at Chicago Bears (now 10-2); W 16-0 vs Atlanta Falcons (now 3-9). Against teams with winning records this season (by their current records): 0-7.",
-          "Baltimore Ravens, last 5: L 23-26 at Houston Texans (now 5-7); L 33-35 at Carolina Panthers (now 6-6); L 20-23 vs Los Angeles Chargers (now 1-11); L 10-33 vs Jacksonville Jaguars (now 8-4); L 10-36 at Buffalo Bills (now 10-2). Streak: lost 7 in a row. Against teams with winning records this season (by their current records): 0-4.",
-          "What could go wrong: Tampa is missing safety Antoine Winfield Jr. and may be without receiver Chris Godwin, who is questionable with a shoulder issue.",
-          "Removing the bookmaker's cut, the 4-book consensus puts Tampa Bay Buccaneers's chance near 45%. That is the market's price.",
-          "On Kalshi, Tampa Bay Buccaneers's contract cost 45¢ at the lock."
+          "Our AI models' reason: Edmonton brings a seven-game winning streak and a 15-2-2 road record into Montreal, where the Canadiens are just 6-8-4 on home ice. The Oilers have no short-term injuries, while Montreal has Ivan Demidov listed as day-to-day.",
+          "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results.",
+          "Edmonton Oilers: 24-7-4; Montreal Canadiens: 16-12-6.",
+          "Edmonton Oilers, last 5: W 1-0 at Ottawa Senators (now 22-9-4); W 3-1 at Buffalo Sabres (now 14-13-5); W 5-1 at Minnesota Wild (now 22-7-6); W 4-2 at Chicago Blackhawks (now 12-20-2); W 4-2 vs Washington Capitals (now 17-13-0). Streak: won 7 in a row. Against teams with winning records this season (by their current records): 14-7.",
+          "Montreal Canadiens, last 5: W 5-2 at Columbus Blue Jackets (now 14-16-1); L 3-4 vs Anaheim Ducks (now 16-16-3); L 3-5 vs Vegas Golden Knights (now 19-8-7); L 1-2 vs Ottawa Senators (now 22-9-4); W 4-2 vs Florida Panthers (now 20-10-3). Against teams with winning records this season (by their current records): 10-13.",
+          "What could go wrong: Montreal is playing at home and recently beat the Florida Panthers 4-2, a team with a 20-10-3 record.",
+          "Removing the bookmaker's cut, the 4-book consensus puts Edmonton Oilers's chance near 49%. That is the market's price.",
+          "On Kalshi, Edmonton Oilers's contract cost 49¢ at the lock."
         ],
         "stats": [
           [
             "Odds at lock",
-            "+115 · BetMGM"
+            "-102 · FanDuel"
           ],
           [
             "Market-implied at lock",
-            "45%"
+            "49%"
           ],
           [
             "Kalshi price at lock",
-            "45¢"
+            "49¢"
           ],
           [
             "Books compared",
             "4"
           ]
         ],
-        "generatedAt": 1797170495194,
-        "quoteAsOf": 1797170496370,
-        "publishedAt": 1797170496381,
+        "generatedAt": 1797256968694,
+        "quoteAsOf": 1797256970081,
+        "publishedAt": 1797256970082,
         "started": false,
         "outcome": null,
         "marketStatus": "pending",
@@ -76,107 +89,32 @@
         "units": 0,
         "pending": false,
         "times": {
-          "generatedAt": "2026-12-13T14:01:35.194Z",
-          "lockedAt": "2026-12-13T14:01:36.381Z",
-          "quoteAsOf": "2026-12-13T14:01:36.370Z",
-          "sitePublishedAt": "2026-12-13T14:30:06.621Z"
-        }
-      },
-      {
-        "id": "sp-2026-12-13-nfl-401873112",
-        "kind": "sports",
-        "source": "sportsbook",
-        "live": true,
-        "method": "ai",
-        "sport": "NFL",
-        "gameId": "401873112",
-        "event": "Denver Broncos @ New York Jets",
-        "home": "New York Jets",
-        "away": "Denver Broncos",
-        "homeAbbr": "NYJ",
-        "awayAbbr": "DEN",
-        "commence": "2026-12-13T18:00Z",
-        "market": "Moneyline",
-        "team": "Denver Broncos",
-        "pick": "Denver Broncos ML",
-        "odds": "-157",
-        "lockedOdds": -157,
-        "confidence": 59,
-        "risk": "Value",
-        "expertId": "ai-desk",
-        "why": "Denver is 9-3 with Bo Nix coming off a 23-of-27, three-touchdown showing in a 41-10 blowout win, while the Jets are just 1-6 against winning teams this season.",
-        "caution": "Denver is only 3-3 on the road and was blown out 5-27 at Pittsburgh in their last away game.",
-        "research": "ESPN injury report, team records, recent results and schedule; National Weather Service game-time forecast",
-        "kalshiTicker": "KXNFLGAME-26DEC13DENNYJ-DEN",
-        "kalshiEventTicker": "KXNFLGAME-26DEC13DENNYJ",
-        "kalshiUrl": "https://kalshi.com/markets/kxnflgame/market/kxnflgame-26dec13dennyj",
-        "kalshiAsk": 61,
-        "reasoning": [
-          "Our AI models' reason: Denver is 9-3 with Bo Nix coming off a 23-of-27, three-touchdown showing in a 41-10 blowout win, while the Jets are just 1-6 against winning teams this season.",
-          "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results, and the National Weather Service forecast for the stadium.",
-          "Denver Broncos: 9-3; New York Jets: 4-8.",
-          "Denver Broncos, last 5: W 41-10 vs Miami Dolphins (now 1-11); L 5-27 at Pittsburgh Steelers (now 8-4); W 38-24 vs Las Vegas Raiders (now 5-7); W 26-21 at Carolina Panthers (now 6-6); W 28-24 vs Kansas City Chiefs (now 9-3). Against teams with winning records this season (by their current records): 4-3.",
-          "New York Jets, last 5: W 23-12 at Miami Dolphins (now 1-11); W 27-24 at Los Angeles Chargers (now 1-11); L 12-31 vs Buffalo Bills (now 10-2); L 12-35 at Kansas City Chiefs (now 9-3); L 33-38 vs Las Vegas Raiders (now 5-7). Streak: won 2 in a row. Against teams with winning records this season (by their current records): 1-6.",
-          "What could go wrong: Denver is only 3-3 on the road and was blown out 5-27 at Pittsburgh in their last away game.",
-          "Removing the bookmaker's cut, the 4-book consensus puts Denver Broncos's chance near 59%. That is the market's price.",
-          "On Kalshi, Denver Broncos's contract cost 61¢ at the lock."
-        ],
-        "stats": [
-          [
-            "Odds at lock",
-            "-157 · BetRivers"
-          ],
-          [
-            "Market-implied at lock",
-            "59%"
-          ],
-          [
-            "Kalshi price at lock",
-            "61¢"
-          ],
-          [
-            "Books compared",
-            "4"
-          ]
-        ],
-        "generatedAt": 1797170495194,
-        "quoteAsOf": 1797170496370,
-        "publishedAt": 1797170496381,
-        "started": false,
-        "outcome": null,
-        "marketStatus": "pending",
-        "settlementCents": null,
-        "rulesUrl": null,
-        "settlementNote": null,
-        "units": 0,
-        "pending": false,
-        "times": {
-          "generatedAt": "2026-12-13T14:01:35.194Z",
-          "lockedAt": "2026-12-13T14:01:36.381Z",
-          "quoteAsOf": "2026-12-13T14:01:36.370Z",
-          "sitePublishedAt": "2026-12-13T14:30:06.621Z"
+          "generatedAt": "2026-12-14T14:02:48.694Z",
+          "lockedAt": "2026-12-14T14:02:50.082Z",
+          "quoteAsOf": "2026-12-14T14:02:50.081Z",
+          "sitePublishedAt": "2026-12-14T14:30:07.123Z"
         }
       }
     ]
   },
   "kalshi": {
     "source": "kalshi",
-    "day": "2026-12-13",
-    "lockedAt": 1797170480727,
+    "day": "2026-12-14",
+    "lockedAt": 1797256830089,
     "publicationState": "published",
-    "reason": "Our AI models found no researched pick worth making today.",
+    "reason": "Our AI models found no researched pick worth making today. Texas low temperatures get their own check at 9:30 AM.",
     "picks": [],
     "lowsCheck": {
       "time": "9:30 AM",
-      "state": "published",
-      "lockedAt": 1797175847393,
+      "state": "pending",
+      "lockedAt": null,
       "picks": 0,
-      "reason": "Our screen found no researched question with a clear call today."
+      "reason": null
     }
   },
   "snapshot": {
-    "id": "snapshot-2026-12-13-0930",
-    "slot": "09:30",
-    "sitePublishedAt": "2026-12-13T15:30:47.774Z"
+    "id": "snapshot-2026-12-14-0830",
+    "slot": "08:30",
+    "sitePublishedAt": "2026-12-14T14:30:07.123Z"
   }
 }
