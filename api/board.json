@@ -1,120 +1,31 @@
 {
   "sports": {
     "source": "espn",
-    "day": "2026-12-14",
-    "lockedAt": 1797256970082,
+    "day": "2026-12-15",
+    "lockedAt": 1797343243314,
     "publicationState": "published",
     "aiDesk": true,
-    "reason": null,
-    "picks": [
-      {
-        "id": "sp-2026-12-14-nhl-401892928",
-        "kind": "sports",
-        "source": "sportsbook",
-        "live": true,
-        "method": "ai",
-        "sport": "NHL",
-        "gameId": "401892928",
-        "event": "Edmonton Oilers @ Montreal Canadiens",
-        "home": "Montreal Canadiens",
-        "away": "Edmonton Oilers",
-        "homeAbbr": "MTL",
-        "awayAbbr": "EDM",
-        "commence": "2026-12-15T00:30Z",
-        "market": "Moneyline",
-        "team": "Edmonton Oilers",
-        "pick": "Edmonton Oilers ML",
-        "odds": "-102",
-        "lockedOdds": -102,
-        "confidence": 49,
-        "risk": "Value",
-        "expertId": "ai-desk",
-        "why": "Edmonton brings a seven-game winning streak and a 15-2-2 road record into Montreal, where the Canadiens are just 6-8-4 on home ice. The Oilers have no short-term injuries, while Montreal has Ivan Demidov listed as day-to-day.",
-        "caution": "Montreal is playing at home and recently beat the Florida Panthers 4-2, a team with a 20-10-3 record.",
-        "quickRead": {
-          "aiChance": 56,
-          "checks": [
-            {
-              "label": "Rest",
-              "value": "Normal rest for both teams"
-            },
-            {
-              "label": "Game-time decisions",
-              "value": "Ivan Demidov (MTL, RW, undisclosed, day-to-day)"
-            }
-          ]
-        },
-        "research": "ESPN injury report, team records, recent results and schedule",
-        "kalshiTicker": "KXNHLGAME-26DEC14EDMMTL-EDM",
-        "kalshiEventTicker": "KXNHLGAME-26DEC14EDMMTL",
-        "kalshiUrl": "https://kalshi.com/markets/kxnhlgame/market/kxnhlgame-26dec14edmmtl",
-        "kalshiAsk": 49,
-        "reasoning": [
-          "Our AI models' reason: Edmonton brings a seven-game winning streak and a 15-2-2 road record into Montreal, where the Canadiens are just 6-8-4 on home ice. The Oilers have no short-term injuries, while Montreal has Ivan Demidov listed as day-to-day.",
-          "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results.",
-          "Edmonton Oilers: 24-7-4; Montreal Canadiens: 16-12-6.",
-          "Edmonton Oilers, last 5: W 1-0 at Ottawa Senators (now 22-9-4); W 3-1 at Buffalo Sabres (now 14-13-5); W 5-1 at Minnesota Wild (now 22-7-6); W 4-2 at Chicago Blackhawks (now 12-20-2); W 4-2 vs Washington Capitals (now 17-13-0). Streak: won 7 in a row. Against teams with winning records this season (by their current records): 14-7.",
-          "Montreal Canadiens, last 5: W 5-2 at Columbus Blue Jackets (now 14-16-1); L 3-4 vs Anaheim Ducks (now 16-16-3); L 3-5 vs Vegas Golden Knights (now 19-8-7); L 1-2 vs Ottawa Senators (now 22-9-4); W 4-2 vs Florida Panthers (now 20-10-3). Against teams with winning records this season (by their current records): 10-13.",
-          "What could go wrong: Montreal is playing at home and recently beat the Florida Panthers 4-2, a team with a 20-10-3 record.",
-          "Removing the bookmaker's cut, the 4-book consensus puts Edmonton Oilers's chance near 49%. That is the market's price.",
-          "On Kalshi, Edmonton Oilers's contract cost 49¢ at the lock."
-        ],
-        "stats": [
-          [
-            "Odds at lock",
-            "-102 · FanDuel"
-          ],
-          [
-            "Market-implied at lock",
-            "49%"
-          ],
-          [
-            "Kalshi price at lock",
-            "49¢"
-          ],
-          [
-            "Books compared",
-            "4"
-          ]
-        ],
-        "generatedAt": 1797256968694,
-        "quoteAsOf": 1797256970081,
-        "publishedAt": 1797256970082,
-        "started": false,
-        "outcome": null,
-        "marketStatus": "pending",
-        "settlementCents": null,
-        "rulesUrl": null,
-        "settlementNote": null,
-        "units": 0,
-        "pending": false,
-        "times": {
-          "generatedAt": "2026-12-14T14:02:48.694Z",
-          "lockedAt": "2026-12-14T14:02:50.082Z",
-          "quoteAsOf": "2026-12-14T14:02:50.081Z",
-          "sitePublishedAt": "2026-12-14T14:30:07.123Z"
-        }
-      }
-    ]
+    "reason": "Our AI models looked at today’s games and found none worth picking.",
+    "picks": []
   },
   "kalshi": {
     "source": "kalshi",
-    "day": "2026-12-14",
-    "lockedAt": 1797256830089,
+    "day": "2026-12-15",
+    "lockedAt": 1797343229978,
     "publicationState": "published",
-    "reason": "Our AI models found no researched pick worth making today.",
+    "reason": "Our screen found no researched question with a clear call today. Texas low temperatures get their own check at 9:30 AM.",
     "picks": [],
     "lowsCheck": {
       "time": "9:30 AM",
-      "state": "published",
-      "lockedAt": 1797262206114,
+      "state": "pending",
+      "lockedAt": null,
       "picks": 0,
-      "reason": "Our screen found no researched question with a clear call today."
+      "reason": null
     }
   },
   "snapshot": {
-    "id": "snapshot-2026-12-14-0930",
-    "slot": "09:30",
-    "sitePublishedAt": "2026-12-14T15:30:06.798Z"
+    "id": "snapshot-2026-12-15-0830",
+    "slot": "08:30",
+    "sitePublishedAt": "2026-12-15T14:30:07.101Z"
   }
 }

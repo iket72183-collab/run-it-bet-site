@@ -3,19 +3,19 @@
   "version": 1,
   "site": "Run It Bet",
   "about": "Daily AI picks: Kalshi prediction markets (Texas weather first) and AI sports picks (who wins), shared for fun. It is still gambling.",
-  "day": "2026-12-14",
+  "day": "2026-12-15",
   "status": "locked",
-  "lockedAt": "2026-12-14T14:00:30.089Z",
-  "nextLockAt": "2026-12-15T14:00:00.000Z",
+  "lockedAt": "2026-12-15T14:00:29.978Z",
+  "nextLockAt": "2026-12-16T14:00:00.000Z",
   "schedule": "Picks lock once a day at 8:00 AM Central Time and never change that day; Texas low-temperature picks lock separately, starting at 9:30 AM and finishing a few minutes later. The public website publishes at most two snapshots a day, at 8:30 AM and at 9:30 AM Central (up to 9:35 if the lows finish late); a missed or paused snapshot leaves the feed as it was, so always check \"day\". Check at 8:40 AM Central, and check \"lowsCheck\" at 9:45 AM Central.",
   "timesNote": "All times are ISO 8601 UTC. Per pick: generatedAt = when our desk chose it (null = not recorded; picks before Oct 24, 2026), lockedAt = when it was saved for good, quoteAsOf = when its price was read (null = not recorded), sitePublishedAt = when it first appeared on the public website (public site only; null = before that was recorded). Prices are snapshots, never live.",
-  "hasPicks": true,
-  "briefing": "AI sports picks (1):\n1) NHL: Edmonton Oilers to win, Edmonton Oilers @ Montreal Canadiens at 6:30 PM Central (Close call, -102)\nOur AI’s research, shared for fun. Use caution: do your own research or just enjoy the games. It’s still gambling, and every pick can lose. Full details: https://www.runitbet.com/?tab=sports",
+  "hasPicks": false,
+  "briefing": "Run It Bet found no pick worth making today (Tuesday, Dec 15). Passing is part of the plan.",
   "lowsCheck": {
     "time": "9:30 AM",
     "checkAt": "9:45 AM Central",
-    "status": "locked",
-    "lockedAt": "2026-12-14T15:30:06.114Z",
+    "status": "pending",
+    "lockedAt": null,
     "hasPicks": false,
     "briefing": null
   },
@@ -44,47 +44,8 @@
   ],
   "picks": [],
   "sportsStatus": "locked",
-  "sportsNote": null,
-  "sportsPicks": [
-    {
-      "pickId": "sp-2026-12-14-nhl-401892928",
-      "ticker": "KXNHLGAME-26DEC14EDMMTL-EDM",
-      "side": "Yes",
-      "sport": "NHL",
-      "game": "Edmonton Oilers @ Montreal Canadiens",
-      "startsAt": "2026-12-15T00:30Z",
-      "pick": "Edmonton Oilers to win",
-      "risk": "Close call",
-      "riskNote": null,
-      "madeBy": "our AI models",
-      "generatedAt": "2026-12-14T14:02:48.694Z",
-      "lockedAt": "2026-12-14T14:02:50.082Z",
-      "quoteAsOf": "2026-12-14T14:02:50.081Z",
-      "oddsAtLock": "-102",
-      "marketChanceAtLockPercent": 49,
-      "why": "Edmonton brings a seven-game winning streak and a 15-2-2 road record into Montreal, where the Canadiens are just 6-8-4 on home ice. The Oilers have no short-term injuries, while Montreal has Ivan Demidov listed as day-to-day.",
-      "caution": "Montreal is playing at home and recently beat the Florida Panthers 4-2, a team with a 20-10-3 record.",
-      "quickRead": {
-        "aiChance": 56,
-        "checks": [
-          {
-            "label": "Rest",
-            "value": "Normal rest for both teams"
-          },
-          {
-            "label": "Game-time decisions",
-            "value": "Ivan Demidov (MTL, RW, undisclosed, day-to-day)"
-          }
-        ]
-      },
-      "kalshiUrl": "https://kalshi.com/markets/kxnhlgame/market/kxnhlgame-26dec14edmmtl",
-      "result": null,
-      "settlementNote": null,
-      "rulesUrl": null,
-      "detailsUrl": "https://www.runitbet.com/pick/sp-2026-12-14-nhl-401892928/",
-      "sitePublishedAt": "2026-12-14T14:30:07.123Z"
-    }
-  ],
+  "sportsNote": "Our AI models looked at today’s games and found none worth picking.",
+  "sportsPicks": [],
   "links": {
     "board": "https://www.runitbet.com/",
     "sportsPicks": "https://www.runitbet.com/?tab=sports",
@@ -93,8 +54,8 @@
     "terms": "https://www.runitbet.com/legal/#terms"
   },
   "snapshot": {
-    "id": "snapshot-2026-12-14-0930",
-    "slot": "09:30",
-    "sitePublishedAt": "2026-12-14T15:30:06.798Z"
+    "id": "snapshot-2026-12-15-0830",
+    "slot": "08:30",
+    "sitePublishedAt": "2026-12-15T14:30:07.101Z"
   }
 }
