@@ -1,13 +1,23 @@
 {
   "day": "2026-12-14",
-  "checkedAt": "2026-12-15T02:53:45.916Z",
+  "checkedAt": "2026-12-15T03:13:48.970Z",
   "picks": {
     "sp-2026-12-14-nhl-401892928": {
       "ticker": "KXNHLGAME-26DEC14EDMMTL-EDM",
       "side": "Yes",
-      "cents": 2,
+      "cents": 0,
       "decided": "losing",
-      "settled": false
+      "settled": true
+    }
+  },
+  "finalScores": {
+    "sp-2026-12-14-nhl-401892928": {
+      "gameId": "401892928",
+      "detail": "Final",
+      "team": "Oilers",
+      "opp": "Canadiens",
+      "teamScore": 1,
+      "oppScore": 4
     }
   }
 }
