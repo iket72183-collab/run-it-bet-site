@@ -1,5 +1,13 @@
 {
   "day": "2026-12-14",
-  "checkedAt": "2026-12-14T14:53:12.481Z",
-  "picks": {}
+  "checkedAt": "2026-12-15T02:53:45.916Z",
+  "picks": {
+    "sp-2026-12-14-nhl-401892928": {
+      "ticker": "KXNHLGAME-26DEC14EDMMTL-EDM",
+      "side": "Yes",
+      "cents": 2,
+      "decided": "losing",
+      "settled": false
+    }
+  }
 }
