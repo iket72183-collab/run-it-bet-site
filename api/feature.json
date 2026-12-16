@@ -14,6 +14,11 @@
       "id": "sp-2026-12-14-nhl-401892928",
       "src": "/api/feature/2026-12-14-6f03146324eebb43.webp",
       "accent": "#ffa15e"
+    },
+    "2026-12-16": {
+      "id": "sp-2026-12-16-nba-401910123",
+      "src": "/api/feature/2026-12-16-53f6f1afd35b3dec.webp",
+      "accent": "#ffa15e"
     }
   }
 }
