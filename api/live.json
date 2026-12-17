@@ -1,5 +1,13 @@
 {
-  "day": "2026-12-15",
-  "checkedAt": "2026-12-15T14:54:36.385Z",
-  "picks": {}
+  "day": "2026-12-16",
+  "checkedAt": "2026-12-17T02:29:30.673Z",
+  "picks": {
+    "sp-2026-12-16-nba-401910123": {
+      "ticker": "KXNBAGAME-26DEC16SASTOR-SAS",
+      "side": "Yes",
+      "cents": 97,
+      "decided": "winning",
+      "settled": false
+    }
+  }
 }
