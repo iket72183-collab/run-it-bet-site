@@ -1,13 +1,23 @@
 {
   "day": "2026-12-16",
-  "checkedAt": "2026-12-17T02:29:30.673Z",
+  "checkedAt": "2026-12-17T03:09:34.540Z",
   "picks": {
     "sp-2026-12-16-nba-401910123": {
       "ticker": "KXNBAGAME-26DEC16SASTOR-SAS",
       "side": "Yes",
-      "cents": 97,
+      "cents": 100,
       "decided": "winning",
-      "settled": false
+      "settled": true
+    }
+  },
+  "finalScores": {
+    "sp-2026-12-16-nba-401910123": {
+      "gameId": "401910123",
+      "detail": "Final",
+      "team": "Spurs",
+      "opp": "Raptors",
+      "teamScore": 106,
+      "oppScore": 93
     }
   }
 }
