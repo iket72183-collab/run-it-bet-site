@@ -1,144 +1,31 @@
 {
   "sports": {
     "source": "espn",
-    "day": "2026-12-16",
-    "lockedAt": 1797429768936,
+    "day": "2026-12-17",
+    "lockedAt": 1797516052959,
     "publicationState": "published",
     "aiDesk": true,
-    "reason": null,
-    "picks": [
-      {
-        "id": "sp-2026-12-16-nba-401910123",
-        "kind": "sports",
-        "source": "sportsbook",
-        "live": true,
-        "method": "ai",
-        "sport": "NBA",
-        "gameId": "401910123",
-        "event": "San Antonio Spurs @ Toronto Raptors",
-        "home": "Toronto Raptors",
-        "away": "San Antonio Spurs",
-        "homeAbbr": "TOR",
-        "awayAbbr": "SA",
-        "commence": "2026-12-17T00:30Z",
-        "market": "Moneyline",
-        "team": "San Antonio Spurs",
-        "pick": "San Antonio Spurs ML",
-        "odds": "-118",
-        "lockedOdds": -118,
-        "confidence": 52,
-        "risk": "Value",
-        "expertId": "ai-desk",
-        "why": "The Spurs are 22-5 and 11-2 on the road, and they have won two in a row even while dealing with injuries, including a 117-113 win at Cleveland. The Raptors are just 3-12 against winning teams and have lost two straight, including a 99-110 loss at the 7-17 Hornets.",
-        "caution": "San Antonio is missing five players including guard De'Aaron Fox and is playing the second game of a back-to-back on the road.",
-        "quickRead": {
-          "aiChance": 60,
-          "caseFor": [
-            {
-              "text": "The Spurs are 11-2 on the road this season.",
-              "source": "records",
-              "sourceLabel": "ESPN standings"
-            },
-            {
-              "text": "San Antonio won 117-113 at Cleveland two days ago despite multiple injuries.",
-              "source": "results",
-              "sourceLabel": "ESPN scores and schedule"
-            }
-          ],
-          "caseAgainst": [
-            {
-              "text": "Guard De'Aaron Fox is expected to miss several weeks with a right hamstring strain.",
-              "source": "injuries",
-              "sourceLabel": "ESPN injury report"
-            },
-            {
-              "text": "The Spurs played yesterday and are on the second game of a back-to-back.",
-              "source": "results",
-              "sourceLabel": "ESPN scores and schedule"
-            }
-          ],
-          "checks": [
-            {
-              "label": "Rest",
-              "value": "SA played yesterday"
-            },
-            {
-              "label": "Game-time decisions",
-              "value": "Collin Murray-Boyles (TOR, F, lower leg, day-to-day)"
-            }
-          ]
-        },
-        "research": "ESPN injury report, team records, recent results and schedule",
-        "kalshiTicker": "KXNBAGAME-26DEC16SASTOR-SAS",
-        "kalshiEventTicker": "KXNBAGAME-26DEC16SASTOR",
-        "kalshiUrl": "https://kalshi.com/markets/kxnbagame/market/kxnbagame-26dec16sastor",
-        "kalshiAsk": 53,
-        "reasoning": [
-          "Our AI models' reason: The Spurs are 22-5 and 11-2 on the road, and they have won two in a row even while dealing with injuries, including a 117-113 win at Cleveland. The Raptors are just 3-12 against winning teams and have lost two straight, including a 99-110 loss at the 7-17 Hornets.",
-          "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results.",
-          "San Antonio Spurs: 22-5; Toronto Raptors: 10-15.",
-          "San Antonio Spurs, last 5: W 117-113 at Cleveland Cavaliers (now 10-16); W 111-106 vs LA Clippers (now 5-19); L 84-94 vs Boston Celtics (now 18-8); W 109-91 at Memphis Grizzlies (now 18-9); W 129-122 at Dallas Mavericks (now 14-10). Streak: won 2 in a row. Against teams with winning records this season (by their current records): 9-5.",
-          "Toronto Raptors, last 5: L 99-110 at Charlotte Hornets (now 7-17); L 110-116 at Oklahoma City Thunder (now 13-12); W 130-119 at Milwaukee Bucks (now 5-22); W 117-111 vs Charlotte Hornets (now 7-17); L 109-120 at San Antonio Spurs (now 22-5). Streak: lost 2 in a row. Against teams with winning records this season (by their current records): 3-12.",
-          "What could go wrong: San Antonio is missing five players including guard De'Aaron Fox and is playing the second game of a back-to-back on the road.",
-          "Removing the bookmaker's cut, the 4-book consensus puts San Antonio Spurs's chance near 52%. That is the market's price.",
-          "On Kalshi, San Antonio Spurs's contract cost 53¢ at the lock."
-        ],
-        "stats": [
-          [
-            "Odds at lock",
-            "-118 · FanDuel"
-          ],
-          [
-            "Market-implied at lock",
-            "52%"
-          ],
-          [
-            "Kalshi price at lock",
-            "53¢"
-          ],
-          [
-            "Books compared",
-            "4"
-          ]
-        ],
-        "generatedAt": 1797429767475,
-        "quoteAsOf": 1797429768931,
-        "publishedAt": 1797429768936,
-        "started": false,
-        "outcome": null,
-        "marketStatus": "pending",
-        "settlementCents": null,
-        "rulesUrl": null,
-        "settlementNote": null,
-        "units": 0,
-        "pending": false,
-        "times": {
-          "generatedAt": "2026-12-16T14:02:47.475Z",
-          "lockedAt": "2026-12-16T14:02:48.936Z",
-          "quoteAsOf": "2026-12-16T14:02:48.931Z",
-          "sitePublishedAt": "2026-12-16T14:30:07.171Z"
-        }
-      }
-    ]
+    "reason": "Our AI models looked at today’s games and found none worth picking.",
+    "picks": []
   },
   "kalshi": {
     "source": "kalshi",
-    "day": "2026-12-16",
-    "lockedAt": 1797429726575,
+    "day": "2026-12-17",
+    "lockedAt": 1797516040973,
     "publicationState": "published",
-    "reason": "Our AI models found no researched pick worth making today.",
+    "reason": "Our screen found no researched question with a clear call today. Texas low temperatures get their own check at 9:30 AM.",
     "picks": [],
     "lowsCheck": {
       "time": "9:30 AM",
-      "state": "published",
-      "lockedAt": 1797435021187,
+      "state": "pending",
+      "lockedAt": null,
       "picks": 0,
-      "reason": "Our screen found no researched question with a clear call today."
+      "reason": null
     }
   },
   "snapshot": {
-    "id": "snapshot-2026-12-16-0930",
-    "slot": "09:30",
-    "sitePublishedAt": "2026-12-16T15:30:26.902Z"
+    "id": "snapshot-2026-12-17-0830",
+    "slot": "08:30",
+    "sitePublishedAt": "2026-12-17T14:30:05.847Z"
   }
 }
