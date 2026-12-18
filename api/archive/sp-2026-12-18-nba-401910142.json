@@ -1,0 +1,112 @@
+{
+  "id": "sp-2026-12-18-nba-401910142",
+  "kind": "sports",
+  "source": "sportsbook",
+  "live": true,
+  "method": "ai",
+  "sport": "NBA",
+  "gameId": "401910142",
+  "event": "Los Angeles Lakers @ Minnesota Timberwolves",
+  "home": "Minnesota Timberwolves",
+  "away": "Los Angeles Lakers",
+  "homeAbbr": "MIN",
+  "awayAbbr": "LAL",
+  "commence": "2026-12-19T01:00Z",
+  "market": "Moneyline",
+  "team": "Los Angeles Lakers",
+  "pick": "Los Angeles Lakers ML",
+  "odds": "+116",
+  "lockedOdds": 116,
+  "confidence": 45,
+  "risk": "Value",
+  "expertId": "ai-desk",
+  "why": "Minnesota just lost Anthony Edwards to arthroscopic knee surgery on Thursday, and the Timberwolves are also without Donte DiVincenzo and Joan Beringer. The Lakers just beat this same Minnesota team 121-118 in Target Center, and now face a shorthanded version without its best player.",
+  "caution": "Luka Doncic is questionable with a right calf contusion, and Minnesota is still 10-5 at home and 9-5 against winning teams.",
+  "quickRead": {
+    "aiChance": 57,
+    "caseFor": [
+      {
+        "text": "Anthony Edwards is out after arthroscopic knee surgery on his right knee Thursday.",
+        "source": "injuries",
+        "sourceLabel": "ESPN injury report"
+      },
+      {
+        "text": "The Lakers won 121-118 at Minnesota in their most recent meeting.",
+        "source": "results",
+        "sourceLabel": "ESPN scores and schedule"
+      }
+    ],
+    "caseAgainst": [
+      {
+        "text": "Luka Doncic is questionable with a right calf contusion.",
+        "source": "injuries",
+        "sourceLabel": "ESPN injury report"
+      },
+      {
+        "text": "Minnesota is 10-5 at home this season.",
+        "source": "records",
+        "sourceLabel": "ESPN standings"
+      }
+    ],
+    "checks": [
+      {
+        "label": "Rest",
+        "value": "Normal rest for both teams"
+      },
+      {
+        "label": "Game-time decisions",
+        "value": "Luka Doncic (LAL, G, calf, day-to-day); Jonathan Kuminga (MIN, F, ankle, day-to-day); Bones Hyland (MIN, G, lower leg, day-to-day)"
+      }
+    ]
+  },
+  "research": "ESPN injury report, team records, recent results and schedule",
+  "kalshiTicker": "KXNBAGAME-26DEC18LALMIN-LAL",
+  "kalshiEventTicker": "KXNBAGAME-26DEC18LALMIN",
+  "kalshiUrl": "https://kalshi.com/markets/kxnbagame/market/kxnbagame-26dec18lalmin",
+  "kalshiAsk": 45,
+  "reasoning": [
+    "Our AI models' reason: Minnesota just lost Anthony Edwards to arthroscopic knee surgery on Thursday, and the Timberwolves are also without Donte DiVincenzo and Joan Beringer. The Lakers just beat this same Minnesota team 121-118 in Target Center, and now face a shorthanded version without its best player.",
+    "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results.",
+    "Los Angeles Lakers: 20-6; Minnesota Timberwolves: 20-8.",
+    "Los Angeles Lakers, last 5: W 121-118 at Minnesota Timberwolves (now 20-8); W 111-103 vs New Orleans Pelicans (now 8-20); L 119-120 vs Utah Jazz (now 7-21); W 117-113 at Oklahoma City Thunder (now 14-12); W 129-123 at New Orleans Pelicans (now 8-20). Streak: won 2 in a row. Against teams with winning records this season (by their current records): 8-4.",
+    "Minnesota Timberwolves, last 5: L 118-121 vs Los Angeles Lakers (now 20-6); W 119-115 at Utah Jazz (now 7-21); W 131-119 at Phoenix Suns (now 12-14); L 106-109 at Sacramento Kings (now 3-22); W 105-104 vs LA Clippers (now 5-20). Against teams with winning records this season (by their current records): 9-5.",
+    "What could go wrong: Luka Doncic is questionable with a right calf contusion, and Minnesota is still 10-5 at home and 9-5 against winning teams.",
+    "Removing the bookmaker's cut, the 4-book consensus puts Los Angeles Lakers's chance near 45%. That is the market's price.",
+    "On Kalshi, Los Angeles Lakers's contract cost 45¢ at the lock."
+  ],
+  "stats": [
+    [
+      "Odds at lock",
+      "+116 · FanDuel"
+    ],
+    [
+      "Market-implied at lock",
+      "45%"
+    ],
+    [
+      "Kalshi price at lock",
+      "45¢"
+    ],
+    [
+      "Books compared",
+      "4"
+    ]
+  ],
+  "generatedAt": 1797602474627,
+  "quoteAsOf": 1797602475934,
+  "publishedAt": 1797602475937,
+  "archived": true,
+  "outcome": null,
+  "marketStatus": "pending",
+  "settlementCents": null,
+  "rulesUrl": null,
+  "settlementNote": null,
+  "units": 0,
+  "pending": false,
+  "times": {
+    "generatedAt": "2026-12-18T14:01:14.627Z",
+    "lockedAt": "2026-12-18T14:01:15.937Z",
+    "quoteAsOf": "2026-12-18T14:01:15.934Z",
+    "sitePublishedAt": "2026-12-18T14:30:07.067Z"
+  }
+}
