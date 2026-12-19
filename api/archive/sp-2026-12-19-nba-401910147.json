@@ -1,0 +1,88 @@
+{
+  "id": "sp-2026-12-19-nba-401910147",
+  "kind": "sports",
+  "source": "sportsbook",
+  "live": true,
+  "method": "ai",
+  "sport": "NBA",
+  "gameId": "401910147",
+  "event": "Chicago Bulls @ Dallas Mavericks",
+  "home": "Dallas Mavericks",
+  "away": "Chicago Bulls",
+  "homeAbbr": "DAL",
+  "awayAbbr": "CHI",
+  "commence": "2026-12-20T01:00Z",
+  "market": "Moneyline",
+  "team": "Chicago Bulls",
+  "pick": "Chicago Bulls ML",
+  "odds": "+184",
+  "lockedOdds": 184,
+  "confidence": 35,
+  "risk": "Risky",
+  "expertId": "ai-desk",
+  "why": "Dallas is without Kyrie Irving, P.J. Washington, and Dereck Lively II, stripping three key starters from the lineup, while Chicago just won at San Antonio (23-6) and has taken two in a row.",
+  "caution": "Chicago played yesterday and is on the second game of a back-to-back on the road.",
+  "quickRead": {
+    "aiChance": 43,
+    "checks": [
+      {
+        "label": "Rest",
+        "value": "CHI played yesterday"
+      },
+      {
+        "label": "Game-time decisions",
+        "value": "Noa Essengue (CHI, F, neck, day-to-day)"
+      }
+    ]
+  },
+  "research": "ESPN injury report, team records, recent results and schedule",
+  "kalshiTicker": "KXNBAGAME-26DEC19CHIDAL-CHI",
+  "kalshiEventTicker": "KXNBAGAME-26DEC19CHIDAL",
+  "kalshiUrl": "https://kalshi.com/markets/kxnbagame/market/kxnbagame-26dec19chidal",
+  "kalshiAsk": 35,
+  "reasoning": [
+    "Our AI models' reason: Dallas is without Kyrie Irving, P.J. Washington, and Dereck Lively II, stripping three key starters from the lineup, while Chicago just won at San Antonio (23-6) and has taken two in a row.",
+    "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results.",
+    "Chicago Bulls: 12-15; Dallas Mavericks: 15-11.",
+    "Chicago Bulls, last 5: W 111-107 at San Antonio Spurs (now 23-6); W 131-96 vs Utah Jazz (now 7-22); L 120-125 vs Miami Heat (now 18-9); W 115-107 vs Houston Rockets (now 21-7); W 106-101 at Orlando Magic (now 14-12). Streak: won 2 in a row. Against teams with winning records this season (by their current records): 6-9.",
+    "Dallas Mavericks, last 5: L 108-111 at Philadelphia 76ers (now 19-9); W 124-118 at Brooklyn Nets (now 9-18); W 119-104 vs Milwaukee Bucks (now 5-24); W 129-95 vs Portland Trail Blazers (now 16-11); L 122-129 vs San Antonio Spurs (now 23-6). Against teams with winning records this season (by their current records): 6-9.",
+    "What could go wrong: Chicago played yesterday and is on the second game of a back-to-back on the road.",
+    "Removing the bookmaker's cut, the 4-book consensus puts Chicago Bulls's chance near 35%. That is the market's price.",
+    "On Kalshi, Chicago Bulls's contract cost 35¢ at the lock."
+  ],
+  "stats": [
+    [
+      "Odds at lock",
+      "+184 · DraftKings"
+    ],
+    [
+      "Market-implied at lock",
+      "35%"
+    ],
+    [
+      "Kalshi price at lock",
+      "35¢"
+    ],
+    [
+      "Books compared",
+      "4"
+    ]
+  ],
+  "generatedAt": 1797688892584,
+  "quoteAsOf": 1797688893829,
+  "publishedAt": 1797688893830,
+  "archived": true,
+  "outcome": null,
+  "marketStatus": "pending",
+  "settlementCents": null,
+  "rulesUrl": null,
+  "settlementNote": null,
+  "units": 0,
+  "pending": false,
+  "times": {
+    "generatedAt": "2026-12-19T14:01:32.584Z",
+    "lockedAt": "2026-12-19T14:01:33.830Z",
+    "quoteAsOf": "2026-12-19T14:01:33.829Z",
+    "sitePublishedAt": "2026-12-19T14:30:06.935Z"
+  }
+}

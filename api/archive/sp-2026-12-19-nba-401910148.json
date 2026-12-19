@@ -1,0 +1,112 @@
+{
+  "id": "sp-2026-12-19-nba-401910148",
+  "kind": "sports",
+  "source": "sportsbook",
+  "live": true,
+  "method": "ai",
+  "sport": "NBA",
+  "gameId": "401910148",
+  "event": "Los Angeles Lakers @ Denver Nuggets",
+  "home": "Denver Nuggets",
+  "away": "Los Angeles Lakers",
+  "homeAbbr": "DEN",
+  "awayAbbr": "LAL",
+  "commence": "2026-12-20T02:00Z",
+  "market": "Moneyline",
+  "team": "Los Angeles Lakers",
+  "pick": "Los Angeles Lakers ML",
+  "odds": "+176",
+  "lockedOdds": 176,
+  "confidence": 35,
+  "risk": "Risky",
+  "expertId": "ai-desk",
+  "why": "The Lakers are 21-6 with a 12-3 road record and have won three straight including two wins at Minnesota (20-9), while Denver is just 4-9 against winning teams and has multiple rotation players listed as questionable with trades pending.",
+  "caution": "Los Angeles played yesterday in Minnesota and is on the second game of a back-to-back with travel, while Denver rested.",
+  "quickRead": {
+    "aiChance": 54,
+    "caseFor": [
+      {
+        "text": "The Lakers are 12-3 on the road this season.",
+        "source": "records",
+        "sourceLabel": "ESPN standings"
+      },
+      {
+        "text": "Denver is just 4-9 against opponents with winning records.",
+        "source": "results",
+        "sourceLabel": "ESPN scores and schedule"
+      }
+    ],
+    "caseAgainst": [
+      {
+        "text": "Los Angeles played yesterday and is on the second game of a back-to-back.",
+        "source": "results",
+        "sourceLabel": "ESPN scores and schedule"
+      },
+      {
+        "text": "Denver did not play yesterday and is rested at home.",
+        "source": "results",
+        "sourceLabel": "ESPN scores and schedule"
+      }
+    ],
+    "checks": [
+      {
+        "label": "Rest",
+        "value": "LAL played yesterday"
+      },
+      {
+        "label": "Game-time decisions",
+        "value": "Matisse Thybulle (LAL, G, knee, day-to-day); Derrick Jones Jr. (DEN, F, not injury related, day-to-day); Rui Hachimura (DEN, F, not injury related, day-to-day); +1 more"
+      }
+    ]
+  },
+  "research": "ESPN injury report, team records, recent results and schedule",
+  "kalshiTicker": "KXNBAGAME-26DEC19LALDEN-LAL",
+  "kalshiEventTicker": "KXNBAGAME-26DEC19LALDEN",
+  "kalshiUrl": "https://kalshi.com/markets/kxnbagame/market/kxnbagame-26dec19lalden",
+  "kalshiAsk": 35,
+  "reasoning": [
+    "Our AI models' reason: The Lakers are 21-6 with a 12-3 road record and have won three straight including two wins at Minnesota (20-9), while Denver is just 4-9 against winning teams and has multiple rotation players listed as questionable with trades pending.",
+    "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results.",
+    "Los Angeles Lakers: 21-6; Denver Nuggets: 14-11.",
+    "Los Angeles Lakers, last 5: W 131-116 at Minnesota Timberwolves (now 20-9); W 121-118 at Minnesota Timberwolves (now 20-9); W 111-103 vs New Orleans Pelicans (now 8-21); L 119-120 vs Utah Jazz (now 7-22); W 117-113 at Oklahoma City Thunder (now 14-13). Streak: won 3 in a row. Against teams with winning records this season (by their current records): 9-4.",
+    "Denver Nuggets, last 5: L 115-122 vs Atlanta Hawks (now 16-10); W 120-111 at Portland Trail Blazers (now 16-11); W 137-123 at Utah Jazz (now 7-22); L 117-142 at Golden State Warriors (now 14-13); W 115-102 vs Sacramento Kings (now 4-22). Against teams with winning records this season (by their current records): 4-9.",
+    "What could go wrong: Los Angeles played yesterday in Minnesota and is on the second game of a back-to-back with travel, while Denver rested.",
+    "Removing the bookmaker's cut, the 4-book consensus puts Los Angeles Lakers's chance near 35%. That is the market's price.",
+    "On Kalshi, Los Angeles Lakers's contract cost 35¢ at the lock."
+  ],
+  "stats": [
+    [
+      "Odds at lock",
+      "+176 · FanDuel"
+    ],
+    [
+      "Market-implied at lock",
+      "35%"
+    ],
+    [
+      "Kalshi price at lock",
+      "35¢"
+    ],
+    [
+      "Books compared",
+      "4"
+    ]
+  ],
+  "generatedAt": 1797688892584,
+  "quoteAsOf": 1797688893829,
+  "publishedAt": 1797688893830,
+  "archived": true,
+  "outcome": null,
+  "marketStatus": "pending",
+  "settlementCents": null,
+  "rulesUrl": null,
+  "settlementNote": null,
+  "units": 0,
+  "pending": false,
+  "times": {
+    "generatedAt": "2026-12-19T14:01:32.584Z",
+    "lockedAt": "2026-12-19T14:01:33.830Z",
+    "quoteAsOf": "2026-12-19T14:01:33.829Z",
+    "sitePublishedAt": "2026-12-19T14:30:06.935Z"
+  }
+}
