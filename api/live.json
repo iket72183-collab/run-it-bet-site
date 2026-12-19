@@ -1,13 +1,23 @@
 {
   "day": "2026-12-18",
-  "checkedAt": "2026-12-19T03:31:33.318Z",
+  "checkedAt": "2026-12-19T03:51:36.171Z",
   "picks": {
     "sp-2026-12-18-nba-401910142": {
       "ticker": "KXNBAGAME-26DEC18LALMIN-LAL",
       "side": "Yes",
       "cents": 100,
       "decided": "winning",
-      "settled": false
+      "settled": true
+    }
+  },
+  "finalScores": {
+    "sp-2026-12-18-nba-401910142": {
+      "gameId": "401910142",
+      "detail": "Final",
+      "team": "Lakers",
+      "opp": "Timberwolves",
+      "teamScore": 131,
+      "oppScore": 116
     }
   }
 }
