@@ -1,0 +1,96 @@
+{
+  "id": "sp-2026-12-20-nfl-401873128",
+  "kind": "sports",
+  "source": "sportsbook",
+  "live": true,
+  "method": "ai",
+  "sport": "NFL",
+  "gameId": "401873128",
+  "event": "Baltimore Ravens @ Pittsburgh Steelers",
+  "home": "Pittsburgh Steelers",
+  "away": "Baltimore Ravens",
+  "homeAbbr": "PIT",
+  "awayAbbr": "BAL",
+  "commence": "2026-12-20T18:00Z",
+  "market": "Moneyline",
+  "team": "Pittsburgh Steelers",
+  "pick": "Pittsburgh Steelers ML",
+  "odds": "-141",
+  "lockedOdds": -141,
+  "confidence": 57,
+  "risk": "Value",
+  "expertId": "ai-desk",
+  "why": "Pittsburgh is 8-5 and a perfect 6-0 at home, while Baltimore has lost eight straight and is 0-5 against winning teams with Lamar Jackson on injured reserve. The Ravens have been competitive lately but still fell 32-33 to Tampa Bay last week and have not won since late October.",
+  "caution": "The Steelers just lost 27-9 to Jacksonville with Mason Rudolph throwing an interception, and they are without three defensive players including cornerback Sean Murphy-Bunting.",
+  "quickRead": {
+    "aiChance": 67,
+    "checks": [
+      {
+        "label": "Rest",
+        "value": "Normal rest for both teams"
+      },
+      {
+        "label": "Game-time decisions",
+        "value": "Tyler Loop (BAL, PK, groin, questionable); Mike Green (BAL, LB, foot, questionable); Chris Boswell (PIT, PK, back, questionable)"
+      },
+      {
+        "label": "Weather",
+        "value": "42°F, wind up to 12 mph, rain chance 3%"
+      },
+      {
+        "label": "Starting QBs",
+        "value": "BAL: Jacoby Brissett · PIT: Mason Rudolph"
+      }
+    ]
+  },
+  "research": "ESPN injury report, team records, recent results and schedule; National Weather Service game-time forecast",
+  "kalshiTicker": "KXNFLGAME-26DEC20BALPIT-PIT",
+  "kalshiEventTicker": "KXNFLGAME-26DEC20BALPIT",
+  "kalshiUrl": "https://kalshi.com/markets/kxnflgame/market/kxnflgame-26dec20balpit",
+  "kalshiAsk": 58,
+  "reasoning": [
+    "Our AI models' reason: Pittsburgh is 8-5 and a perfect 6-0 at home, while Baltimore has lost eight straight and is 0-5 against winning teams with Lamar Jackson on injured reserve. The Ravens have been competitive lately but still fell 32-33 to Tampa Bay last week and have not won since late October.",
+    "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results, and the National Weather Service forecast for the stadium.",
+    "Pittsburgh Steelers: 8-5; Baltimore Ravens: 4-9.",
+    "Pittsburgh Steelers, last 5: L 9-27 at Jacksonville Jaguars (now 9-4); W 13-10 vs Houston Texans (now 5-8); W 27-5 vs Denver Broncos (now 10-3); L 16-19 at Philadelphia Eagles (now 4-10); L 18-38 at Cincinnati Bengals (now 9-4). Against teams with winning records this season (by their current records): 3-4.",
+    "Baltimore Ravens, last 5: L 32-33 vs Tampa Bay Buccaneers (now 5-8); L 23-26 at Houston Texans (now 5-8); L 33-35 at Carolina Panthers (now 7-6); L 20-23 vs Los Angeles Chargers (now 2-12); L 10-33 vs Jacksonville Jaguars (now 9-4). Streak: lost 8 in a row. Against teams with winning records this season (by their current records): 0-5.",
+    "What could go wrong: The Steelers just lost 27-9 to Jacksonville with Mason Rudolph throwing an interception, and they are without three defensive players including cornerback Sean Murphy-Bunting.",
+    "Removing the bookmaker's cut, the 4-book consensus puts Pittsburgh Steelers's chance near 57%. That is the market's price.",
+    "On Kalshi, Pittsburgh Steelers's contract cost 58¢ at the lock."
+  ],
+  "stats": [
+    [
+      "Odds at lock",
+      "-141 · DraftKings"
+    ],
+    [
+      "Market-implied at lock",
+      "57%"
+    ],
+    [
+      "Kalshi price at lock",
+      "58¢"
+    ],
+    [
+      "Books compared",
+      "4"
+    ]
+  ],
+  "generatedAt": 1797775371824,
+  "quoteAsOf": 1797775373009,
+  "publishedAt": 1797775373012,
+  "archived": true,
+  "outcome": null,
+  "marketStatus": "pending",
+  "settlementCents": null,
+  "rulesUrl": null,
+  "settlementNote": null,
+  "units": 0,
+  "pending": false,
+  "times": {
+    "generatedAt": "2026-12-20T14:02:51.824Z",
+    "lockedAt": "2026-12-20T14:02:53.012Z",
+    "quoteAsOf": "2026-12-20T14:02:53.009Z",
+    "sitePublishedAt": "2026-12-20T14:30:06.878Z"
+  }
+}

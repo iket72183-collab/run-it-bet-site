@@ -1,0 +1,96 @@
+{
+  "id": "sp-2026-12-20-nfl-401873132",
+  "kind": "sports",
+  "source": "sportsbook",
+  "live": true,
+  "method": "ai",
+  "sport": "NFL",
+  "gameId": "401873132",
+  "event": "Jacksonville Jaguars @ Houston Texans",
+  "home": "Houston Texans",
+  "away": "Jacksonville Jaguars",
+  "homeAbbr": "HOU",
+  "awayAbbr": "JAX",
+  "commence": "2026-12-20T18:00Z",
+  "market": "Moneyline",
+  "team": "Jacksonville Jaguars",
+  "pick": "Jacksonville Jaguars ML",
+  "odds": "+170",
+  "lockedOdds": 170,
+  "confidence": 36,
+  "risk": "Risky",
+  "expertId": "ai-desk",
+  "why": "The Jaguars are 9-4 with a 4-3 mark against winning teams, while the 5-8 Texans are just 1-5 against winning opponents and have dropped two straight. Quinn Ewers already led Jacksonville to a 27-9 win over the 8-5 Steelers, and Houston's offense has mustered only 19 and 10 points in its last two games.",
+  "caution": "Trevor Lawrence is out with a concussion, leaving a likely rookie QB on the road against a C.J. Stroud-led offense.",
+  "quickRead": {
+    "aiChance": 52,
+    "checks": [
+      {
+        "label": "Rest",
+        "value": "Normal rest for both teams"
+      },
+      {
+        "label": "Game-time decisions",
+        "value": "Kaevon Merriweather (JAX, S, foot, questionable); Henry To'oTo'o (HOU, LB, hand, questionable); Aireontae Ersery (HOU, OT, groin, questionable); +4 more"
+      },
+      {
+        "label": "Weather",
+        "value": "Indoors, weather doesn’t matter"
+      },
+      {
+        "label": "Starting QBs",
+        "value": "JAX: Quinn Ewers · HOU: C.J. Stroud"
+      }
+    ]
+  },
+  "research": "ESPN injury report, team records, recent results and schedule",
+  "kalshiTicker": "KXNFLGAME-26DEC20JACHOU-JAC",
+  "kalshiEventTicker": "KXNFLGAME-26DEC20JACHOU",
+  "kalshiUrl": "https://kalshi.com/markets/kxnflgame/market/kxnflgame-26dec20jachou",
+  "kalshiAsk": 36,
+  "reasoning": [
+    "Our AI models' reason: The Jaguars are 9-4 with a 4-3 mark against winning teams, while the 5-8 Texans are just 1-5 against winning opponents and have dropped two straight. Quinn Ewers already led Jacksonville to a 27-9 win over the 8-5 Steelers, and Houston's offense has mustered only 19 and 10 points in its last two games.",
+    "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results.",
+    "Jacksonville Jaguars: 9-4; Houston Texans: 5-8.",
+    "Jacksonville Jaguars, last 5: W 27-9 vs Pittsburgh Steelers (now 8-5); L 9-27 at Chicago Bears (now 11-3); W 37-20 vs Tennessee Titans (now 2-11); L 18-23 at New York Giants (now 7-5-1); W 40-23 at Tennessee Titans (now 2-11). Against teams with winning records this season (by their current records): 4-3.",
+    "Houston Texans, last 5: L 19-22 at Washington Commanders (now 6-6-1); L 10-13 at Pittsburgh Steelers (now 8-5); W 26-23 vs Baltimore Ravens (now 4-9); W 26-3 vs Indianapolis Colts (now 4-9); L 24-27 at Cleveland Browns (now 8-5). Streak: lost 2 in a row. Against teams with winning records this season (by their current records): 1-5.",
+    "What could go wrong: Trevor Lawrence is out with a concussion, leaving a likely rookie QB on the road against a C.J. Stroud-led offense.",
+    "Removing the bookmaker's cut, the 4-book consensus puts Jacksonville Jaguars's chance near 36%. That is the market's price.",
+    "On Kalshi, Jacksonville Jaguars's contract cost 36¢ at the lock."
+  ],
+  "stats": [
+    [
+      "Odds at lock",
+      "+170 · BetRivers"
+    ],
+    [
+      "Market-implied at lock",
+      "36%"
+    ],
+    [
+      "Kalshi price at lock",
+      "36¢"
+    ],
+    [
+      "Books compared",
+      "4"
+    ]
+  ],
+  "generatedAt": 1797775371824,
+  "quoteAsOf": 1797775373009,
+  "publishedAt": 1797775373012,
+  "archived": true,
+  "outcome": null,
+  "marketStatus": "pending",
+  "settlementCents": null,
+  "rulesUrl": null,
+  "settlementNote": null,
+  "units": 0,
+  "pending": false,
+  "times": {
+    "generatedAt": "2026-12-20T14:02:51.824Z",
+    "lockedAt": "2026-12-20T14:02:53.012Z",
+    "quoteAsOf": "2026-12-20T14:02:53.009Z",
+    "sitePublishedAt": "2026-12-20T14:30:06.878Z"
+  }
+}
