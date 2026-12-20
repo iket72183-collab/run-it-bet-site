@@ -1,6 +1,6 @@
 {
   "day": "2026-12-20",
-  "checkedAt": "2026-12-20T21:36:39.080Z",
+  "checkedAt": "2026-12-20T21:56:42.228Z",
   "picks": {
     "sp-2026-12-20-nfl-401873132": {
       "ticker": "KXNFLGAME-26DEC20JACHOU-JAC",
@@ -33,6 +33,14 @@
       "opp": "Giants",
       "teamScore": 13,
       "oppScore": 21
+    },
+    "sp-2026-12-20-nfl-401873128": {
+      "gameId": "401873128",
+      "detail": "Final/OT",
+      "team": "Steelers",
+      "opp": "Ravens",
+      "teamScore": 13,
+      "oppScore": 13
     }
   }
 }
