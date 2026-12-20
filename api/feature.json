@@ -29,6 +29,11 @@
       "id": "sp-2026-12-19-nba-401910147",
       "src": "/api/feature/2026-12-19-b440b11b4cbe6ede.webp",
       "accent": "#ff7365"
+    },
+    "2026-12-20": {
+      "id": "sp-2026-12-20-nfl-401873128",
+      "src": "/api/feature/2026-12-20-ae5f279c56abeada.webp",
+      "accent": "#ffa15e"
     }
   }
 }
