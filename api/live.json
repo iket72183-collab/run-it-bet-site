@@ -1,5 +1,13 @@
 {
   "day": "2026-12-20",
-  "checkedAt": "2026-12-20T14:56:12.228Z",
-  "picks": {}
+  "checkedAt": "2026-12-20T20:56:32.516Z",
+  "picks": {
+    "sp-2026-12-20-nfl-401873130": {
+      "ticker": "KXNFLGAME-26DEC20CLENYG-CLE",
+      "side": "Yes",
+      "cents": 1,
+      "decided": "losing",
+      "settled": false
+    }
+  }
 }
