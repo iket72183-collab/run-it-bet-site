@@ -1,13 +1,30 @@
 {
   "day": "2026-12-20",
-  "checkedAt": "2026-12-20T20:56:32.516Z",
+  "checkedAt": "2026-12-20T21:16:35.960Z",
   "picks": {
+    "sp-2026-12-20-nfl-401873132": {
+      "ticker": "KXNFLGAME-26DEC20JACHOU-JAC",
+      "side": "Yes",
+      "cents": 100,
+      "decided": "winning",
+      "settled": false
+    },
     "sp-2026-12-20-nfl-401873130": {
       "ticker": "KXNFLGAME-26DEC20CLENYG-CLE",
       "side": "Yes",
-      "cents": 1,
+      "cents": 0,
       "decided": "losing",
-      "settled": false
+      "settled": true
+    }
+  },
+  "finalScores": {
+    "sp-2026-12-20-nfl-401873130": {
+      "gameId": "401873130",
+      "detail": "Final",
+      "team": "Browns",
+      "opp": "Giants",
+      "teamScore": 13,
+      "oppScore": 21
     }
   }
 }
