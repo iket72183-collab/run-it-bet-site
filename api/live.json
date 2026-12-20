@@ -1,7 +1,14 @@
 {
   "day": "2026-12-19",
-  "checkedAt": "2026-12-20T03:35:29.548Z",
+  "checkedAt": "2026-12-20T04:55:35.457Z",
   "picks": {
+    "sp-2026-12-19-nba-401910148": {
+      "ticker": "KXNBAGAME-26DEC19LALDEN-LAL",
+      "side": "Yes",
+      "cents": 100,
+      "decided": "winning",
+      "settled": true
+    },
     "sp-2026-12-19-nba-401910147": {
       "ticker": "KXNBAGAME-26DEC19CHIDAL-CHI",
       "side": "Yes",
@@ -11,6 +18,14 @@
     }
   },
   "finalScores": {
+    "sp-2026-12-19-nba-401910148": {
+      "gameId": "401910148",
+      "detail": "Final",
+      "team": "Lakers",
+      "opp": "Nuggets",
+      "teamScore": 114,
+      "oppScore": 106
+    },
     "sp-2026-12-19-nba-401910147": {
       "gameId": "401910147",
       "detail": "Final",
