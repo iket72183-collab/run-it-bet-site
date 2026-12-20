@@ -1,5 +1,13 @@
 {
   "day": "2026-12-19",
-  "checkedAt": "2026-12-19T14:52:16.460Z",
-  "picks": {}
+  "checkedAt": "2026-12-20T02:55:25.892Z",
+  "picks": {
+    "sp-2026-12-19-nba-401910147": {
+      "ticker": "KXNBAGAME-26DEC19CHIDAL-CHI",
+      "side": "Yes",
+      "cents": 3,
+      "decided": "losing",
+      "settled": false
+    }
+  }
 }
