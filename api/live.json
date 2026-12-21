@@ -1,46 +1,5 @@
 {
-  "day": "2026-12-20",
-  "checkedAt": "2026-12-21T13:57:43.680Z",
-  "picks": {
-    "sp-2026-12-20-nfl-401873132": {
-      "ticker": "KXNFLGAME-26DEC20JACHOU-JAC",
-      "side": "Yes",
-      "cents": 100,
-      "decided": "winning",
-      "settled": true
-    },
-    "sp-2026-12-20-nfl-401873130": {
-      "ticker": "KXNFLGAME-26DEC20CLENYG-CLE",
-      "side": "Yes",
-      "cents": 0,
-      "decided": "losing",
-      "settled": true
-    }
-  },
-  "finalScores": {
-    "sp-2026-12-20-nfl-401873132": {
-      "gameId": "401873132",
-      "detail": "Final",
-      "team": "Jaguars",
-      "opp": "Texans",
-      "teamScore": 16,
-      "oppScore": 10
-    },
-    "sp-2026-12-20-nfl-401873130": {
-      "gameId": "401873130",
-      "detail": "Final",
-      "team": "Browns",
-      "opp": "Giants",
-      "teamScore": 13,
-      "oppScore": 21
-    },
-    "sp-2026-12-20-nfl-401873128": {
-      "gameId": "401873128",
-      "detail": "Final/OT",
-      "team": "Steelers",
-      "opp": "Ravens",
-      "teamScore": 13,
-      "oppScore": 13
-    }
-  }
+  "day": "2026-12-21",
+  "checkedAt": "2026-12-21T14:57:47.879Z",
+  "picks": {}
 }
