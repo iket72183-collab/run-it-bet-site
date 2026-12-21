@@ -3,19 +3,19 @@
   "version": 1,
   "site": "Run It Bet",
   "about": "Daily AI picks: Kalshi prediction markets (Texas weather first) and AI sports picks (who wins), shared for fun. It is still gambling.",
-  "day": "2026-12-20",
+  "day": "2026-12-21",
   "status": "locked",
-  "lockedAt": "2026-12-20T14:01:01.629Z",
-  "nextLockAt": "2026-12-21T14:00:00.000Z",
+  "lockedAt": "2026-12-21T14:01:20.862Z",
+  "nextLockAt": "2026-12-22T14:00:00.000Z",
   "schedule": "Picks lock once a day at 8:00 AM Central Time and never change that day; Texas low-temperature picks lock separately, starting at 9:30 AM and finishing a few minutes later. The public website publishes at most two snapshots a day, at 8:30 AM and at 9:30 AM Central (up to 9:35 if the lows finish late); a missed or paused snapshot leaves the feed as it was, so always check \"day\". Check at 8:40 AM Central, and check \"lowsCheck\" at 9:45 AM Central.",
   "timesNote": "All times are ISO 8601 UTC. Per pick: generatedAt = when our desk chose it (null = not recorded; picks before Oct 24, 2026), lockedAt = when it was saved for good, quoteAsOf = when its price was read (null = not recorded), sitePublishedAt = when it first appeared on the public website (public site only; null = before that was recorded). Prices are snapshots, never live.",
-  "hasPicks": true,
-  "briefing": "AI sports picks (3):\n1) NFL: Pittsburgh Steelers to win, Baltimore Ravens @ Pittsburgh Steelers at 12:00 PM Central (Close call, -141)\n2) NFL: Cleveland Browns to win, Cleveland Browns @ New York Giants at 12:00 PM Central (Close call, +130)\n3) NFL: Jacksonville Jaguars to win, Jacksonville Jaguars @ Houston Texans at 12:00 PM Central (Long shot, +170)\nOur AI’s research, shared for fun. Use caution: do your own research or just enjoy the games. It’s still gambling, and every pick can lose. Full details: https://www.runitbet.com/?tab=sports",
+  "hasPicks": false,
+  "briefing": "Run It Bet found no pick worth making today (Monday, Dec 21). Passing is part of the plan.",
   "lowsCheck": {
     "time": "9:30 AM",
     "checkAt": "9:45 AM Central",
-    "status": "locked",
-    "lockedAt": "2026-12-20T15:30:36.144Z",
+    "status": "pending",
+    "lockedAt": null,
     "hasPicks": false,
     "briefing": null
   },
@@ -44,167 +44,8 @@
   ],
   "picks": [],
   "sportsStatus": "locked",
-  "sportsNote": null,
-  "sportsPicks": [
-    {
-      "pickId": "sp-2026-12-20-nfl-401873128",
-      "ticker": "KXNFLGAME-26DEC20BALPIT-PIT",
-      "side": "Yes",
-      "sport": "NFL",
-      "game": "Baltimore Ravens @ Pittsburgh Steelers",
-      "startsAt": "2026-12-20T18:00Z",
-      "pick": "Pittsburgh Steelers to win",
-      "risk": "Close call",
-      "riskNote": null,
-      "madeBy": "our AI models",
-      "generatedAt": "2026-12-20T14:02:51.824Z",
-      "lockedAt": "2026-12-20T14:02:53.012Z",
-      "quoteAsOf": "2026-12-20T14:02:53.009Z",
-      "oddsAtLock": "-141",
-      "marketChanceAtLockPercent": 57,
-      "why": "Pittsburgh is 8-5 and a perfect 6-0 at home, while Baltimore has lost eight straight and is 0-5 against winning teams with Lamar Jackson on injured reserve. The Ravens have been competitive lately but still fell 32-33 to Tampa Bay last week and have not won since late October.",
-      "caution": "The Steelers just lost 27-9 to Jacksonville with Mason Rudolph throwing an interception, and they are without three defensive players including cornerback Sean Murphy-Bunting.",
-      "quickRead": {
-        "aiChance": 67,
-        "checks": [
-          {
-            "label": "Rest",
-            "value": "Normal rest for both teams"
-          },
-          {
-            "label": "Game-time decisions",
-            "value": "Tyler Loop (BAL, PK, groin, questionable); Mike Green (BAL, LB, foot, questionable); Chris Boswell (PIT, PK, back, questionable)"
-          },
-          {
-            "label": "Weather",
-            "value": "42°F, wind up to 12 mph, rain chance 3%"
-          },
-          {
-            "label": "Starting QBs",
-            "value": "BAL: Jacoby Brissett · PIT: Mason Rudolph"
-          }
-        ]
-      },
-      "kalshiUrl": "https://kalshi.com/markets/kxnflgame/market/kxnflgame-26dec20balpit",
-      "result": null,
-      "settlementNote": null,
-      "rulesUrl": null,
-      "detailsUrl": "https://www.runitbet.com/pick/sp-2026-12-20-nfl-401873128/",
-      "sitePublishedAt": "2026-12-20T14:30:06.878Z"
-    },
-    {
-      "pickId": "sp-2026-12-20-nfl-401873130",
-      "ticker": "KXNFLGAME-26DEC20CLENYG-CLE",
-      "side": "Yes",
-      "sport": "NFL",
-      "game": "Cleveland Browns @ New York Giants",
-      "startsAt": "2026-12-20T18:00Z",
-      "pick": "Cleveland Browns to win",
-      "risk": "Close call",
-      "riskNote": null,
-      "madeBy": "our AI models",
-      "generatedAt": "2026-12-20T14:02:51.824Z",
-      "lockedAt": "2026-12-20T14:02:53.012Z",
-      "quoteAsOf": "2026-12-20T14:02:53.009Z",
-      "oddsAtLock": "+130",
-      "marketChanceAtLockPercent": 42,
-      "why": "Cleveland has won two in a row with Shedeur Sanders completing 30 of 33 passes for 235 yards and a touchdown in last week's 27-13 win, while the Giants have lost two straight by a combined 71-33. The Browns are 3-2 against winning teams and the Giants are just 1-3 in those games.",
-      "caution": "The Browns are only 2-4 on the road, and running back Quinshon Judkins is out with a concussion.",
-      "quickRead": {
-        "aiChance": 50,
-        "caseFor": [
-          {
-            "text": "Shedeur Sanders completed 30 of 33 passes for 235 yards and a touchdown in a 27-13 win over Atlanta last week.",
-            "source": "injuries",
-            "sourceLabel": "ESPN injury report"
-          },
-          {
-            "text": "The Giants have lost two straight by a combined 71-33, including a 38-10 loss at Seattle.",
-            "source": "results",
-            "sourceLabel": "ESPN scores and schedule"
-          }
-        ],
-        "caseAgainst": [
-          {
-            "text": "Cleveland is just 2-4 on the road this season.",
-            "source": "records",
-            "sourceLabel": "ESPN standings"
-          },
-          {
-            "text": "Running back Quinshon Judkins is out with a concussion, limiting the Browns' ground game.",
-            "source": "injuries",
-            "sourceLabel": "ESPN injury report"
-          }
-        ],
-        "checks": [
-          {
-            "label": "Rest",
-            "value": "Normal rest for both teams"
-          },
-          {
-            "label": "Game-time decisions",
-            "value": "Denzel Boston (CLE, WR, quadriceps, questionable)"
-          },
-          {
-            "label": "Starting QBs",
-            "value": "CLE: Shedeur Sanders · NYG: J.J. McCarthy"
-          }
-        ]
-      },
-      "kalshiUrl": "https://kalshi.com/markets/kxnflgame/market/kxnflgame-26dec20clenyg",
-      "result": null,
-      "settlementNote": null,
-      "rulesUrl": null,
-      "detailsUrl": "https://www.runitbet.com/pick/sp-2026-12-20-nfl-401873130/",
-      "sitePublishedAt": "2026-12-20T14:30:06.878Z"
-    },
-    {
-      "pickId": "sp-2026-12-20-nfl-401873132",
-      "ticker": "KXNFLGAME-26DEC20JACHOU-JAC",
-      "side": "Yes",
-      "sport": "NFL",
-      "game": "Jacksonville Jaguars @ Houston Texans",
-      "startsAt": "2026-12-20T18:00Z",
-      "pick": "Jacksonville Jaguars to win",
-      "risk": "Long shot",
-      "riskNote": null,
-      "madeBy": "our AI models",
-      "generatedAt": "2026-12-20T14:02:51.824Z",
-      "lockedAt": "2026-12-20T14:02:53.012Z",
-      "quoteAsOf": "2026-12-20T14:02:53.009Z",
-      "oddsAtLock": "+170",
-      "marketChanceAtLockPercent": 36,
-      "why": "The Jaguars are 9-4 with a 4-3 mark against winning teams, while the 5-8 Texans are just 1-5 against winning opponents and have dropped two straight. Quinn Ewers already led Jacksonville to a 27-9 win over the 8-5 Steelers, and Houston's offense has mustered only 19 and 10 points in its last two games.",
-      "caution": "Trevor Lawrence is out with a concussion, leaving a likely rookie QB on the road against a C.J. Stroud-led offense.",
-      "quickRead": {
-        "aiChance": 52,
-        "checks": [
-          {
-            "label": "Rest",
-            "value": "Normal rest for both teams"
-          },
-          {
-            "label": "Game-time decisions",
-            "value": "Kaevon Merriweather (JAX, S, foot, questionable); Henry To'oTo'o (HOU, LB, hand, questionable); Aireontae Ersery (HOU, OT, groin, questionable); +4 more"
-          },
-          {
-            "label": "Weather",
-            "value": "Indoors, weather doesn’t matter"
-          },
-          {
-            "label": "Starting QBs",
-            "value": "JAX: Quinn Ewers · HOU: C.J. Stroud"
-          }
-        ]
-      },
-      "kalshiUrl": "https://kalshi.com/markets/kxnflgame/market/kxnflgame-26dec20jachou",
-      "result": null,
-      "settlementNote": null,
-      "rulesUrl": null,
-      "detailsUrl": "https://www.runitbet.com/pick/sp-2026-12-20-nfl-401873132/",
-      "sitePublishedAt": "2026-12-20T14:30:06.878Z"
-    }
-  ],
+  "sportsNote": "Our AI models liked a team or two today, but not by enough over the market’s price to be worth it after fees.",
+  "sportsPicks": [],
   "links": {
     "board": "https://www.runitbet.com/",
     "sportsPicks": "https://www.runitbet.com/?tab=sports",
@@ -213,8 +54,8 @@
     "terms": "https://www.runitbet.com/legal/#terms"
   },
   "snapshot": {
-    "id": "snapshot-2026-12-20-0930",
-    "slot": "09:30",
-    "sitePublishedAt": "2026-12-20T15:30:37.990Z"
+    "id": "snapshot-2026-12-21-0830",
+    "slot": "08:30",
+    "sitePublishedAt": "2026-12-21T14:30:07.745Z"
   }
 }
