@@ -1,100 +1,31 @@
 {
   "sports": {
     "source": "espn",
-    "day": "2026-12-22",
-    "lockedAt": 1797948089952,
+    "day": "2026-12-23",
+    "lockedAt": 1798034761723,
     "publicationState": "published",
     "aiDesk": true,
-    "reason": "Our AI models liked a team or two today, but not by enough over the market’s price to be worth it after fees.",
+    "reason": "Our AI models looked at today’s games and found none worth picking.",
     "picks": []
   },
   "kalshi": {
     "source": "kalshi",
-    "day": "2026-12-22",
-    "lockedAt": 1797948072236,
+    "day": "2026-12-23",
+    "lockedAt": 1798034456066,
     "publicationState": "published",
-    "reason": null,
-    "picks": [
-      {
-        "id": "pub-2026-12-22-KXHIGHAUS-26DEC22-T72-No",
-        "ticker": "KXHIGHAUS-26DEC22-T72",
-        "side": "No",
-        "region": "TX",
-        "kind": "kalshi",
-        "source": "kalshi",
-        "live": true,
-        "method": "ai",
-        "research": "National Weather Service forecast",
-        "dataSource": "kalshi",
-        "category": "WEATHER",
-        "title": "Highest temperature in Austin on Dec 22, 2026?",
-        "closesAt": "2026-12-23T05:59:00Z",
-        "closes": "2026-12-23T05:59:00.000Z",
-        "pick": "No: 71° or below",
-        "confidence": 76,
-        "risk": "Safe",
-        "expertId": "ai-desk",
-        "url": "https://kalshi.com/markets/kxhighaus/market/kxhighaus-26dec22",
-        "why": "The National Weather Service forecasts a high near 76°F for Austin today, which is well above the 71° cutoff. The high would need to come in five degrees below forecast for this to hit, which is unlikely.",
-        "researchSources": [
-          "NWS point forecast near Austin-Bergstrom: high 76°F. Source: https://api.weather.gov/gridpoints/EWX/159,88/forecast."
-        ],
-        "reasoning": [
-          "Chosen by our AI models at the 8 AM lock, from Kalshi's live prices and the National Weather Service forecast.",
-          "NWS point forecast near Austin-Bergstrom: high 76°F. Source: https://api.weather.gov/gridpoints/EWX/159,88/forecast.",
-          "A Kalshi contract pays $1 if right. We recorded a 76¢ entry quote at publication, a market-implied reference of about 76%. That is the market's price.",
-          "Forecast-aligned: this agrees with the National Weather Service point forecast. Kalshi traders see the same forecast, so this is not a separately measured edge, and a daily high can miss a two-degree bucket by a single degree."
-        ],
-        "stats": [
-          [
-            "Entry quote at lock",
-            "No 76¢"
-          ],
-          [
-            "Market-implied at lock",
-            "76%"
-          ],
-          [
-            "24h volume",
-            "2,925"
-          ],
-          [
-            "Outcomes",
-            "2"
-          ]
-        ],
-        "judge": {
-          "grounded": 0.83
-        },
-        "entryQuoteFetchedAt": 1797948072235,
-        "generatedAt": 1797948072081,
-        "publishedAt": 1797948072236,
-        "lockedPrice": 76,
-        "priceBasis": "ask",
-        "referenceProbability": 76,
-        "marketOnly": false,
-        "marketStatus": "active",
-        "outcome": null,
-        "times": {
-          "generatedAt": "2026-12-22T14:01:12.081Z",
-          "lockedAt": "2026-12-22T14:01:12.236Z",
-          "quoteAsOf": "2026-12-22T14:01:12.235Z",
-          "sitePublishedAt": "2026-12-22T14:30:07.424Z"
-        },
-        "bold": true
-      }
-    ],
+    "reason": "Our screen found no researched question with a clear call today. Texas low temperatures get their own check at 9:30 AM.",
+    "picks": [],
     "lowsCheck": {
       "time": "9:30 AM",
-      "state": "published",
-      "lockedAt": 1797953441392,
+      "state": "pending",
+      "lockedAt": null,
       "picks": 0,
-      "reason": "Our screen found no researched question with a clear call today."
+      "reason": null
     }
   },
   "snapshot": {
-    "id": "snapshot-2026-12-22-0930",
-    "slot": "09:30",
-    "sitePublishedAt": "2026-12-22T15:30:48.190Z"
+    "id": "snapshot-2026-12-23-0830",
+    "slot": "08:30",
+    "sitePublishedAt": "2026-12-23T14:30:06.312Z"
   }
 }
