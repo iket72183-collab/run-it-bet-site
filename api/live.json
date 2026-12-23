@@ -1,13 +1,13 @@
 {
   "day": "2026-12-22",
-  "checkedAt": "2026-12-23T12:09:05.386Z",
+  "checkedAt": "2026-12-23T13:09:10.911Z",
   "picks": {
     "pub-2026-12-22-KXHIGHAUS-26DEC22-T72-No": {
       "ticker": "KXHIGHAUS-26DEC22-T72",
       "side": "No",
-      "cents": 99,
+      "cents": 100,
       "decided": "winning",
-      "settled": false
+      "settled": true
     }
   }
 }
