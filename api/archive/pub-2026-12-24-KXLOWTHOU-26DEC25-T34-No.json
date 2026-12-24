@@ -1,0 +1,68 @@
+{
+  "id": "pub-2026-12-24-KXLOWTHOU-26DEC25-T34-No",
+  "ticker": "KXLOWTHOU-26DEC25-T34",
+  "side": "No",
+  "region": "TX",
+  "kind": "kalshi",
+  "source": "kalshi",
+  "live": true,
+  "method": "ai",
+  "research": "National Weather Service forecast",
+  "dataSource": "kalshi",
+  "category": "WEATHER",
+  "title": "Lowest temperature in Houston on Dec 25, 2026?",
+  "closesAt": "2026-12-26T05:59:00Z",
+  "closes": "2026-12-26T05:59:00.000Z",
+  "pick": "No: 35° or above",
+  "confidence": 77,
+  "risk": "Safe",
+  "expertId": "ai-desk",
+  "url": "https://kalshi.com/markets/kxlowthou/market/kxlowthou-26dec25",
+  "why": "The National Weather Service forecast calls for a low around 32 in Houston tonight, with temperatures rising after that, so the low staying below 35 looks like the clear outcome.",
+  "researchSources": [
+    "NWS point forecast near Houston Hobby: overnight low 32°F. Source: https://api.weather.gov/gridpoints/HGX/66,89/forecast."
+  ],
+  "reasoning": [
+    "Chosen by our AI models at the 9:30 AM Texas lows check, from Kalshi's live prices and the National Weather Service forecast.",
+    "NWS point forecast near Houston Hobby: overnight low 32°F. Source: https://api.weather.gov/gridpoints/HGX/66,89/forecast.",
+    "A Kalshi contract pays $1 if right. We recorded a 77¢ entry quote at publication, a market-implied reference of about 77%. That is the market's price.",
+    "Forecast-aligned: this agrees with the National Weather Service point forecast. Kalshi traders see the same forecast, so this is not a separately measured edge, and a daily low can miss a two-degree bucket by a single degree."
+  ],
+  "stats": [
+    [
+      "Entry quote at lock",
+      "No 77¢"
+    ],
+    [
+      "Market-implied at lock",
+      "77%"
+    ],
+    [
+      "24h volume",
+      "0"
+    ],
+    [
+      "Outcomes",
+      "2"
+    ]
+  ],
+  "judge": {
+    "grounded": 0.63
+  },
+  "entryQuoteFetchedAt": 1798126254510,
+  "generatedAt": 1798126254358,
+  "publishedAt": 1798126254510,
+  "lockedPrice": 77,
+  "priceBasis": "ask",
+  "referenceProbability": 77,
+  "marketOnly": false,
+  "archived": true,
+  "outcome": null,
+  "times": {
+    "generatedAt": "2026-12-24T15:30:54.358Z",
+    "lockedAt": "2026-12-24T15:30:54.510Z",
+    "quoteAsOf": "2026-12-24T15:30:54.510Z",
+    "sitePublishedAt": "2026-12-24T15:31:05.258Z"
+  },
+  "bold": true
+}
