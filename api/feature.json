@@ -39,6 +39,11 @@
       "id": "pub-2026-12-22-KXHIGHAUS-26DEC22-T72-No",
       "src": "/api/feature/2026-12-22-27226f8658823a18.webp",
       "accent": "#ffa15e"
+    },
+    "2026-12-24": {
+      "id": "pub-2026-12-24-KXLOWTHOU-26DEC25-T34-No",
+      "src": "/api/feature/2026-12-24-4b40afd0fb9f48fc.webp",
+      "accent": "#ffa15e"
     }
   }
 }
