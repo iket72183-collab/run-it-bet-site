@@ -44,6 +44,11 @@
       "id": "pub-2026-12-24-KXLOWTHOU-26DEC25-T34-No",
       "src": "/api/feature/2026-12-24-4b40afd0fb9f48fc.webp",
       "accent": "#ffa15e"
+    },
+    "2026-12-25": {
+      "id": "sp-2026-12-25-nba-401909099",
+      "src": "/api/feature/2026-12-25-213f7f083cda6a6a.webp",
+      "accent": "#ffa15e"
     }
   }
 }
