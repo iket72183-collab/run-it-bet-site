@@ -1,23 +1,5 @@
 {
-  "day": "2026-12-25",
-  "checkedAt": "2026-12-26T12:52:51.321Z",
-  "picks": {
-    "sp-2026-12-25-nba-401909099": {
-      "ticker": "KXNBAGAME-26DEC25PHILAL-LAL",
-      "side": "Yes",
-      "cents": 0,
-      "decided": "losing",
-      "settled": true
-    }
-  },
-  "finalScores": {
-    "sp-2026-12-25-nba-401909099": {
-      "gameId": "401909099",
-      "detail": "Final",
-      "team": "Lakers",
-      "opp": "76ers",
-      "teamScore": 104,
-      "oppScore": 126
-    }
-  }
+  "day": "2026-12-26",
+  "checkedAt": "2026-12-26T14:52:58.115Z",
+  "picks": {}
 }
