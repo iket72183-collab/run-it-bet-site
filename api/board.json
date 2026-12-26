@@ -1,144 +1,31 @@
 {
   "sports": {
     "source": "espn",
-    "day": "2026-12-25",
-    "lockedAt": 1798207263737,
+    "day": "2026-12-26",
+    "lockedAt": 1798293654806,
     "publicationState": "published",
     "aiDesk": true,
-    "reason": null,
-    "picks": [
-      {
-        "id": "sp-2026-12-25-nba-401909099",
-        "kind": "sports",
-        "source": "sportsbook",
-        "live": true,
-        "method": "ai",
-        "sport": "NBA",
-        "gameId": "401909099",
-        "event": "Philadelphia 76ers @ Los Angeles Lakers",
-        "home": "Los Angeles Lakers",
-        "away": "Philadelphia 76ers",
-        "homeAbbr": "LAL",
-        "awayAbbr": "PHI",
-        "commence": "2026-12-25T22:00Z",
-        "market": "Moneyline",
-        "team": "Los Angeles Lakers",
-        "pick": "Los Angeles Lakers ML",
-        "odds": "+100",
-        "lockedOdds": 100,
-        "confidence": 49,
-        "risk": "Value",
-        "expertId": "ai-desk",
-        "why": "Joel Embiid is out with an ankle sprain and bone bruise and will not be re-evaluated for a week, so Philadelphia is missing its center. The 76ers have lost two in a row, including a 97-124 loss to Houston, and are just 6-9 against winning teams, while the Lakers are 9-4 in those games and beat Minnesota twice on the road.",
-        "caution": "Luka Doncic is out with a quadriceps injury, so the Lakers are missing their star guard as well.",
-        "quickRead": {
-          "aiChance": 60,
-          "caseFor": [
-            {
-              "text": "Joel Embiid is out with a left ankle sprain and bone bruise and will be re-evaluated in one week.",
-              "source": "injuries",
-              "sourceLabel": "ESPN injury report"
-            },
-            {
-              "text": "Philadelphia has lost two straight games, including a 97-124 loss to Houston.",
-              "source": "results",
-              "sourceLabel": "ESPN scores and schedule"
-            }
-          ],
-          "caseAgainst": [
-            {
-              "text": "Luka Doncic has been ruled out with a quadriceps injury.",
-              "source": "injuries",
-              "sourceLabel": "ESPN injury report"
-            },
-            {
-              "text": "LeBron James is probable to play for Philadelphia despite a back issue.",
-              "source": "injuries",
-              "sourceLabel": "ESPN injury report"
-            }
-          ],
-          "checks": [
-            {
-              "label": "Rest",
-              "value": "Normal rest for both teams"
-            },
-            {
-              "label": "Game-time decisions",
-              "value": "Adem Bona (PHI, C, hamstring, day-to-day); LeBron James (PHI, F, back, day-to-day)"
-            }
-          ]
-        },
-        "research": "ESPN injury report, team records, recent results and schedule",
-        "kalshiTicker": "KXNBAGAME-26DEC25PHILAL-LAL",
-        "kalshiEventTicker": "KXNBAGAME-26DEC25PHILAL",
-        "kalshiUrl": "https://kalshi.com/markets/kxnbagame/market/kxnbagame-26dec25philal",
-        "kalshiAsk": 51,
-        "reasoning": [
-          "Our AI models' reason: Joel Embiid is out with an ankle sprain and bone bruise and will not be re-evaluated for a week, so Philadelphia is missing its center. The 76ers have lost two in a row, including a 97-124 loss to Houston, and are just 6-9 against winning teams, while the Lakers are 9-4 in those games and beat Minnesota twice on the road.",
-          "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results.",
-          "Los Angeles Lakers: 23-7; Philadelphia 76ers: 19-11.",
-          "Los Angeles Lakers, last 5: L 110-132 vs Denver Nuggets (now 16-12); W 109-108 vs Indiana Pacers (now 13-17); W 114-106 at Denver Nuggets (now 16-12); W 131-116 at Minnesota Timberwolves (now 21-10); W 121-118 at Minnesota Timberwolves (now 21-10). Against teams with winning records this season (by their current records): 9-4.",
-          "Philadelphia 76ers, last 5: L 97-124 vs Houston Rockets (now 22-8); L 96-107 at Charlotte Hornets (now 11-18); W 111-108 vs Dallas Mavericks (now 18-11); L 101-133 at Orlando Magic (now 15-14); L 100-118 vs Orlando Magic (now 15-14). Streak: lost 2 in a row. Against teams with winning records this season (by their current records): 6-9.",
-          "What could go wrong: Luka Doncic is out with a quadriceps injury, so the Lakers are missing their star guard as well.",
-          "Removing the bookmaker's cut, the 4-book consensus puts Los Angeles Lakers's chance near 49%. That is the market's price.",
-          "On Kalshi, Los Angeles Lakers's contract cost 51¢ at the lock."
-        ],
-        "stats": [
-          [
-            "Odds at lock",
-            "+100 · BetRivers"
-          ],
-          [
-            "Market-implied at lock",
-            "49%"
-          ],
-          [
-            "Kalshi price at lock",
-            "51¢"
-          ],
-          [
-            "Books compared",
-            "4"
-          ]
-        ],
-        "generatedAt": 1798207262348,
-        "quoteAsOf": 1798207263728,
-        "publishedAt": 1798207263737,
-        "started": false,
-        "outcome": null,
-        "marketStatus": "pending",
-        "settlementCents": null,
-        "rulesUrl": null,
-        "settlementNote": null,
-        "units": 0,
-        "pending": false,
-        "times": {
-          "generatedAt": "2026-12-25T14:01:02.348Z",
-          "lockedAt": "2026-12-25T14:01:03.737Z",
-          "quoteAsOf": "2026-12-25T14:01:03.728Z",
-          "sitePublishedAt": "2026-12-25T14:30:06.972Z"
-        }
-      }
-    ]
+    "reason": "Our AI models looked at today’s games and found none worth picking.",
+    "picks": []
   },
   "kalshi": {
     "source": "kalshi",
-    "day": "2026-12-25",
-    "lockedAt": 1798207244557,
+    "day": "2026-12-26",
+    "lockedAt": 1798293670307,
     "publicationState": "published",
-    "reason": "Our screen found no researched question with a clear call today.",
+    "reason": "Our AI models found no researched pick worth making today. Texas low temperatures get their own check at 9:30 AM.",
     "picks": [],
     "lowsCheck": {
       "time": "9:30 AM",
-      "state": "published",
-      "lockedAt": 1798212663923,
+      "state": "pending",
+      "lockedAt": null,
       "picks": 0,
-      "reason": "Our AI models had a lean or two today, but none beat the market’s price by enough to be worth it after fees."
+      "reason": null
     }
   },
   "snapshot": {
-    "id": "snapshot-2026-12-25-0930",
-    "slot": "09:30",
-    "sitePublishedAt": "2026-12-25T15:31:07.229Z"
+    "id": "snapshot-2026-12-26-0830",
+    "slot": "08:30",
+    "sitePublishedAt": "2026-12-26T14:30:05.472Z"
   }
 }

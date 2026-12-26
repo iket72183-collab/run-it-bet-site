@@ -3,19 +3,19 @@
   "version": 1,
   "site": "Run It Bet",
   "about": "Daily AI picks: Kalshi prediction markets (Texas weather first) and AI sports picks (who wins), shared for fun. It is still gambling.",
-  "day": "2026-12-25",
+  "day": "2026-12-26",
   "status": "locked",
-  "lockedAt": "2026-12-25T14:00:44.557Z",
-  "nextLockAt": "2026-12-26T14:00:00.000Z",
+  "lockedAt": "2026-12-26T14:01:10.307Z",
+  "nextLockAt": "2026-12-27T14:00:00.000Z",
   "schedule": "Picks lock once a day at 8:00 AM Central Time and never change that day; Texas low-temperature picks lock separately, starting at 9:30 AM and finishing a few minutes later. The public website publishes at most two snapshots a day, at 8:30 AM and at 9:30 AM Central (up to 9:35 if the lows finish late); a missed or paused snapshot leaves the feed as it was, so always check \"day\". Check at 8:40 AM Central, and check \"lowsCheck\" at 9:45 AM Central.",
   "timesNote": "All times are ISO 8601 UTC. Per pick: generatedAt = when our desk chose it (null = not recorded; picks before Oct 24, 2026), lockedAt = when it was saved for good, quoteAsOf = when its price was read (null = not recorded), sitePublishedAt = when it first appeared on the public website (public site only; null = before that was recorded). Prices are snapshots, never live.",
-  "hasPicks": true,
-  "briefing": "AI sports picks (1):\n1) NBA: Los Angeles Lakers to win, Philadelphia 76ers @ Los Angeles Lakers at 4:00 PM Central (Close call, +100)\nOur AI’s research, shared for fun. Use caution: do your own research or just enjoy the games. It’s still gambling, and every pick can lose. Full details: https://www.runitbet.com/?tab=sports",
+  "hasPicks": false,
+  "briefing": "Run It Bet found no pick worth making today (Saturday, Dec 26). Passing is part of the plan.",
   "lowsCheck": {
     "time": "9:30 AM",
     "checkAt": "9:45 AM Central",
-    "status": "locked",
-    "lockedAt": "2026-12-25T15:31:03.923Z",
+    "status": "pending",
+    "lockedAt": null,
     "hasPicks": false,
     "briefing": null
   },
@@ -44,71 +44,8 @@
   ],
   "picks": [],
   "sportsStatus": "locked",
-  "sportsNote": null,
-  "sportsPicks": [
-    {
-      "pickId": "sp-2026-12-25-nba-401909099",
-      "ticker": "KXNBAGAME-26DEC25PHILAL-LAL",
-      "side": "Yes",
-      "sport": "NBA",
-      "game": "Philadelphia 76ers @ Los Angeles Lakers",
-      "startsAt": "2026-12-25T22:00Z",
-      "pick": "Los Angeles Lakers to win",
-      "risk": "Close call",
-      "riskNote": null,
-      "madeBy": "our AI models",
-      "generatedAt": "2026-12-25T14:01:02.348Z",
-      "lockedAt": "2026-12-25T14:01:03.737Z",
-      "quoteAsOf": "2026-12-25T14:01:03.728Z",
-      "oddsAtLock": "+100",
-      "marketChanceAtLockPercent": 49,
-      "why": "Joel Embiid is out with an ankle sprain and bone bruise and will not be re-evaluated for a week, so Philadelphia is missing its center. The 76ers have lost two in a row, including a 97-124 loss to Houston, and are just 6-9 against winning teams, while the Lakers are 9-4 in those games and beat Minnesota twice on the road.",
-      "caution": "Luka Doncic is out with a quadriceps injury, so the Lakers are missing their star guard as well.",
-      "quickRead": {
-        "aiChance": 60,
-        "caseFor": [
-          {
-            "text": "Joel Embiid is out with a left ankle sprain and bone bruise and will be re-evaluated in one week.",
-            "source": "injuries",
-            "sourceLabel": "ESPN injury report"
-          },
-          {
-            "text": "Philadelphia has lost two straight games, including a 97-124 loss to Houston.",
-            "source": "results",
-            "sourceLabel": "ESPN scores and schedule"
-          }
-        ],
-        "caseAgainst": [
-          {
-            "text": "Luka Doncic has been ruled out with a quadriceps injury.",
-            "source": "injuries",
-            "sourceLabel": "ESPN injury report"
-          },
-          {
-            "text": "LeBron James is probable to play for Philadelphia despite a back issue.",
-            "source": "injuries",
-            "sourceLabel": "ESPN injury report"
-          }
-        ],
-        "checks": [
-          {
-            "label": "Rest",
-            "value": "Normal rest for both teams"
-          },
-          {
-            "label": "Game-time decisions",
-            "value": "Adem Bona (PHI, C, hamstring, day-to-day); LeBron James (PHI, F, back, day-to-day)"
-          }
-        ]
-      },
-      "kalshiUrl": "https://kalshi.com/markets/kxnbagame/market/kxnbagame-26dec25philal",
-      "result": null,
-      "settlementNote": null,
-      "rulesUrl": null,
-      "detailsUrl": "https://www.runitbet.com/pick/sp-2026-12-25-nba-401909099/",
-      "sitePublishedAt": "2026-12-25T14:30:06.972Z"
-    }
-  ],
+  "sportsNote": "Our AI models looked at today’s games and found none worth picking.",
+  "sportsPicks": [],
   "links": {
     "board": "https://www.runitbet.com/",
     "sportsPicks": "https://www.runitbet.com/?tab=sports",
@@ -117,8 +54,8 @@
     "terms": "https://www.runitbet.com/legal/#terms"
   },
   "snapshot": {
-    "id": "snapshot-2026-12-25-0930",
-    "slot": "09:30",
-    "sitePublishedAt": "2026-12-25T15:31:07.229Z"
+    "id": "snapshot-2026-12-26-0830",
+    "slot": "08:30",
+    "sitePublishedAt": "2026-12-26T14:30:05.472Z"
   }
 }
