@@ -1,12 +1,12 @@
 {
-  "day": "2026-12-24",
-  "checkedAt": "2026-12-25T13:51:26.099Z",
+  "day": "2026-12-25",
+  "checkedAt": "2026-12-26T00:31:58.345Z",
   "picks": {
-    "pub-2026-12-24-KXLOWTHOU-26DEC25-T34-No": {
-      "ticker": "KXLOWTHOU-26DEC25-T34",
-      "side": "No",
-      "cents": 99,
-      "decided": "winning",
+    "sp-2026-12-25-nba-401909099": {
+      "ticker": "KXNBAGAME-26DEC25PHILAL-LAL",
+      "side": "Yes",
+      "cents": 1,
+      "decided": "losing",
       "settled": false
     }
   }
