@@ -3,19 +3,19 @@
   "version": 1,
   "site": "Run It Bet",
   "about": "Daily AI picks: Kalshi prediction markets (Texas weather first) and AI sports picks (who wins), shared for fun. It is still gambling.",
-  "day": "2026-12-26",
+  "day": "2026-12-27",
   "status": "locked",
-  "lockedAt": "2026-12-26T14:01:10.307Z",
-  "nextLockAt": "2026-12-27T14:00:00.000Z",
+  "lockedAt": "2026-12-27T14:01:03.589Z",
+  "nextLockAt": "2026-12-28T14:00:00.000Z",
   "schedule": "Picks lock once a day at 8:00 AM Central Time and never change that day; Texas low-temperature picks lock separately, starting at 9:30 AM and finishing a few minutes later. The public website publishes at most two snapshots a day, at 8:30 AM and at 9:30 AM Central (up to 9:35 if the lows finish late); a missed or paused snapshot leaves the feed as it was, so always check \"day\". Check at 8:40 AM Central, and check \"lowsCheck\" at 9:45 AM Central.",
   "timesNote": "All times are ISO 8601 UTC. Per pick: generatedAt = when our desk chose it (null = not recorded; picks before Oct 24, 2026), lockedAt = when it was saved for good, quoteAsOf = when its price was read (null = not recorded), sitePublishedAt = when it first appeared on the public website (public site only; null = before that was recorded). Prices are snapshots, never live.",
-  "hasPicks": false,
-  "briefing": "Run It Bet found no pick worth making today (Saturday, Dec 26). Passing is part of the plan.",
+  "hasPicks": true,
+  "briefing": "AI sports picks (2):\n1) NFL: New England Patriots to win, New England Patriots @ New York Jets at 12:00 PM Central (Close call, +128)\n2) NFL: Cleveland Browns to win, Cleveland Browns @ Baltimore Ravens at 12:00 PM Central (Close call, +135)\nOur AI’s research, shared for fun. Use caution: do your own research or just enjoy the games. It’s still gambling, and every pick can lose. Full details: https://www.runitbet.com/?tab=sports",
   "lowsCheck": {
     "time": "9:30 AM",
     "checkAt": "9:45 AM Central",
-    "status": "locked",
-    "lockedAt": "2026-12-26T15:30:34.945Z",
+    "status": "pending",
+    "lockedAt": null,
     "hasPicks": false,
     "briefing": null
   },
@@ -44,8 +44,149 @@
   ],
   "picks": [],
   "sportsStatus": "locked",
-  "sportsNote": "Our AI models looked at today’s games and found none worth picking.",
-  "sportsPicks": [],
+  "sportsNote": null,
+  "sportsPicks": [
+    {
+      "pickId": "sp-2026-12-27-nfl-401873151",
+      "ticker": "KXNFLGAME-26DEC27NENYJ-NE",
+      "side": "Yes",
+      "sport": "NFL",
+      "game": "New England Patriots @ New York Jets",
+      "startsAt": "2026-12-27T18:00Z",
+      "pick": "New England Patriots to win",
+      "risk": "Close call",
+      "riskNote": null,
+      "madeBy": "our AI models",
+      "generatedAt": "2026-12-27T14:01:50.826Z",
+      "lockedAt": "2026-12-27T14:01:52.259Z",
+      "quoteAsOf": "2026-12-27T14:01:52.257Z",
+      "oddsAtLock": "+128",
+      "marketChanceAtLockPercent": 43,
+      "why": "New England is 8-6 after a 23-20 win at Kansas City and a 26-24 win over Buffalo in recent weeks. The Jets are 1-5 at home and 1-7 against winning teams, with their recent wins coming against Arizona, Miami and the Chargers.",
+      "caution": "Drake Maye is out with a fibula injury, leaving Tommy DeVito, who is questionable with a chest/ribs issue, to start at quarterback.",
+      "quickRead": {
+        "aiChance": 57,
+        "caseFor": [
+          {
+            "text": "New England won 23-20 at Kansas City (now 9-5) in its most recent game.",
+            "source": "results",
+            "sourceLabel": "ESPN scores and schedule"
+          },
+          {
+            "text": "The Jets are 1-5 at home this season.",
+            "source": "records",
+            "sourceLabel": "ESPN standings"
+          }
+        ],
+        "caseAgainst": [
+          {
+            "text": "Drake Maye is out with a fibula injury.",
+            "source": "injuries",
+            "sourceLabel": "ESPN injury report"
+          },
+          {
+            "text": "The Jets won 35-14 at Arizona in their last game.",
+            "source": "results",
+            "sourceLabel": "ESPN scores and schedule"
+          }
+        ],
+        "checks": [
+          {
+            "label": "Rest",
+            "value": "Normal rest for both teams"
+          },
+          {
+            "label": "Game-time decisions",
+            "value": "Christian Gonzalez (NE, CB, illness, questionable); Rhamondre Stevenson (NE, RB, knee, questionable); Tommy DeVito (NE, QB, chest, questionable); +3 more"
+          },
+          {
+            "label": "Weather",
+            "value": "47°F, wind up to 3 mph, rain chance 2%"
+          },
+          {
+            "label": "Starting QBs",
+            "value": "NE: Tommy DeVito · NYJ: Geno Smith"
+          }
+        ]
+      },
+      "kalshiUrl": "https://kalshi.com/markets/kxnflgame/market/kxnflgame-26dec27nenyj",
+      "result": null,
+      "settlementNote": null,
+      "rulesUrl": null,
+      "detailsUrl": "https://www.runitbet.com/pick/sp-2026-12-27-nfl-401873151/",
+      "sitePublishedAt": "2026-12-27T14:30:05.468Z"
+    },
+    {
+      "pickId": "sp-2026-12-27-nfl-401873149",
+      "ticker": "KXNFLGAME-26DEC27CLEBAL-CLE",
+      "side": "Yes",
+      "sport": "NFL",
+      "game": "Cleveland Browns @ Baltimore Ravens",
+      "startsAt": "2026-12-27T18:00Z",
+      "pick": "Cleveland Browns to win",
+      "risk": "Close call",
+      "riskNote": null,
+      "madeBy": "our AI models",
+      "generatedAt": "2026-12-27T14:01:50.826Z",
+      "lockedAt": "2026-12-27T14:01:52.259Z",
+      "quoteAsOf": "2026-12-27T14:01:52.257Z",
+      "oddsAtLock": "+135",
+      "marketChanceAtLockPercent": 41,
+      "why": "Baltimore is 4-9-1, 1-5 at home and 0-5 against winning teams, and is winless in its last five games. Lamar Jackson is on injured reserve, so Jacoby Brissett starts at quarterback, and receiver Rashod Bateman is also out.",
+      "caution": "Cleveland is just 2-5 on the road this season and will be without cornerback Tyson Campbell and defensive tackle Mike Hall Jr.",
+      "quickRead": {
+        "aiChance": 60,
+        "caseFor": [
+          {
+            "text": "Baltimore is 0-5 this season against opponents with winning records.",
+            "source": "results",
+            "sourceLabel": "ESPN scores and schedule"
+          },
+          {
+            "text": "Lamar Jackson is on injured reserve and is not expected to return this season.",
+            "source": "injuries",
+            "sourceLabel": "ESPN injury report"
+          }
+        ],
+        "caseAgainst": [
+          {
+            "text": "Cleveland is 2-5 on the road this season.",
+            "source": "records",
+            "sourceLabel": "ESPN standings"
+          },
+          {
+            "text": "Browns cornerback Tyson Campbell has been ruled out with a knee injury.",
+            "source": "injuries",
+            "sourceLabel": "ESPN injury report"
+          }
+        ],
+        "checks": [
+          {
+            "label": "Rest",
+            "value": "Normal rest for both teams"
+          },
+          {
+            "label": "Game-time decisions",
+            "value": "Tytus Howard (CLE, OT, knee, questionable); Marlon Humphrey (BAL, CB, concussion, questionable); Kyle Hamilton (BAL, S, groin, questionable); +2 more"
+          },
+          {
+            "label": "Weather",
+            "value": "45°F, wind up to 5 mph, rain chance 5%"
+          },
+          {
+            "label": "Starting QBs",
+            "value": "CLE: Shedeur Sanders · BAL: Jacoby Brissett"
+          }
+        ]
+      },
+      "kalshiUrl": "https://kalshi.com/markets/kxnflgame/market/kxnflgame-26dec27clebal",
+      "result": null,
+      "settlementNote": null,
+      "rulesUrl": null,
+      "detailsUrl": "https://www.runitbet.com/pick/sp-2026-12-27-nfl-401873149/",
+      "sitePublishedAt": "2026-12-27T14:30:05.468Z"
+    }
+  ],
   "links": {
     "board": "https://www.runitbet.com/",
     "sportsPicks": "https://www.runitbet.com/?tab=sports",
@@ -54,8 +195,8 @@
     "terms": "https://www.runitbet.com/legal/#terms"
   },
   "snapshot": {
-    "id": "snapshot-2026-12-26-0930",
-    "slot": "09:30",
-    "sitePublishedAt": "2026-12-26T15:30:36.781Z"
+    "id": "snapshot-2026-12-27-0830",
+    "slot": "08:30",
+    "sitePublishedAt": "2026-12-27T14:30:05.468Z"
   }
 }

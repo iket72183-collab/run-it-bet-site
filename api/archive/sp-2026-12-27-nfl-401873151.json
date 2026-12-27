@@ -1,0 +1,120 @@
+{
+  "id": "sp-2026-12-27-nfl-401873151",
+  "kind": "sports",
+  "source": "sportsbook",
+  "live": true,
+  "method": "ai",
+  "sport": "NFL",
+  "gameId": "401873151",
+  "event": "New England Patriots @ New York Jets",
+  "home": "New York Jets",
+  "away": "New England Patriots",
+  "homeAbbr": "NYJ",
+  "awayAbbr": "NE",
+  "commence": "2026-12-27T18:00Z",
+  "market": "Moneyline",
+  "team": "New England Patriots",
+  "pick": "New England Patriots ML",
+  "odds": "+128",
+  "lockedOdds": 128,
+  "confidence": 43,
+  "risk": "Value",
+  "expertId": "ai-desk",
+  "why": "New England is 8-6 after a 23-20 win at Kansas City and a 26-24 win over Buffalo in recent weeks. The Jets are 1-5 at home and 1-7 against winning teams, with their recent wins coming against Arizona, Miami and the Chargers.",
+  "caution": "Drake Maye is out with a fibula injury, leaving Tommy DeVito, who is questionable with a chest/ribs issue, to start at quarterback.",
+  "quickRead": {
+    "aiChance": 57,
+    "caseFor": [
+      {
+        "text": "New England won 23-20 at Kansas City (now 9-5) in its most recent game.",
+        "source": "results",
+        "sourceLabel": "ESPN scores and schedule"
+      },
+      {
+        "text": "The Jets are 1-5 at home this season.",
+        "source": "records",
+        "sourceLabel": "ESPN standings"
+      }
+    ],
+    "caseAgainst": [
+      {
+        "text": "Drake Maye is out with a fibula injury.",
+        "source": "injuries",
+        "sourceLabel": "ESPN injury report"
+      },
+      {
+        "text": "The Jets won 35-14 at Arizona in their last game.",
+        "source": "results",
+        "sourceLabel": "ESPN scores and schedule"
+      }
+    ],
+    "checks": [
+      {
+        "label": "Rest",
+        "value": "Normal rest for both teams"
+      },
+      {
+        "label": "Game-time decisions",
+        "value": "Christian Gonzalez (NE, CB, illness, questionable); Rhamondre Stevenson (NE, RB, knee, questionable); Tommy DeVito (NE, QB, chest, questionable); +3 more"
+      },
+      {
+        "label": "Weather",
+        "value": "47°F, wind up to 3 mph, rain chance 2%"
+      },
+      {
+        "label": "Starting QBs",
+        "value": "NE: Tommy DeVito · NYJ: Geno Smith"
+      }
+    ]
+  },
+  "research": "ESPN injury report, team records, recent results and schedule; National Weather Service game-time forecast",
+  "kalshiTicker": "KXNFLGAME-26DEC27NENYJ-NE",
+  "kalshiEventTicker": "KXNFLGAME-26DEC27NENYJ",
+  "kalshiUrl": "https://kalshi.com/markets/kxnflgame/market/kxnflgame-26dec27nenyj",
+  "kalshiAsk": 45,
+  "reasoning": [
+    "Our AI models' reason: New England is 8-6 after a 23-20 win at Kansas City and a 26-24 win over Buffalo in recent weeks. The Jets are 1-5 at home and 1-7 against winning teams, with their recent wins coming against Arizona, Miami and the Chargers.",
+    "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results, and the National Weather Service forecast for the stadium.",
+    "New England Patriots: 8-6; New York Jets: 5-9.",
+    "New England Patriots, last 5: W 23-20 at Kansas City Chiefs (now 9-5); L 9-10 vs Minnesota Vikings (now 10-5); W 26-24 vs Buffalo Bills (now 13-2); W 35-10 at Los Angeles Chargers (now 2-12); L 10-35 vs Detroit Lions (now 11-3). Against teams with winning records this season (by their current records): 4-6.",
+    "New York Jets, last 5: W 35-14 at Arizona Cardinals (now 4-10); L 22-24 vs Denver Broncos (now 11-4); W 23-12 at Miami Dolphins (now 1-13); W 27-24 at Los Angeles Chargers (now 2-12); L 12-31 vs Buffalo Bills (now 13-2). Against teams with winning records this season (by their current records): 1-7.",
+    "What could go wrong: Drake Maye is out with a fibula injury, leaving Tommy DeVito, who is questionable with a chest/ribs issue, to start at quarterback.",
+    "Removing the bookmaker's cut, the 4-book consensus puts New England Patriots's chance near 43%. That is the market's price.",
+    "On Kalshi, New England Patriots's contract cost 45¢ at the lock."
+  ],
+  "stats": [
+    [
+      "Odds at lock",
+      "+128 · FanDuel"
+    ],
+    [
+      "Market-implied at lock",
+      "43%"
+    ],
+    [
+      "Kalshi price at lock",
+      "45¢"
+    ],
+    [
+      "Books compared",
+      "4"
+    ]
+  ],
+  "generatedAt": 1798380110826,
+  "quoteAsOf": 1798380112257,
+  "publishedAt": 1798380112259,
+  "archived": true,
+  "outcome": null,
+  "marketStatus": "pending",
+  "settlementCents": null,
+  "rulesUrl": null,
+  "settlementNote": null,
+  "units": 0,
+  "pending": false,
+  "times": {
+    "generatedAt": "2026-12-27T14:01:50.826Z",
+    "lockedAt": "2026-12-27T14:01:52.259Z",
+    "quoteAsOf": "2026-12-27T14:01:52.257Z",
+    "sitePublishedAt": "2026-12-27T14:30:05.468Z"
+  }
+}

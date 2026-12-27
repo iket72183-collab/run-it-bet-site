@@ -1,31 +1,272 @@
 {
   "sports": {
     "source": "espn",
-    "day": "2026-12-26",
-    "lockedAt": 1798293654806,
+    "day": "2026-12-27",
+    "lockedAt": 1798380112259,
     "publicationState": "published",
     "aiDesk": true,
-    "reason": "Our AI models looked at today’s games and found none worth picking.",
-    "picks": []
+    "reason": null,
+    "picks": [
+      {
+        "id": "sp-2026-12-27-nfl-401873151",
+        "kind": "sports",
+        "source": "sportsbook",
+        "live": true,
+        "method": "ai",
+        "sport": "NFL",
+        "gameId": "401873151",
+        "event": "New England Patriots @ New York Jets",
+        "home": "New York Jets",
+        "away": "New England Patriots",
+        "homeAbbr": "NYJ",
+        "awayAbbr": "NE",
+        "commence": "2026-12-27T18:00Z",
+        "market": "Moneyline",
+        "team": "New England Patriots",
+        "pick": "New England Patriots ML",
+        "odds": "+128",
+        "lockedOdds": 128,
+        "confidence": 43,
+        "risk": "Value",
+        "expertId": "ai-desk",
+        "why": "New England is 8-6 after a 23-20 win at Kansas City and a 26-24 win over Buffalo in recent weeks. The Jets are 1-5 at home and 1-7 against winning teams, with their recent wins coming against Arizona, Miami and the Chargers.",
+        "caution": "Drake Maye is out with a fibula injury, leaving Tommy DeVito, who is questionable with a chest/ribs issue, to start at quarterback.",
+        "quickRead": {
+          "aiChance": 57,
+          "caseFor": [
+            {
+              "text": "New England won 23-20 at Kansas City (now 9-5) in its most recent game.",
+              "source": "results",
+              "sourceLabel": "ESPN scores and schedule"
+            },
+            {
+              "text": "The Jets are 1-5 at home this season.",
+              "source": "records",
+              "sourceLabel": "ESPN standings"
+            }
+          ],
+          "caseAgainst": [
+            {
+              "text": "Drake Maye is out with a fibula injury.",
+              "source": "injuries",
+              "sourceLabel": "ESPN injury report"
+            },
+            {
+              "text": "The Jets won 35-14 at Arizona in their last game.",
+              "source": "results",
+              "sourceLabel": "ESPN scores and schedule"
+            }
+          ],
+          "checks": [
+            {
+              "label": "Rest",
+              "value": "Normal rest for both teams"
+            },
+            {
+              "label": "Game-time decisions",
+              "value": "Christian Gonzalez (NE, CB, illness, questionable); Rhamondre Stevenson (NE, RB, knee, questionable); Tommy DeVito (NE, QB, chest, questionable); +3 more"
+            },
+            {
+              "label": "Weather",
+              "value": "47°F, wind up to 3 mph, rain chance 2%"
+            },
+            {
+              "label": "Starting QBs",
+              "value": "NE: Tommy DeVito · NYJ: Geno Smith"
+            }
+          ]
+        },
+        "research": "ESPN injury report, team records, recent results and schedule; National Weather Service game-time forecast",
+        "kalshiTicker": "KXNFLGAME-26DEC27NENYJ-NE",
+        "kalshiEventTicker": "KXNFLGAME-26DEC27NENYJ",
+        "kalshiUrl": "https://kalshi.com/markets/kxnflgame/market/kxnflgame-26dec27nenyj",
+        "kalshiAsk": 45,
+        "reasoning": [
+          "Our AI models' reason: New England is 8-6 after a 23-20 win at Kansas City and a 26-24 win over Buffalo in recent weeks. The Jets are 1-5 at home and 1-7 against winning teams, with their recent wins coming against Arizona, Miami and the Chargers.",
+          "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results, and the National Weather Service forecast for the stadium.",
+          "New England Patriots: 8-6; New York Jets: 5-9.",
+          "New England Patriots, last 5: W 23-20 at Kansas City Chiefs (now 9-5); L 9-10 vs Minnesota Vikings (now 10-5); W 26-24 vs Buffalo Bills (now 13-2); W 35-10 at Los Angeles Chargers (now 2-12); L 10-35 vs Detroit Lions (now 11-3). Against teams with winning records this season (by their current records): 4-6.",
+          "New York Jets, last 5: W 35-14 at Arizona Cardinals (now 4-10); L 22-24 vs Denver Broncos (now 11-4); W 23-12 at Miami Dolphins (now 1-13); W 27-24 at Los Angeles Chargers (now 2-12); L 12-31 vs Buffalo Bills (now 13-2). Against teams with winning records this season (by their current records): 1-7.",
+          "What could go wrong: Drake Maye is out with a fibula injury, leaving Tommy DeVito, who is questionable with a chest/ribs issue, to start at quarterback.",
+          "Removing the bookmaker's cut, the 4-book consensus puts New England Patriots's chance near 43%. That is the market's price.",
+          "On Kalshi, New England Patriots's contract cost 45¢ at the lock."
+        ],
+        "stats": [
+          [
+            "Odds at lock",
+            "+128 · FanDuel"
+          ],
+          [
+            "Market-implied at lock",
+            "43%"
+          ],
+          [
+            "Kalshi price at lock",
+            "45¢"
+          ],
+          [
+            "Books compared",
+            "4"
+          ]
+        ],
+        "generatedAt": 1798380110826,
+        "quoteAsOf": 1798380112257,
+        "publishedAt": 1798380112259,
+        "started": false,
+        "outcome": null,
+        "marketStatus": "pending",
+        "settlementCents": null,
+        "rulesUrl": null,
+        "settlementNote": null,
+        "units": 0,
+        "pending": false,
+        "times": {
+          "generatedAt": "2026-12-27T14:01:50.826Z",
+          "lockedAt": "2026-12-27T14:01:52.259Z",
+          "quoteAsOf": "2026-12-27T14:01:52.257Z",
+          "sitePublishedAt": "2026-12-27T14:30:05.468Z"
+        }
+      },
+      {
+        "id": "sp-2026-12-27-nfl-401873149",
+        "kind": "sports",
+        "source": "sportsbook",
+        "live": true,
+        "method": "ai",
+        "sport": "NFL",
+        "gameId": "401873149",
+        "event": "Cleveland Browns @ Baltimore Ravens",
+        "home": "Baltimore Ravens",
+        "away": "Cleveland Browns",
+        "homeAbbr": "BAL",
+        "awayAbbr": "CLE",
+        "commence": "2026-12-27T18:00Z",
+        "market": "Moneyline",
+        "team": "Cleveland Browns",
+        "pick": "Cleveland Browns ML",
+        "odds": "+135",
+        "lockedOdds": 135,
+        "confidence": 41,
+        "risk": "Value",
+        "expertId": "ai-desk",
+        "why": "Baltimore is 4-9-1, 1-5 at home and 0-5 against winning teams, and is winless in its last five games. Lamar Jackson is on injured reserve, so Jacoby Brissett starts at quarterback, and receiver Rashod Bateman is also out.",
+        "caution": "Cleveland is just 2-5 on the road this season and will be without cornerback Tyson Campbell and defensive tackle Mike Hall Jr.",
+        "quickRead": {
+          "aiChance": 60,
+          "caseFor": [
+            {
+              "text": "Baltimore is 0-5 this season against opponents with winning records.",
+              "source": "results",
+              "sourceLabel": "ESPN scores and schedule"
+            },
+            {
+              "text": "Lamar Jackson is on injured reserve and is not expected to return this season.",
+              "source": "injuries",
+              "sourceLabel": "ESPN injury report"
+            }
+          ],
+          "caseAgainst": [
+            {
+              "text": "Cleveland is 2-5 on the road this season.",
+              "source": "records",
+              "sourceLabel": "ESPN standings"
+            },
+            {
+              "text": "Browns cornerback Tyson Campbell has been ruled out with a knee injury.",
+              "source": "injuries",
+              "sourceLabel": "ESPN injury report"
+            }
+          ],
+          "checks": [
+            {
+              "label": "Rest",
+              "value": "Normal rest for both teams"
+            },
+            {
+              "label": "Game-time decisions",
+              "value": "Tytus Howard (CLE, OT, knee, questionable); Marlon Humphrey (BAL, CB, concussion, questionable); Kyle Hamilton (BAL, S, groin, questionable); +2 more"
+            },
+            {
+              "label": "Weather",
+              "value": "45°F, wind up to 5 mph, rain chance 5%"
+            },
+            {
+              "label": "Starting QBs",
+              "value": "CLE: Shedeur Sanders · BAL: Jacoby Brissett"
+            }
+          ]
+        },
+        "research": "ESPN injury report, team records, recent results and schedule; National Weather Service game-time forecast",
+        "kalshiTicker": "KXNFLGAME-26DEC27CLEBAL-CLE",
+        "kalshiEventTicker": "KXNFLGAME-26DEC27CLEBAL",
+        "kalshiUrl": "https://kalshi.com/markets/kxnflgame/market/kxnflgame-26dec27clebal",
+        "kalshiAsk": 41,
+        "reasoning": [
+          "Our AI models' reason: Baltimore is 4-9-1, 1-5 at home and 0-5 against winning teams, and is winless in its last five games. Lamar Jackson is on injured reserve, so Jacoby Brissett starts at quarterback, and receiver Rashod Bateman is also out.",
+          "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results, and the National Weather Service forecast for the stadium.",
+          "Cleveland Browns: 8-6; Baltimore Ravens: 4-9-1.",
+          "Cleveland Browns, last 5: L 13-21 at New York Giants (now 8-5-1); W 27-13 vs Atlanta Falcons (now 4-10); W 27-10 vs Cincinnati Bengals (now 10-5); L 13-16 vs Las Vegas Raiders (now 5-9); W 27-24 vs Houston Texans (now 6-9). Against teams with winning records this season (by their current records): 3-3.",
+          "Baltimore Ravens, last 5: T 13-13 at Pittsburgh Steelers (now 8-5-1); L 32-33 vs Tampa Bay Buccaneers (now 5-9); L 23-26 at Houston Texans (now 6-9); L 33-35 at Carolina Panthers (now 8-6); L 20-23 vs Los Angeles Chargers (now 2-12). Against teams with winning records this season (by their current records): 0-5.",
+          "What could go wrong: Cleveland is just 2-5 on the road this season and will be without cornerback Tyson Campbell and defensive tackle Mike Hall Jr.",
+          "Removing the bookmaker's cut, the 4-book consensus puts Cleveland Browns's chance near 41%. That is the market's price.",
+          "On Kalshi, Cleveland Browns's contract cost 41¢ at the lock."
+        ],
+        "stats": [
+          [
+            "Odds at lock",
+            "+135 · DraftKings"
+          ],
+          [
+            "Market-implied at lock",
+            "41%"
+          ],
+          [
+            "Kalshi price at lock",
+            "41¢"
+          ],
+          [
+            "Books compared",
+            "4"
+          ]
+        ],
+        "generatedAt": 1798380110826,
+        "quoteAsOf": 1798380112257,
+        "publishedAt": 1798380112259,
+        "started": false,
+        "outcome": null,
+        "marketStatus": "pending",
+        "settlementCents": null,
+        "rulesUrl": null,
+        "settlementNote": null,
+        "units": 0,
+        "pending": false,
+        "times": {
+          "generatedAt": "2026-12-27T14:01:50.826Z",
+          "lockedAt": "2026-12-27T14:01:52.259Z",
+          "quoteAsOf": "2026-12-27T14:01:52.257Z",
+          "sitePublishedAt": "2026-12-27T14:30:05.468Z"
+        }
+      }
+    ]
   },
   "kalshi": {
     "source": "kalshi",
-    "day": "2026-12-26",
-    "lockedAt": 1798293670307,
+    "day": "2026-12-27",
+    "lockedAt": 1798380063589,
     "publicationState": "published",
-    "reason": "Our AI models found no researched pick worth making today.",
+    "reason": "Our AI models had a lean or two today, but none beat the market’s price by enough to be worth it after fees. Texas low temperatures get their own check at 9:30 AM.",
     "picks": [],
     "lowsCheck": {
       "time": "9:30 AM",
-      "state": "published",
-      "lockedAt": 1798299034945,
+      "state": "pending",
+      "lockedAt": null,
       "picks": 0,
-      "reason": "Our screen found no researched question with a clear call today."
+      "reason": null
     }
   },
   "snapshot": {
-    "id": "snapshot-2026-12-26-0930",
-    "slot": "09:30",
-    "sitePublishedAt": "2026-12-26T15:30:36.781Z"
+    "id": "snapshot-2026-12-27-0830",
+    "slot": "08:30",
+    "sitePublishedAt": "2026-12-27T14:30:05.468Z"
   }
 }
