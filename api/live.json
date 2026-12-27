@@ -1,6 +1,6 @@
 {
   "day": "2026-12-27",
-  "checkedAt": "2026-12-27T21:14:20.226Z",
+  "checkedAt": "2026-12-27T21:34:23.458Z",
   "picks": {
     "sp-2026-12-27-nfl-401873151": {
       "ticker": "KXNFLGAME-26DEC27NENYJ-NE",
@@ -8,6 +8,13 @@
       "cents": 0,
       "decided": "losing",
       "settled": true
+    },
+    "sp-2026-12-27-nfl-401873149": {
+      "ticker": "KXNFLGAME-26DEC27CLEBAL-CLE",
+      "side": "Yes",
+      "cents": 1,
+      "decided": "losing",
+      "settled": false
     }
   },
   "finalScores": {
