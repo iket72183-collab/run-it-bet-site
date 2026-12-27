@@ -64,6 +64,8 @@ const LEAK_PATTERNS = [
 const RULES_HOSTS = new Set(['assets.kalshi.com', 'kalshi.com']);
 const MARKET_HOSTS = new Set(['kalshi.com']);
 const DATA_LINK_HOSTS = new Set(['kalshi.com', 'assets.kalshi.com']);
+// Only a pick's own `polymarket.url`, and the link its page draws from it.
+const POLYMARKET_HOSTS = new Set(['polymarket.com']);
 // Hosts the HTML shell may reference (fonts, structured data, footer links).
 const HTML_LINK_HOSTS = new Set(['fonts.googleapis.com', 'fonts.gstatic.com', 'bdttalentgroup.com', 'x.com', 'schema.org', 'help.kalshi.com', 'robinhood.com', 'www.ncpgambling.org', 'www.gamblersanonymous.org', 'gam-anon.org']);
 // Public JSON must never carry these (server/publicJson.js strips them).
@@ -118,6 +120,7 @@ function checkJsonValue(value, where, ctx, errors, key = null) {
   if (/minimax|\bglm-?\d/i.test(value)) errors.push(`${where}: names the internal model`);
   if (key === 'method' && value !== 'ai' && /m\d|gpt|claude|llama|qwen|glm/i.test(value)) errors.push(`${where}: internal method name "${value}"`);
   if (key === 'rulesUrl') { if (!safeLink(value, RULES_HOSTS)) errors.push(`${where}: unsafe rules link ${JSON.stringify(value.slice(0, 120))}`); return; }
+  if (key === 'url' && where.endsWith('.polymarket.url')) { if (!safeLink(value, POLYMARKET_HOSTS)) errors.push(`${where}: unsafe Polymarket link ${JSON.stringify(value.slice(0, 120))}`); return; }
   if (key === 'kalshiUrl' || key === 'url') { if (!safeLink(value, MARKET_HOSTS) && !safeLink(value, ctx.selfHosts)) errors.push(`${where}: unsafe market link ${JSON.stringify(value.slice(0, 120))}`); return; }
   // Other fields may contain prose. Only a value that actually looks like a URI is a link.
   if (!looksLikeLink(value)) return;
@@ -290,6 +293,7 @@ function checkHtml(rel, html, ctx, errors) {
     // These are the 96px decorative images produced by teamLogoUrl.
     if (m[1] === 'src' && /^https:\/\/a\.espncdn\.com\/combiner\/i\?img=\/i\/teamlogos\/(?:nba|nfl|nhl|mlb)\/500-dark\/[a-z0-9]{2,5}\.png&w=96&h=96$/.test(link)) continue;
     if (/^(mailto|tel):/i.test(link)) continue;
+    if (m[1] === 'href' && rel.startsWith('pick/') && safeLink(link, POLYMARKET_HOSTS)) continue;
     if (!safeLink(link, new Set([...HTML_LINK_HOSTS, ...DATA_LINK_HOSTS, ...ctx.selfHosts]))) errors.push(`${rel}: unsafe link ${JSON.stringify(link.slice(0, 120))}`);
   }
   // Some metadata values are URLs (og:url/image); ordinary title/description text can also contain
