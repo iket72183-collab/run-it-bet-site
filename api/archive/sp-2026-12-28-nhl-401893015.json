@@ -1,0 +1,112 @@
+{
+  "id": "sp-2026-12-28-nhl-401893015",
+  "kind": "sports",
+  "source": "sportsbook",
+  "live": true,
+  "method": "ai",
+  "sport": "NHL",
+  "gameId": "401893015",
+  "event": "Edmonton Oilers @ Washington Capitals",
+  "home": "Washington Capitals",
+  "away": "Edmonton Oilers",
+  "homeAbbr": "WSH",
+  "awayAbbr": "EDM",
+  "commence": "2026-12-29T00:00Z",
+  "market": "Moneyline",
+  "team": "Edmonton Oilers",
+  "pick": "Edmonton Oilers ML",
+  "odds": "+130",
+  "lockedOdds": 130,
+  "confidence": 42,
+  "risk": "Value",
+  "expertId": "ai-desk",
+  "why": "Edmonton has won four games in a row, including a 5-1 win over Dallas, and is 16-3-2 on the road this season. The Oilers are 19-9 against opponents with winning records, while Washington is 12-13 in those games and its current two-game streak came against Columbus and Toronto, neither of which has a winning record.",
+  "caution": "Edmonton is playing the second game in two days after winning at Columbus yesterday, while rested Washington is at home.",
+  "quickRead": {
+    "aiChance": 50,
+    "caseFor": [
+      {
+        "text": "Edmonton has won four games in a row, including a 5-1 win over Dallas.",
+        "source": "results",
+        "sourceLabel": "ESPN scores and schedule"
+      },
+      {
+        "text": "Edmonton is 16-3-2 on the road this season.",
+        "source": "records",
+        "sourceLabel": "ESPN standings"
+      }
+    ],
+    "caseAgainst": [
+      {
+        "text": "Edmonton played yesterday at Columbus and this is its second game in two days, while Washington did not play yesterday.",
+        "source": "results",
+        "sourceLabel": "ESPN scores and schedule"
+      },
+      {
+        "text": "Washington has won two games in a row, including a 6-4 win over Columbus.",
+        "source": "results",
+        "sourceLabel": "ESPN scores and schedule"
+      }
+    ],
+    "checks": [
+      {
+        "label": "Rest",
+        "value": "EDM played yesterday"
+      },
+      {
+        "label": "Game-time decisions",
+        "value": "Jordan Kyrou (WSH, RW, upper body, day-to-day)"
+      }
+    ]
+  },
+  "research": "ESPN injury report, team records, recent results and schedule",
+  "kalshiTicker": "KXNHLGAME-26DEC28EDMWSH-EDM",
+  "kalshiEventTicker": "KXNHLGAME-26DEC28EDMWSH",
+  "kalshiUrl": "https://kalshi.com/markets/kxnhlgame/market/kxnhlgame-26dec28edmwsh",
+  "kalshiAsk": 41,
+  "reasoning": [
+    "Our AI models' reason: Edmonton has won four games in a row, including a 5-1 win over Dallas, and is 16-3-2 on the road this season. The Oilers are 19-9 against opponents with winning records, while Washington is 12-13 in those games and its current two-game streak came against Columbus and Toronto, neither of which has a winning record.",
+    "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results.",
+    "Edmonton Oilers: 28-8-4; Washington Capitals: 20-15-0.",
+    "Edmonton Oilers, last 5: W 4-3 at Columbus Blue Jackets (now 18-18-2); W 3-2 vs Anaheim Ducks (now 19-18-3); W 3-2 vs Utah Mammoth (now 20-15-5); W 5-1 vs Dallas Stars (now 22-12-3); L 1-4 at Montreal Canadiens (now 20-12-8). Streak: won 4 in a row. Against teams with winning records this season (by their current records): 19-9.",
+    "Washington Capitals, last 5: W 6-4 vs Columbus Blue Jackets (now 18-18-2); W 3-0 at Toronto Maple Leafs (now 12-21-7); L 2-5 vs St. Louis Blues (now 21-15-4); L 1-4 vs Detroit Red Wings (now 14-19-5); W 3-1 at Dallas Stars (now 22-12-3). Streak: won 2 in a row. Against teams with winning records this season (by their current records): 12-13.",
+    "What could go wrong: Edmonton is playing the second game in two days after winning at Columbus yesterday, while rested Washington is at home.",
+    "Removing the bookmaker's cut, the 4-book consensus puts Edmonton Oilers's chance near 42%. That is the market's price.",
+    "On Kalshi, Edmonton Oilers's contract cost 41¢ at the lock."
+  ],
+  "stats": [
+    [
+      "Odds at lock",
+      "+130 · DraftKings"
+    ],
+    [
+      "Market-implied at lock",
+      "42%"
+    ],
+    [
+      "Kalshi price at lock",
+      "41¢"
+    ],
+    [
+      "Books compared",
+      "4"
+    ]
+  ],
+  "generatedAt": 1798466483572,
+  "quoteAsOf": 1798466485118,
+  "publishedAt": 1798466485120,
+  "archived": true,
+  "outcome": null,
+  "marketStatus": "pending",
+  "settlementCents": null,
+  "rulesUrl": null,
+  "settlementNote": null,
+  "units": 0,
+  "pending": false,
+  "times": {
+    "generatedAt": "2026-12-28T14:01:23.572Z",
+    "lockedAt": "2026-12-28T14:01:25.120Z",
+    "quoteAsOf": "2026-12-28T14:01:25.118Z",
+    "sitePublishedAt": "2026-12-28T14:30:07.582Z"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "pub-2026-12-28-KXHIGHMIA-26DEC28-T69-No",
+  "ticker": "KXHIGHMIA-26DEC28-T69",
+  "side": "No",
+  "region": null,
+  "kind": "kalshi",
+  "source": "kalshi",
+  "live": true,
+  "method": "ai",
+  "research": "National Weather Service forecast",
+  "dataSource": "kalshi",
+  "category": "WEATHER",
+  "title": "Highest temperature in Miami on Dec 28, 2026?",
+  "closesAt": "2026-12-29T04:59:00Z",
+  "closes": "2026-12-29T04:59:00.000Z",
+  "pick": "No: 68° or below",
+  "confidence": 79,
+  "risk": "Safe",
+  "expertId": "ai-desk",
+  "url": "https://kalshi.com/markets/kxhighmia/market/kxhighmia-26dec28",
+  "why": "The National Weather Service forecast calls for a sunny high near 73 in Miami, well above the 68 cutoff. The afternoon drop to around 68 happens after the peak, so the daily high should finish above 68.",
+  "researchSources": [
+    "NWS point forecast near Miami International: high 73°F. Source: https://api.weather.gov/gridpoints/MFL/105,51/forecast."
+  ],
+  "reasoning": [
+    "Chosen by our AI models at the 8 AM lock, from Kalshi's live prices and the National Weather Service forecast.",
+    "NWS point forecast near Miami International: high 73°F. Source: https://api.weather.gov/gridpoints/MFL/105,51/forecast.",
+    "A Kalshi contract pays $1 if right. We recorded a 79¢ entry quote at publication, a market-implied reference of about 79%. That is the market's price.",
+    "Forecast-aligned: this agrees with the National Weather Service point forecast. Kalshi traders see the same forecast, so this is not a separately measured edge, and a daily high can miss a two-degree bucket by a single degree."
+  ],
+  "stats": [
+    [
+      "Entry quote at lock",
+      "No 79¢"
+    ],
+    [
+      "Market-implied at lock",
+      "79%"
+    ],
+    [
+      "24h volume",
+      "4,852"
+    ],
+    [
+      "Outcomes",
+      "2"
+    ]
+  ],
+  "judge": {
+    "grounded": 0.77
+  },
+  "entryQuoteFetchedAt": 1798466446674,
+  "generatedAt": 1798466446416,
+  "publishedAt": 1798466446675,
+  "lockedPrice": 79,
+  "priceBasis": "ask",
+  "referenceProbability": 79,
+  "marketOnly": false,
+  "archived": true,
+  "outcome": null,
+  "times": {
+    "generatedAt": "2026-12-28T14:00:46.416Z",
+    "lockedAt": "2026-12-28T14:00:46.675Z",
+    "quoteAsOf": "2026-12-28T14:00:46.674Z",
+    "sitePublishedAt": "2026-12-28T14:30:07.582Z"
+  },
+  "bold": true
+}
