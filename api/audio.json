@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T14:30:09.169Z",
+  "updatedAt": "2026-12-28T14:30:11.582Z",
   "files": {
     "sp-2026-11-27-ncaaf-401862840": {
       "src": "/audio/sp-2026-11-27-ncaaf-401862840.mp3",
@@ -144,6 +144,14 @@
     "sp-2026-12-27-nfl-401873149": {
       "src": "/audio/sp-2026-12-27-nfl-401873149.mp3",
       "seconds": 32
+    },
+    "sp-2026-12-28-nhl-401893015": {
+      "src": "/audio/sp-2026-12-28-nhl-401893015.mp3",
+      "seconds": 37
+    },
+    "pub-2026-12-28-KXHIGHMIA-26DEC28-T69-No": {
+      "src": "/audio/pub-2026-12-28-KXHIGHMIA-26DEC28-T69-No.mp3",
+      "seconds": 26
     }
   }
 }
