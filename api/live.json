@@ -1,11 +1,11 @@
 {
   "day": "2026-12-28",
-  "checkedAt": "2026-12-29T04:56:41.030Z",
+  "checkedAt": "2026-12-29T06:56:50.056Z",
   "picks": {
     "pub-2026-12-28-KXHIGHMIA-26DEC28-T69-No": {
       "ticker": "KXHIGHMIA-26DEC28-T69",
       "side": "No",
-      "cents": 0,
+      "cents": 1,
       "decided": "losing",
       "settled": false
     },
