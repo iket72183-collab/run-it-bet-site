@@ -1,13 +1,13 @@
 {
   "day": "2026-12-28",
-  "checkedAt": "2026-12-29T12:57:15.369Z",
+  "checkedAt": "2026-12-29T13:17:18.629Z",
   "picks": {
     "pub-2026-12-28-KXHIGHMIA-26DEC28-T69-No": {
       "ticker": "KXHIGHMIA-26DEC28-T69",
       "side": "No",
-      "cents": 1,
+      "cents": 0,
       "decided": "losing",
-      "settled": false
+      "settled": true
     },
     "sp-2026-12-28-nhl-401893015": {
       "ticker": "KXNHLGAME-26DEC28EDMWSH-EDM",
