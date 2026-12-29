@@ -1,30 +1,5 @@
 {
-  "day": "2026-12-28",
-  "checkedAt": "2026-12-29T13:17:18.629Z",
-  "picks": {
-    "pub-2026-12-28-KXHIGHMIA-26DEC28-T69-No": {
-      "ticker": "KXHIGHMIA-26DEC28-T69",
-      "side": "No",
-      "cents": 0,
-      "decided": "losing",
-      "settled": true
-    },
-    "sp-2026-12-28-nhl-401893015": {
-      "ticker": "KXNHLGAME-26DEC28EDMWSH-EDM",
-      "side": "Yes",
-      "cents": 0,
-      "decided": "losing",
-      "settled": true
-    }
-  },
-  "finalScores": {
-    "sp-2026-12-28-nhl-401893015": {
-      "gameId": "401893015",
-      "detail": "Final",
-      "team": "Oilers",
-      "opp": "Capitals",
-      "teamScore": 2,
-      "oppScore": 4
-    }
-  }
+  "day": "2026-12-29",
+  "checkedAt": "2026-12-29T14:57:26.190Z",
+  "picks": {}
 }
