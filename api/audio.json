@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:30:11.171Z",
+  "updatedAt": "2026-12-30T15:30:41.391Z",
   "files": {
     "sp-2026-11-27-ncaaf-401862840": {
       "src": "/audio/sp-2026-11-27-ncaaf-401862840.mp3",
@@ -160,6 +160,10 @@
     "pub-2026-12-30-KXHIGHLAX-26DEC30-T63-No": {
       "src": "/audio/pub-2026-12-30-KXHIGHLAX-26DEC30-T63-No.mp3",
       "seconds": 25
+    },
+    "sp-2026-12-30-nba-401910223": {
+      "src": "/audio/sp-2026-12-30-nba-401910223.mp3",
+      "seconds": 34
     }
   }
 }
