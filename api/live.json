@@ -1,5 +1,13 @@
 {
-  "day": "2026-12-29",
-  "checkedAt": "2026-12-29T14:57:26.190Z",
-  "picks": {}
+  "day": "2026-12-30",
+  "checkedAt": "2026-12-30T21:38:45.516Z",
+  "picks": {
+    "pub-2026-12-30-KXHIGHLAX-26DEC30-T63-No": {
+      "ticker": "KXHIGHLAX-26DEC30-T63",
+      "side": "No",
+      "cents": 99,
+      "decided": "winning",
+      "settled": false
+    }
+  }
 }
