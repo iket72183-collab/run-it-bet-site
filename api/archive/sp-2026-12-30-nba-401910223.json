@@ -1,0 +1,112 @@
+{
+  "id": "sp-2026-12-30-nba-401910223",
+  "kind": "sports",
+  "source": "sportsbook",
+  "live": true,
+  "method": "ai",
+  "sport": "NBA",
+  "gameId": "401910223",
+  "event": "Philadelphia 76ers @ Phoenix Suns",
+  "home": "Phoenix Suns",
+  "away": "Philadelphia 76ers",
+  "homeAbbr": "PHX",
+  "awayAbbr": "PHI",
+  "commence": "2026-12-31T02:00Z",
+  "market": "Moneyline",
+  "team": "Philadelphia 76ers",
+  "pick": "Philadelphia 76ers ML",
+  "odds": "+140",
+  "lockedOdds": 140,
+  "confidence": 41,
+  "risk": "Value",
+  "expertId": "ai-desk",
+  "why": "Philadelphia is 22-11 with an 11-5 road record and has won three in a row, including a 126-104 win at the Lakers. Phoenix is 16-16 and has Dillon Brooks, Koa Peat and Mark Williams all out.",
+  "caution": "The 76ers are on the second game in two days after winning at Sacramento on Tuesday, and Jaylen Brown is day-to-day with a left hamstring injury.",
+  "quickRead": {
+    "aiChance": 53,
+    "caseFor": [
+      {
+        "text": "Philadelphia has won three in a row, including a 126-104 road win over the Lakers.",
+        "source": "results",
+        "sourceLabel": "ESPN scores and schedule"
+      },
+      {
+        "text": "Phoenix has Dillon Brooks, Koa Peat and Mark Williams all listed out.",
+        "source": "injuries",
+        "sourceLabel": "ESPN injury report"
+      }
+    ],
+    "caseAgainst": [
+      {
+        "text": "Philadelphia is on the second game in two days after winning at Sacramento on Tuesday.",
+        "source": "results",
+        "sourceLabel": "ESPN scores and schedule"
+      },
+      {
+        "text": "Jaylen Brown is day-to-day with a left hamstring injury for Philadelphia.",
+        "source": "injuries",
+        "sourceLabel": "ESPN injury report"
+      }
+    ],
+    "checks": [
+      {
+        "label": "Rest",
+        "value": "PHI played yesterday"
+      },
+      {
+        "label": "Game-time decisions",
+        "value": "Jaylen Brown (PHI, G, hamstring, day-to-day)"
+      }
+    ]
+  },
+  "research": "ESPN injury report, team records, recent results and schedule",
+  "kalshiTicker": "KXNBAGAME-26DEC30PHIPHX-PHI",
+  "kalshiEventTicker": "KXNBAGAME-26DEC30PHIPHX",
+  "kalshiUrl": "https://kalshi.com/markets/kxnbagame/market/kxnbagame-26dec30phiphx",
+  "kalshiAsk": 43,
+  "reasoning": [
+    "Our AI models' reason: Philadelphia is 22-11 with an 11-5 road record and has won three in a row, including a 126-104 win at the Lakers. Phoenix is 16-16 and has Dillon Brooks, Koa Peat and Mark Williams all out.",
+    "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results.",
+    "Philadelphia 76ers: 22-11; Phoenix Suns: 16-16.",
+    "Philadelphia 76ers, last 5: W 128-85 at Sacramento Kings (now 4-27); W 119-117 at LA Clippers (now 6-26); W 126-104 at Los Angeles Lakers (now 25-8); L 97-124 vs Houston Rockets (now 22-10); L 96-107 at Charlotte Hornets (now 14-18). Streak: won 3 in a row. Against teams with winning records this season (by their current records): 7-9.",
+    "Phoenix Suns, last 5: W 110-107 vs Golden State Warriors (now 16-17); L 109-117 at Dallas Mavericks (now 20-11); L 82-111 vs Indiana Pacers (now 15-18); W 119-113 at Minnesota Timberwolves (now 22-12); W 105-96 at Memphis Grizzlies (now 22-13). Against teams with winning records this season (by their current records): 7-12.",
+    "What could go wrong: The 76ers are on the second game in two days after winning at Sacramento on Tuesday, and Jaylen Brown is day-to-day with a left hamstring injury.",
+    "Removing the bookmaker's cut, the 4-book consensus puts Philadelphia 76ers's chance near 41%. That is the market's price.",
+    "On Kalshi, Philadelphia 76ers's contract cost 43¢ at the lock."
+  ],
+  "stats": [
+    [
+      "Odds at lock",
+      "+140 · BetRivers"
+    ],
+    [
+      "Market-implied at lock",
+      "41%"
+    ],
+    [
+      "Kalshi price at lock",
+      "43¢"
+    ],
+    [
+      "Books compared",
+      "4"
+    ]
+  ],
+  "generatedAt": 1798639324203,
+  "quoteAsOf": 1798639325275,
+  "publishedAt": 1798639325276,
+  "archived": true,
+  "outcome": null,
+  "marketStatus": "pending",
+  "settlementCents": null,
+  "rulesUrl": null,
+  "settlementNote": null,
+  "units": 0,
+  "pending": false,
+  "times": {
+    "generatedAt": "2026-12-30T14:02:04.203Z",
+    "lockedAt": "2026-12-30T14:02:05.276Z",
+    "quoteAsOf": "2026-12-30T14:02:05.275Z",
+    "sitePublishedAt": "2026-12-30T14:30:07.686Z"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "sp-2026-12-30-nhl-401893033",
+  "kind": "sports",
+  "source": "sportsbook",
+  "live": true,
+  "method": "ai",
+  "sport": "NHL",
+  "gameId": "401893033",
+  "event": "Seattle Kraken @ Vancouver Canucks",
+  "home": "Vancouver Canucks",
+  "away": "Seattle Kraken",
+  "homeAbbr": "VAN",
+  "awayAbbr": "SEA",
+  "commence": "2026-12-31T02:30Z",
+  "market": "Moneyline",
+  "team": "Seattle Kraken",
+  "pick": "Seattle Kraken ML",
+  "odds": "-110",
+  "lockedOdds": -110,
+  "confidence": 50,
+  "risk": "Value",
+  "expertId": "ai-desk",
+  "why": "Vancouver is 8-31-2 overall and just 3-16 at home, and the Canucks come in on a two-game losing streak after a 2-3 loss to Los Angeles. Seattle is the far better team at 16-14-7 and is coming off a 3-1 win over Philadelphia.",
+  "caution": "Seattle is playing the second game in two days and has lost four of its last five games.",
+  "quickRead": {
+    "aiChance": 58,
+    "caseFor": [
+      {
+        "text": "Vancouver is 8-31-2 overall and just 3-16 at home this season.",
+        "source": "records",
+        "sourceLabel": "ESPN standings"
+      },
+      {
+        "text": "The Canucks have lost two games in a row, most recently 2-3 to Los Angeles.",
+        "source": "results",
+        "sourceLabel": "ESPN scores and schedule"
+      }
+    ],
+    "caseAgainst": [
+      {
+        "text": "Seattle is playing the second game in two days after hosting Philadelphia on Tuesday.",
+        "source": "results",
+        "sourceLabel": "ESPN scores and schedule"
+      },
+      {
+        "text": "Seattle has lost four of its last five games, including a 2-5 loss to San Jose.",
+        "source": "results",
+        "sourceLabel": "ESPN scores and schedule"
+      }
+    ],
+    "checks": [
+      {
+        "label": "Rest",
+        "value": "SEA played yesterday"
+      },
+      {
+        "label": "Game-time decisions",
+        "value": "Arshdeep Bains (VAN, LW, upper body, day-to-day)"
+      }
+    ]
+  },
+  "research": "ESPN injury report, team records, recent results and schedule",
+  "kalshiTicker": "KXNHLGAME-26DEC30SEAVAN-SEA",
+  "kalshiEventTicker": "KXNHLGAME-26DEC30SEAVAN",
+  "kalshiUrl": "https://kalshi.com/markets/kxnhlgame/market/kxnhlgame-26dec30seavan",
+  "kalshiAsk": 50,
+  "reasoning": [
+    "Our AI models' reason: Vancouver is 8-31-2 overall and just 3-16 at home, and the Canucks come in on a two-game losing streak after a 2-3 loss to Los Angeles. Seattle is the far better team at 16-14-7 and is coming off a 3-1 win over Philadelphia.",
+    "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results.",
+    "Seattle Kraken: 16-14-7; Vancouver Canucks: 8-31-2.",
+    "Seattle Kraken, last 5: W 3-1 vs Philadelphia Flyers (now 15-19-7); L 2-5 vs San Jose Sharks (now 21-19-3); L 4-5 at Colorado Avalanche (now 23-10-5); L 4-5 at Pittsburgh Penguins (now 15-21-3); L 3-4 at Columbus Blue Jackets (now 19-18-2). Against teams with winning records this season (by their current records): 6-17.",
+    "Vancouver Canucks, last 5: L 2-3 vs Los Angeles Kings (now 17-17-3); L 1-2 at Calgary Flames (now 16-20-4); W 5-1 vs Utah Mammoth (now 21-15-5); L 1-2 vs San Jose Sharks (now 21-19-3); L 2-4 at Anaheim Ducks (now 19-19-3). Streak: lost 2 in a row. Against teams with winning records this season (by their current records): 5-23.",
+    "What could go wrong: Seattle is playing the second game in two days and has lost four of its last five games.",
+    "Removing the bookmaker's cut, the 4-book consensus puts Seattle Kraken's chance near 50%. That is the market's price.",
+    "On Kalshi, Seattle Kraken's contract cost 50¢ at the lock."
+  ],
+  "stats": [
+    [
+      "Odds at lock",
+      "-110 · BetMGM"
+    ],
+    [
+      "Market-implied at lock",
+      "50%"
+    ],
+    [
+      "Kalshi price at lock",
+      "50¢"
+    ],
+    [
+      "Books compared",
+      "4"
+    ]
+  ],
+  "generatedAt": 1798639324203,
+  "quoteAsOf": 1798639325275,
+  "publishedAt": 1798639325276,
+  "archived": true,
+  "outcome": null,
+  "marketStatus": "pending",
+  "settlementCents": null,
+  "rulesUrl": null,
+  "settlementNote": null,
+  "units": 0,
+  "pending": false,
+  "times": {
+    "generatedAt": "2026-12-30T14:02:04.203Z",
+    "lockedAt": "2026-12-30T14:02:05.276Z",
+    "quoteAsOf": "2026-12-30T14:02:05.275Z",
+    "sitePublishedAt": "2026-12-30T14:30:07.686Z"
+  }
+}
