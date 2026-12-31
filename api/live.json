@@ -1,6 +1,6 @@
 {
   "day": "2026-12-30",
-  "checkedAt": "2026-12-31T04:59:20.787Z",
+  "checkedAt": "2026-12-31T05:19:24.139Z",
   "picks": {
     "pub-2026-12-30-KXHIGHLAX-26DEC30-T63-No": {
       "ticker": "KXHIGHLAX-26DEC30-T63",
@@ -12,9 +12,9 @@
     "sp-2026-12-30-nhl-401893033": {
       "ticker": "KXNHLGAME-26DEC30SEAVAN-SEA",
       "side": "Yes",
-      "cents": 1,
+      "cents": 0,
       "decided": "losing",
-      "settled": false
+      "settled": true
     },
     "sp-2026-12-30-nba-401910223": {
       "ticker": "KXNBAGAME-26DEC30PHIPHX-PHI",
@@ -25,6 +25,14 @@
     }
   },
   "finalScores": {
+    "sp-2026-12-30-nhl-401893033": {
+      "gameId": "401893033",
+      "detail": "Final",
+      "team": "Kraken",
+      "opp": "Canucks",
+      "teamScore": 1,
+      "oppScore": 3
+    },
     "sp-2026-12-30-nba-401910223": {
       "gameId": "401910223",
       "detail": "Final",
