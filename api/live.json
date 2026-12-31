@@ -1,6 +1,6 @@
 {
   "day": "2026-12-30",
-  "checkedAt": "2026-12-31T03:39:11.881Z",
+  "checkedAt": "2026-12-31T04:39:17.540Z",
   "picks": {
     "pub-2026-12-30-KXHIGHLAX-26DEC30-T63-No": {
       "ticker": "KXHIGHLAX-26DEC30-T63",
@@ -8,6 +8,23 @@
       "cents": 99,
       "decided": "winning",
       "settled": false
+    },
+    "sp-2026-12-30-nba-401910223": {
+      "ticker": "KXNBAGAME-26DEC30PHIPHX-PHI",
+      "side": "Yes",
+      "cents": 0,
+      "decided": "losing",
+      "settled": true
+    }
+  },
+  "finalScores": {
+    "sp-2026-12-30-nba-401910223": {
+      "gameId": "401910223",
+      "detail": "Final",
+      "team": "76ers",
+      "opp": "Suns",
+      "teamScore": 117,
+      "oppScore": 123
     }
   }
 }
