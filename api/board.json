@@ -13,19 +13,19 @@
     "day": "2026-12-31",
     "lockedAt": 1798725708711,
     "publicationState": "published",
-    "reason": "Our AI models had a lean or two today, but none beat the market’s price by enough to be worth it after fees. Texas low temperatures get their own check at 9:30 AM.",
+    "reason": "Our AI models had a lean or two today, but none beat the market’s price by enough to be worth it after fees.",
     "picks": [],
     "lowsCheck": {
       "time": "9:30 AM",
-      "state": "pending",
-      "lockedAt": null,
+      "state": "published",
+      "lockedAt": 1798731100683,
       "picks": 0,
-      "reason": null
+      "reason": "Our AI models found no researched pick worth making today."
     }
   },
   "snapshot": {
-    "id": "snapshot-2026-12-31-0830",
-    "slot": "08:30",
-    "sitePublishedAt": "2026-12-31T14:30:06.939Z"
+    "id": "snapshot-2026-12-31-0930",
+    "slot": "09:30",
+    "sitePublishedAt": "2026-12-31T15:31:47.576Z"
   }
 }
