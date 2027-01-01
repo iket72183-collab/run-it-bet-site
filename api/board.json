@@ -1,31 +1,31 @@
 {
   "sports": {
     "source": "espn",
-    "day": "2026-12-31",
-    "lockedAt": 1798725674207,
+    "day": "2027-01-01",
+    "lockedAt": 1798812062018,
     "publicationState": "published",
     "aiDesk": true,
-    "reason": "Our AI models looked at today’s games and found none worth picking.",
+    "reason": "Our screen found no game where the facts disagree with the price today.",
     "picks": []
   },
   "kalshi": {
     "source": "kalshi",
-    "day": "2026-12-31",
-    "lockedAt": 1798725708711,
+    "day": "2027-01-01",
+    "lockedAt": 1798812093193,
     "publicationState": "published",
-    "reason": "Our AI models had a lean or two today, but none beat the market’s price by enough to be worth it after fees.",
+    "reason": "Our AI models found no researched pick worth making today. Texas low temperatures get their own check at 9:30 AM.",
     "picks": [],
     "lowsCheck": {
       "time": "9:30 AM",
-      "state": "published",
-      "lockedAt": 1798731100683,
+      "state": "pending",
+      "lockedAt": null,
       "picks": 0,
-      "reason": "Our AI models found no researched pick worth making today."
+      "reason": null
     }
   },
   "snapshot": {
-    "id": "snapshot-2026-12-31-0930",
-    "slot": "09:30",
-    "sitePublishedAt": "2026-12-31T15:31:47.576Z"
+    "id": "snapshot-2027-01-01-0830",
+    "slot": "08:30",
+    "sitePublishedAt": "2027-01-01T14:30:08.012Z"
   }
 }
