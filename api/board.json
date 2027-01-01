@@ -13,19 +13,19 @@
     "day": "2027-01-01",
     "lockedAt": 1798812093193,
     "publicationState": "published",
-    "reason": "Our AI models found no researched pick worth making today. Texas low temperatures get their own check at 9:30 AM.",
+    "reason": "Our AI models found no researched pick worth making today.",
     "picks": [],
     "lowsCheck": {
       "time": "9:30 AM",
-      "state": "pending",
-      "lockedAt": null,
+      "state": "published",
+      "lockedAt": 1798817472159,
       "picks": 0,
-      "reason": null
+      "reason": "Our AI models found no researched pick worth making today."
     }
   },
   "snapshot": {
-    "id": "snapshot-2027-01-01-0830",
-    "slot": "08:30",
-    "sitePublishedAt": "2027-01-01T14:30:08.012Z"
+    "id": "snapshot-2027-01-01-0930",
+    "slot": "09:30",
+    "sitePublishedAt": "2027-01-01T15:31:17.835Z"
   }
 }
