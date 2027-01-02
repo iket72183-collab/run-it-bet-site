@@ -1,31 +1,144 @@
 {
   "sports": {
     "source": "espn",
-    "day": "2027-01-01",
-    "lockedAt": 1798812062018,
+    "day": "2027-01-02",
+    "lockedAt": 1798898501742,
     "publicationState": "published",
     "aiDesk": true,
-    "reason": "Our screen found no game where the facts disagree with the price today.",
-    "picks": []
+    "reason": null,
+    "picks": [
+      {
+        "id": "sp-2027-01-02-nba-401910245",
+        "kind": "sports",
+        "source": "sportsbook",
+        "live": true,
+        "method": "ai",
+        "sport": "NBA",
+        "gameId": "401910245",
+        "event": "Dallas Mavericks @ Atlanta Hawks",
+        "home": "Atlanta Hawks",
+        "away": "Dallas Mavericks",
+        "homeAbbr": "ATL",
+        "awayAbbr": "DAL",
+        "commence": "2027-01-03T00:30Z",
+        "market": "Moneyline",
+        "team": "Dallas Mavericks",
+        "pick": "Dallas Mavericks ML",
+        "odds": "+200",
+        "lockedOdds": 200,
+        "confidence": 33,
+        "risk": "Risky",
+        "expertId": "ai-desk",
+        "why": "Dallas has won six in a row, including Friday's 114-104 road win at Houston, and Atlanta is missing Jalen Johnson to an ankle injury. Atlanta has also lost two of its last five, including a 36-point loss at San Antonio.",
+        "caution": "Dallas is without Kyrie Irving, Dereck Lively II and P.J. Washington and plays the second game in two days.",
+        "quickRead": {
+          "aiChance": 45,
+          "caseFor": [
+            {
+              "text": "Dallas has won six games in a row, including a 114-104 win at Houston on Friday.",
+              "source": "results",
+              "sourceLabel": "ESPN scores and schedule"
+            },
+            {
+              "text": "Atlanta's Jalen Johnson is out with an ankle injury.",
+              "source": "injuries",
+              "sourceLabel": "ESPN injury report"
+            }
+          ],
+          "caseAgainst": [
+            {
+              "text": "Dallas is without Kyrie Irving, Dereck Lively II and P.J. Washington.",
+              "source": "injuries",
+              "sourceLabel": "ESPN injury report"
+            },
+            {
+              "text": "Dallas plays the second game in two days after Friday's game at Houston.",
+              "source": "results",
+              "sourceLabel": "ESPN scores and schedule"
+            }
+          ],
+          "checks": [
+            {
+              "label": "Rest",
+              "value": "DAL played yesterday"
+            },
+            {
+              "label": "Game-time decisions",
+              "value": "Daniel Gafford (DAL, F, knee, day-to-day); Caleb Martin (DAL, F, ankle, day-to-day); Cooper Flagg (DAL, F, arm, day-to-day)"
+            }
+          ]
+        },
+        "research": "ESPN injury report, team records, recent results and schedule",
+        "kalshiTicker": "KXNBAGAME-27JAN02DALATL-DAL",
+        "kalshiEventTicker": "KXNBAGAME-27JAN02DALATL",
+        "kalshiUrl": "https://kalshi.com/markets/kxnbagame/market/kxnbagame-27jan02dalatl",
+        "kalshiAsk": 32,
+        "reasoning": [
+          "Our AI models' reason: Dallas has won six in a row, including Friday's 114-104 road win at Houston, and Atlanta is missing Jalen Johnson to an ankle injury. Atlanta has also lost two of its last five, including a 36-point loss at San Antonio.",
+          "Chosen by our AI models at the 8 AM lock, from the sportsbook odds, ESPN's injury report, team records and recent results.",
+          "Dallas Mavericks: 21-11; Atlanta Hawks: 20-13.",
+          "Dallas Mavericks, last 5: W 114-104 at Houston Rockets (now 22-12); W 115-99 vs Miami Heat (now 20-14); W 117-109 vs Phoenix Suns (now 18-16); W 117-111 at Sacramento Kings (now 4-28); W 128-118 at Golden State Warriors (now 17-17). Streak: won 6 in a row. Against teams with winning records this season (by their current records): 9-9.",
+          "Atlanta Hawks, last 5: W 128-111 vs Milwaukee Bucks (now 5-31); W 112-111 vs Chicago Bulls (now 13-20); L 96-132 at San Antonio Spurs (now 31-6); L 107-111 vs Charlotte Hornets (now 14-19); W 129-102 vs Detroit Pistons (now 21-13). Streak: won 2 in a row. Against teams with winning records this season (by their current records): 9-9.",
+          "What could go wrong: Dallas is without Kyrie Irving, Dereck Lively II and P.J. Washington and plays the second game in two days.",
+          "Removing the bookmaker's cut, the 4-book consensus puts Dallas Mavericks's chance near 33%. That is the market's price.",
+          "On Kalshi, Dallas Mavericks's contract cost 32¢ at the lock."
+        ],
+        "stats": [
+          [
+            "Odds at lock",
+            "+200 · BetRivers"
+          ],
+          [
+            "Market-implied at lock",
+            "33%"
+          ],
+          [
+            "Kalshi price at lock",
+            "32¢"
+          ],
+          [
+            "Books compared",
+            "4"
+          ]
+        ],
+        "generatedAt": 1798898500258,
+        "quoteAsOf": 1798898501741,
+        "publishedAt": 1798898501742,
+        "started": false,
+        "outcome": null,
+        "marketStatus": "pending",
+        "settlementCents": null,
+        "rulesUrl": null,
+        "settlementNote": null,
+        "units": 0,
+        "pending": false,
+        "times": {
+          "generatedAt": "2027-01-02T14:01:40.258Z",
+          "lockedAt": "2027-01-02T14:01:41.742Z",
+          "quoteAsOf": "2027-01-02T14:01:41.741Z",
+          "sitePublishedAt": "2027-01-02T15:30:26.558Z"
+        }
+      }
+    ]
   },
   "kalshi": {
     "source": "kalshi",
-    "day": "2027-01-01",
-    "lockedAt": 1798812093193,
+    "day": "2027-01-02",
+    "lockedAt": 1798898427712,
     "publicationState": "published",
     "reason": "Our AI models found no researched pick worth making today.",
     "picks": [],
     "lowsCheck": {
       "time": "9:30 AM",
       "state": "published",
-      "lockedAt": 1798817472159,
+      "lockedAt": 1798903817034,
       "picks": 0,
       "reason": "Our AI models found no researched pick worth making today."
     }
   },
   "snapshot": {
-    "id": "snapshot-2027-01-01-0930",
+    "id": "snapshot-2027-01-02-0930",
     "slot": "09:30",
-    "sitePublishedAt": "2027-01-01T15:31:17.835Z"
+    "sitePublishedAt": "2027-01-02T15:30:26.558Z"
   }
 }

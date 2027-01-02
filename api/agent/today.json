@@ -3,19 +3,19 @@
   "version": 1,
   "site": "Run It Bet",
   "about": "Daily AI picks: Kalshi prediction markets (Texas weather first) and AI sports picks (who wins), shared for fun. It is still gambling.",
-  "day": "2027-01-01",
+  "day": "2027-01-02",
   "status": "locked",
-  "lockedAt": "2027-01-01T14:01:33.193Z",
-  "nextLockAt": "2027-01-02T14:00:00.000Z",
+  "lockedAt": "2027-01-02T14:00:27.712Z",
+  "nextLockAt": "2027-01-03T14:00:00.000Z",
   "schedule": "Picks lock once a day at 8:00 AM Central Time and never change that day; Texas low-temperature picks lock separately, starting at 9:30 AM and finishing a few minutes later. The public website publishes at most two snapshots a day, at 8:30 AM and at 9:30 AM Central (up to 9:35 if the lows finish late); a missed or paused snapshot leaves the feed as it was, so always check \"day\". Check at 8:40 AM Central, and check \"lowsCheck\" at 9:45 AM Central.",
   "timesNote": "All times are ISO 8601 UTC. Per pick: generatedAt = when our desk chose it (null = not recorded; picks before Oct 24, 2026), lockedAt = when it was saved for good, quoteAsOf = when its price was read (null = not recorded), sitePublishedAt = when it first appeared on the public website (public site only; null = before that was recorded). Prices are snapshots, never live.",
-  "hasPicks": false,
-  "briefing": "Run It Bet found no pick worth making today (Friday, Jan 1). Passing is part of the plan.",
+  "hasPicks": true,
+  "briefing": "AI sports picks (1):\n1) NBA: Dallas Mavericks to win, Dallas Mavericks @ Atlanta Hawks at 6:30 PM Central (Long shot, +200)\nOur AI’s research, shared for fun. Use caution: do your own research or just enjoy the games. It’s still gambling, and every pick can lose. Full details: https://www.runitbet.com/?tab=sports",
   "lowsCheck": {
     "time": "9:30 AM",
     "checkAt": "9:45 AM Central",
     "status": "locked",
-    "lockedAt": "2027-01-01T15:31:12.159Z",
+    "lockedAt": "2027-01-02T15:30:17.034Z",
     "hasPicks": false,
     "briefing": null
   },
@@ -44,8 +44,71 @@
   ],
   "picks": [],
   "sportsStatus": "locked",
-  "sportsNote": "Our screen found no game where the facts disagree with the price today.",
-  "sportsPicks": [],
+  "sportsNote": null,
+  "sportsPicks": [
+    {
+      "pickId": "sp-2027-01-02-nba-401910245",
+      "ticker": "KXNBAGAME-27JAN02DALATL-DAL",
+      "side": "Yes",
+      "sport": "NBA",
+      "game": "Dallas Mavericks @ Atlanta Hawks",
+      "startsAt": "2027-01-03T00:30Z",
+      "pick": "Dallas Mavericks to win",
+      "risk": "Long shot",
+      "riskNote": null,
+      "madeBy": "our AI models",
+      "generatedAt": "2027-01-02T14:01:40.258Z",
+      "lockedAt": "2027-01-02T14:01:41.742Z",
+      "quoteAsOf": "2027-01-02T14:01:41.741Z",
+      "oddsAtLock": "+200",
+      "marketChanceAtLockPercent": 33,
+      "why": "Dallas has won six in a row, including Friday's 114-104 road win at Houston, and Atlanta is missing Jalen Johnson to an ankle injury. Atlanta has also lost two of its last five, including a 36-point loss at San Antonio.",
+      "caution": "Dallas is without Kyrie Irving, Dereck Lively II and P.J. Washington and plays the second game in two days.",
+      "quickRead": {
+        "aiChance": 45,
+        "caseFor": [
+          {
+            "text": "Dallas has won six games in a row, including a 114-104 win at Houston on Friday.",
+            "source": "results",
+            "sourceLabel": "ESPN scores and schedule"
+          },
+          {
+            "text": "Atlanta's Jalen Johnson is out with an ankle injury.",
+            "source": "injuries",
+            "sourceLabel": "ESPN injury report"
+          }
+        ],
+        "caseAgainst": [
+          {
+            "text": "Dallas is without Kyrie Irving, Dereck Lively II and P.J. Washington.",
+            "source": "injuries",
+            "sourceLabel": "ESPN injury report"
+          },
+          {
+            "text": "Dallas plays the second game in two days after Friday's game at Houston.",
+            "source": "results",
+            "sourceLabel": "ESPN scores and schedule"
+          }
+        ],
+        "checks": [
+          {
+            "label": "Rest",
+            "value": "DAL played yesterday"
+          },
+          {
+            "label": "Game-time decisions",
+            "value": "Daniel Gafford (DAL, F, knee, day-to-day); Caleb Martin (DAL, F, ankle, day-to-day); Cooper Flagg (DAL, F, arm, day-to-day)"
+          }
+        ]
+      },
+      "kalshiUrl": "https://kalshi.com/markets/kxnbagame/market/kxnbagame-27jan02dalatl",
+      "result": null,
+      "settlementNote": null,
+      "rulesUrl": null,
+      "detailsUrl": "https://www.runitbet.com/pick/sp-2027-01-02-nba-401910245/",
+      "sitePublishedAt": "2027-01-02T15:30:26.558Z"
+    }
+  ],
   "links": {
     "board": "https://www.runitbet.com/",
     "sportsPicks": "https://www.runitbet.com/?tab=sports",
@@ -54,8 +117,8 @@
     "terms": "https://www.runitbet.com/legal/#terms"
   },
   "snapshot": {
-    "id": "snapshot-2027-01-01-0930",
+    "id": "snapshot-2027-01-02-0930",
     "slot": "09:30",
-    "sitePublishedAt": "2027-01-01T15:31:17.835Z"
+    "sitePublishedAt": "2027-01-02T15:30:26.558Z"
   }
 }
