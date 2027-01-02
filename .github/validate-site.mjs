@@ -53,7 +53,7 @@ const LEAK_PATTERNS = [
   [/\bxox[baprs]-[A-Za-z0-9-]{10,}\b/, 'Slack token'],
   [/-----BEGIN (?:RSA |EC |OPENSSH |DSA )?PRIVATE KEY-----/, 'private key'],
   [/\beyJ[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{10,}\b/, 'JWT'],
-  [/\b(?:HF_TOKEN|TYPESAFE_API_KEY)\s*[:=]\s*['"]?[A-Za-z0-9_-]{8,}/, 'provider credential assignment'],
+  [/\b(?:HF_TOKEN|TYPESAFE_API_KEY|OPENAI_API_KEY|ODDS_API_KEY)\s*[:=]\s*['"]?[A-Za-z0-9_-]{8,}/, 'provider credential assignment'],
   [/\.ts\.net\b/, 'Tailscale address'],
   [/\b(?:10\.\d{1,3}|192\.168|172\.(?:1[6-9]|2\d|3[01]))\.\d{1,3}\.\d{1,3}\b/, 'private network address'],
   [/(?:127\.0\.0\.1|localhost):\d{2,5}/, 'local server address'],
@@ -69,7 +69,7 @@ const POLYMARKET_HOSTS = new Set(['polymarket.com']);
 // Hosts the HTML shell may reference (fonts, structured data, footer links).
 const HTML_LINK_HOSTS = new Set(['fonts.googleapis.com', 'fonts.gstatic.com', 'bdttalentgroup.com', 'x.com', 'schema.org', 'help.kalshi.com', 'robinhood.com', 'www.ncpgambling.org', 'www.gamblersanonymous.org', 'gam-anon.org']);
 // Public JSON must never carry these (server/publicJson.js strips them).
-const PRIVATE_KEYS = new Set(['lateRun', 'model', 'host', 'usage', 'trackRecord', 'trackRecords', 'worstMiss', 'worstMissPct', 'rating']);
+const PRIVATE_KEYS = new Set(['lateRun', 'model', 'host', 'usage', 'trackRecord', 'trackRecords', 'worstMiss', 'worstMissPct', 'rating', 'judge', 'screen', 'wordCheck', 'factCheck']);
 
 const TEXT_EXT = /\.(html|json|js|mjs|css|svg|txt|xml|md|ya?ml)$|^\.build-commit$|^\.nojekyll$/;
 
@@ -88,6 +88,7 @@ function walk(dir, rel = '') {
 /** Same rule as src/lib/safeLinks.js: absolute https, no credentials or port, exact host. */
 export function safeLink(value, hosts) {
   if (typeof value !== 'string' || value.length > 2048) return false;
+  // eslint-disable-next-line no-control-regex -- control characters are what this rejects
   if (value !== value.trim() || /[\s\\<>"'`\u0000-\u001f\u007f]/.test(value)) return false;
   if (!/^https:\/\/[^/]/i.test(value)) return false;
   let url;
@@ -362,6 +363,8 @@ function checkPublishedHtml(dir, ctx, errors) {
     if (hidden) errors.push(`${p.id || p.pickId}: public JSON still has the AI estimate or edge`);
   }
   const safeId = (id) => typeof id === 'string' && id.length <= 200 && id !== '.' && id !== '..' && /^[A-Za-z0-9._-]+$/.test(id);
+  // Without its own file, a pick's page goes blank the day it leaves the board.
+  for (const p of current) if (safeId(p.id) && !ctx.files.has(`api/archive/${p.id}.json`)) errors.push(`api/archive/${p.id}.json: missing for a current pick`);
   const expectedCurrent = current.map((p) => p.id).sort();
   const actualCurrent = [...body('index.html').matchAll(/data-pick-id="([^"]+)"/g)].map((m) => m[1]).sort();
   if (JSON.stringify(expectedCurrent) !== JSON.stringify(actualCurrent)) errors.push('index.html: published pick set differs from board');
