@@ -64,6 +64,11 @@
       "id": "pub-2026-12-30-KXHIGHLAX-26DEC30-T63-No",
       "src": "/api/feature/2026-12-30-d6a8ea31d1d6b9c5.webp",
       "accent": "#ffa15e"
+    },
+    "2027-01-02": {
+      "id": "sp-2027-01-02-nba-401910245",
+      "src": "/api/feature/2027-01-02-79b37e38840eec94.webp",
+      "accent": "#ffa15e"
     }
   }
 }
